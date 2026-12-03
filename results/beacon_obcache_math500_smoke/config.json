@@ -1,0 +1,37 @@
+{
+  "model": "/home/ZijiLyu/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca",
+  "tasks": 3,
+  "max_new_tokens": 384,
+  "decode_max": 128,
+  "decode_min": 96,
+  "output": "results/beacon_obcache_math500_smoke",
+  "methods": [
+    "full",
+    "obcache",
+    "recent",
+    "beacon_always",
+    "beacon_validated"
+  ],
+  "dataset": "HuggingFaceH4/MATH-500",
+  "selection": "first N rows, no filtering by answers",
+  "thinking": true,
+  "seed": 42,
+  "dtype": "float16",
+  "beacon_count": 16,
+  "recent_count": 16,
+  "protected_recent": 16,
+  "ridge": 0.01,
+  "update_states": 8,
+  "prompt_protected": true,
+  "diagnostic_shadow_caches": true,
+  "torch": "2.11.0+cu128",
+  "math_verify": "0.9.0",
+  "source": {
+    "dataset": "HuggingFaceH4/MATH-500",
+    "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be/test.jsonl",
+    "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+    "rows": 500
+  },
+  "prompt_template": "Solve the following mathematics problem. Show your reasoning and put your final answer in \\boxed{{...}}.\n\n{problem}"
+}

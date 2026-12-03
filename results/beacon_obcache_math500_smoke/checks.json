@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "per-head FPS matches independent full-matrix reference",
+    "continual query pool stays bounded and refreshes",
+    "beacons retain continual-FPS prefix and align to current RoPE position",
+    "changing held-out queries does not change fitted values, even with duplicated sources",
+    "all four compressed methods share first OBCache selection",
+    "full prompt keys and values remain exactly unchanged",
+    "multiple evictions followed by finite Qwen3 decoding",
+    "absolute key positions remain correct after repeated eviction",
+    "validated updates cannot increase selection-validation MSE",
+    "independent next-query diagnostics execute and shadows are released"
+  ]
+}

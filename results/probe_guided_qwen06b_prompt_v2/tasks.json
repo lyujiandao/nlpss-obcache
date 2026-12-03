@@ -1,0 +1,42 @@
+[
+  {
+    "id": 0,
+    "question": "A store has 12 boxes with 3 pencils each. It sells 7 pencils. How many pencils remain?",
+    "answer": 29
+  },
+  {
+    "id": 1,
+    "question": "A store has 15 boxes with 4 pencils each. It sells 8 pencils. How many pencils remain?",
+    "answer": 52
+  },
+  {
+    "id": 2,
+    "question": "A store has 18 boxes with 5 pencils each. It sells 9 pencils. How many pencils remain?",
+    "answer": 81
+  },
+  {
+    "id": 3,
+    "question": "A store has 21 boxes with 6 pencils each. It sells 10 pencils. How many pencils remain?",
+    "answer": 116
+  },
+  {
+    "id": 4,
+    "question": "A store has 24 boxes with 3 pencils each. It sells 11 pencils. How many pencils remain?",
+    "answer": 61
+  },
+  {
+    "id": 5,
+    "question": "A store has 27 boxes with 4 pencils each. It sells 12 pencils. How many pencils remain?",
+    "answer": 96
+  },
+  {
+    "id": 6,
+    "question": "A store has 30 boxes with 5 pencils each. It sells 13 pencils. How many pencils remain?",
+    "answer": 137
+  },
+  {
+    "id": 7,
+    "question": "A store has 33 boxes with 6 pencils each. It sells 14 pencils. How many pencils remain?",
+    "answer": 184
+  }
+]

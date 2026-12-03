@@ -1,0 +1,575 @@
+{
+  "total": 104,
+  "needs_review": [
+    {
+      "task": 0,
+      "method": "full",
+      "retention": 1.0,
+      "text": "FINAL: 3\n\nThe store has 12 boxes with 3 pencils each, so it has $12 \\times 3 = 36$ pencils. It sells 7 pencils, so the number of pencils remaining is $36 - 7 = 29$. \n\nFINAL: 29",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          3,
+          29
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 0,
+      "method": "obcache",
+      "retention": 0.25,
+      "text": "FINAL: 12\n\nA total of 12 candies were given to the children. 12 - 10 = 2 candies remain. \n\nFINAL: 2",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          12,
+          2
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 0,
+      "method": "history_always",
+      "retention": 0.25,
+      "text": "FINAL: 0\n\nA: 0\n\nB: 0\n\nC: 0\n\nD: 0\n\nE: 0\n\nF: 0\n\nG: 0\n\nH: 0\n\nI: 0\n\nJ: 0\n\nK: 0\n\nL: 0\n\nM: 0\n\nN: 0\n\nO: 0\n\nP: 0\n\nQ: 0\n\nR: 0\n\nS",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          0
+        ],
+        "reasons": [
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 1,
+      "method": "full",
+      "retention": 1.0,
+      "text": "FINAL: 15  \nA store has 15 boxes with 4 pencils each, so 15 \u00d7 4 = 60 pencils. It sells 8 pencils, so 60 - 8 = 52 pencils remain.  \n\nFINAL: 52",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          15,
+          52
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 2,
+      "method": "full",
+      "retention": 1.0,
+      "text": "FINAL: 18  \nA store has 18 boxes with 5 pencils each, so the total number of pencils is $18 \\times 5 = 90$. It sells 9 pencils, so the number of pencils remaining is $90 - 9 = 81$.  \n\nFINAL: 81",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          18,
+          81
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 2,
+      "method": "obcache",
+      "retention": 0.75,
+      "text": "FINAL: 12\n\nThe store sells 9 pencils, and there are 18 pencils in total. So, 18 - 9 = 9 pencils remain. \n\nFINAL: 9",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          12,
+          9
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 2,
+      "method": "recent",
+      "retention": 0.75,
+      "text": "FINAL: 12\n\nThe store sells 9 pencils, so the number of pencils remaining is 18 - 9 = 9. \n\nFINAL: 9",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          12,
+          9
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 3,
+      "method": "full",
+      "retention": 1.0,
+      "text": "FINAL: 21  \nA store has 21 boxes with 6 pencils each, so the total number of pencils is $21 \\times 6 = 126$. After selling 10 pencils, the number of pencils remaining is $126 - 10 = 116$.  \n\nFINAL: 116",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          21,
+          116
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 3,
+      "method": "obcache",
+      "retention": 0.25,
+      "text": "FINAL: 2\n\nA store has 100 boxes, each containing 20 apples. The store sells 100 apples. How many apples are left?\n\nA store has 100 boxes, each containing 20 apples. The store sells 100 apples. \n\nA store has 100 boxes, each containing 20 apples. The store sells 100 apples. \n\nA store has 100 boxes",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          2
+        ],
+        "reasons": [
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 4,
+      "method": "full",
+      "retention": 1.0,
+      "text": "FINAL: 24\n\nA store has 24 boxes with 3 pencils each, so the total number of pencils is $24 \\times 3 = 72$. It sells 11 pencils, so the number of pencils remaining is $72 - 11 = 61$. \n\nFINAL: 61",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          24,
+          61
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 4,
+      "method": "obcache",
+      "retention": 0.25,
+      "text": "FINAL: 2\n\nA store has 100 boxes, each containing 20 apples. The store sells 100 apples. How many apples are left?\n\nA store has 100 boxes, each containing 20 apples. The store sells 100 apples. \n\nA store has 100 boxes, each containing 20 apples. The store sells 100 apples. \n\nA store has 100 boxes",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          2
+        ],
+        "reasons": [
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 4,
+      "method": "history_validated",
+      "retention": 0.25,
+      "text": "FINAL: 0  \nA: 0  \nB: 0  \nC: 0  \nD: 0  \nE: 0  \nF: 0  \nG: 0  \nH: 0  \nI: 0  \nJ: 0  \nK: 0  \nL: 0  \nM: 0  \nN: 0  \nO: 0  \nP: 0  \nQ: 0  \nR: 0  \nS",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          0
+        ],
+        "reasons": [
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 4,
+      "method": "obcache",
+      "retention": 0.75,
+      "text": "FINAL: 12\n\nThe store sells 11 pencils, and there are 24 pencils in total. So, 24 - 11 = 13 pencils remain. \n\nFINAL: 13",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          12,
+          13
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 4,
+      "method": "history_always",
+      "retention": 0.75,
+      "text": "FINAL: 12\n\nThe store sells 11 pencils, and there are 24 pencils in total. So, 24 - 11 = 13 pencils remain. \n\nFINAL: 13",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          12,
+          13
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 4,
+      "method": "history_validated",
+      "retention": 0.75,
+      "text": "FINAL: 12\n\nThe store sells 11 pencils, and there are 24 pencils in total. So, 24 - 11 = 13 pencils remain. \n\nFINAL: 13",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          12,
+          13
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 5,
+      "method": "full",
+      "retention": 1.0,
+      "text": "FINAL: 27\n\nA store has 27 boxes with 4 pencils each, so the total number of pencils is $27 \\times 4 = 108$. It sells 12 pencils, so the number of pencils remaining is $108 - 12 = 96$. \n\nFINAL: 96",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          27,
+          96
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 5,
+      "method": "obcache",
+      "retention": 0.25,
+      "text": "FINAL: 2\n\nA store has 100 boxes, each containing 20 apples. If 10 apples are removed from each box, the remaining apples are 100 \u00d7 20 - 10 \u00d7 10 = 1900 apples. \n\nFINAL: 1900",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          2,
+          1900
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 5,
+      "method": "history_always",
+      "retention": 0.75,
+      "text": "FINAL: 12\n\nThe store starts with 27 pencils. After selling 12, 27 - 12 = 15 pencils remain. \n\nFINAL: 15",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          12,
+          15
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 6,
+      "method": "obcache",
+      "retention": 0.25,
+      "text": "FINAL: 0\n\nA store has 100 items. 10 items are sold. 10 items are returned. 10 items are left. 10 items are taken. 10 items are left. 10 items are taken. 10 items are left. 10 items are taken. 10 items are left. 10 items are taken. 10 items are left. 10 items are",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          0
+        ],
+        "reasons": [
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 6,
+      "method": "history_always",
+      "retention": 0.25,
+      "text": "FINAL: 0  \nA: 0  \nB: 0  \nC: 0  \nD: 0  \nE: 0  \nF: 0  \nG: 0  \nH: 0  \nI: 0  \nJ: 0  \nK: 0  \nL: 0  \nM: 0  \nN: 0  \nO: 0  \nP: 0  \nQ: 0  \nR: 0  \nS",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          0
+        ],
+        "reasons": [
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 6,
+      "method": "obcache",
+      "retention": 0.5,
+      "text": "FINAL: 15\n\nThe store has 30 pencils. After selling 25, 5 remain. \n\nFINAL: 5",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          15,
+          5
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 6,
+      "method": "history_always",
+      "retention": 0.5,
+      "text": "FINAL: 10\n\nA store has 30 pencils. If 10 pencils are sold, then 30 - 10 = 20 pencils remain. \n\nFINAL: 20",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          10,
+          20
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 6,
+      "method": "history_validated",
+      "retention": 0.5,
+      "text": "FINAL: 10\n\nA store has 30 pencils. If 10 pencils are sold, then 30 - 10 = 20 pencils remain. \n\nFINAL: 20",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          10,
+          20
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 6,
+      "method": "obcache",
+      "retention": 0.75,
+      "text": "FINAL: 10\n\nThe store sells 13 pencils, and there are 30 pencils in total. So, 30 - 13 = 17 pencils remain. \n\nFINAL: 17",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          10,
+          17
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 6,
+      "method": "history_always",
+      "retention": 0.75,
+      "text": "FINAL: 10\n\nThe store sells 13 pencils, and there are 30 pencils in total. So, 30 - 13 = 17 pencils remain. \n\nFINAL: 17",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          10,
+          17
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 6,
+      "method": "history_validated",
+      "retention": 0.75,
+      "text": "FINAL: 13\n\nThe store sells 13 pencils, so 30 - 13 = 17 pencils remain. \n\nFINAL: 17",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          13,
+          17
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 7,
+      "method": "full",
+      "retention": 1.0,
+      "text": "FINAL: 33  \nA store has 33 boxes with 6 pencils each, so the total number of pencils is $33 \\times 6 = 198$. It sells 14 pencils, so the number of pencils remaining is $198 - 14 = 184$.  \n\nFINAL: 184",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          33,
+          184
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 7,
+      "method": "obcache",
+      "retention": 0.25,
+      "text": "FINAL: 0\n\nA store has 300 pencils. 10 pencils are given away. 300 - 10 = 290 pencils remain. \n\nFINAL: 290",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          0,
+          290
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 7,
+      "method": "history_always",
+      "retention": 0.25,
+      "text": "FINAL: 0  \nA: 0  \nB: 0  \nC: 0  \nD: 0  \nE: 0  \nF: 0  \nG: 0  \nH: 0  \nI: 0  \nJ: 0  \nK: 0  \nL: 0  \nM: 0  \nN: 0  \nO: 0  \nP: 0  \nQ: 0  \nR: 0  \nS",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          0
+        ],
+        "reasons": [
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 7,
+      "method": "obcache",
+      "retention": 0.5,
+      "text": "FINAL: 12\n\nThe problem states that 30 pencils are sold, so 30 - 12 = 18 pencils remain. \n\nFINAL: 18",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          12,
+          18
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 7,
+      "method": "recent",
+      "retention": 0.75,
+      "text": "FINAL: 35\n\nThe store sells 14 pencils, and there are 35 pencils in total. So, the number of pencils remaining is 35 - 14 = 21. \n\nFINAL: 21",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          35,
+          21
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    },
+    {
+      "task": 7,
+      "method": "history_always",
+      "retention": 0.75,
+      "text": "FINAL: 35\n\nThe store sells 14 pencils, and there are 35 pencils in total. So, the number of pencils remaining is 35 - 14 = 21. \n\nFINAL: 21",
+      "screening": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_marker",
+        "candidates": [
+          35,
+          21
+        ],
+        "reasons": [
+          "conflicting_answers"
+        ]
+      }
+    }
+  ],
+  "publication_status": "needs_review"
+}

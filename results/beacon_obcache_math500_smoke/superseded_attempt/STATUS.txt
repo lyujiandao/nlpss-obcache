@@ -1,0 +1,1 @@
+Interrupted before completing experiment; query update timing was corrected. Excluded from final results.

@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "original cache unchanged",
+    "keys equal selected original keys",
+    "fixed cache size",
+    "GQA-shared corrections",
+    "validation acceptance never increases validation MSE",
+    "fit and validation query indices disjoint",
+    "empty fitting set safely falls back",
+    "rejected head values exactly equal uncompensated eviction",
+    "public context manager Qwen3 prefill compression and one decode step"
+  ],
+  "note": "CPU random-tensor mechanism simulation; not language-model performance"
+}

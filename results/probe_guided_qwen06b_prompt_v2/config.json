@@ -1,0 +1,18 @@
+{
+  "model": "/home/ZijiLyu/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca",
+  "seed": 42,
+  "dtype": "float16",
+  "tasks": 8,
+  "retention": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "probe_budget": 32,
+  "max_new_tokens": 96,
+  "dataset": "deterministic synthetic two-step arithmetic; NOT MATH-500",
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "prompt_version": "v2_strict_final_line",
+  "prompt_template": "Solve the problem below. Give a short explanation.\nEnd with exactly one final line in this format: FINAL: <integer>\nReplace <integer> with your answer. Do not put units, commas, markdown, or any other text on that final line. Do not write anything after it.\nProblem: {question}\nRemember: the last line must be FINAL: followed by the integer answer."
+}

@@ -1,0 +1,14 @@
+{
+  "total": 104,
+  "task_answers_recomputed": 8,
+  "original_false_negatives": 7,
+  "previously_rescored_label_errors": 0,
+  "previously_unparsed": 15,
+  "newly_identified_wrong_numeric_answers": 12,
+  "no_definite_answer": 3,
+  "full_correct": 8,
+  "full_total": 8,
+  "compressed_correct": 0,
+  "compressed_total": 96,
+  "scope": "Saved text review only; does not validate the inference/compression implementation"
+}

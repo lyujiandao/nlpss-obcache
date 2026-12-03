@@ -1,0 +1,132 @@
+[
+  {
+    "method": "full",
+    "retention": 1.0,
+    "n": 8,
+    "confirmed_correct": 7,
+    "pending_review": 0,
+    "accuracy": 0.875,
+    "accuracy_lower_bound": 0.875,
+    "accuracy_upper_bound": 0.875
+  },
+  {
+    "method": "history_always",
+    "retention": 0.25,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "history_always",
+    "retention": 0.5,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "history_always",
+    "retention": 0.75,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "history_validated",
+    "retention": 0.25,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "history_validated",
+    "retention": 0.5,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "history_validated",
+    "retention": 0.75,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "obcache",
+    "retention": 0.25,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "obcache",
+    "retention": 0.5,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "obcache",
+    "retention": 0.75,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "recent",
+    "retention": 0.25,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "recent",
+    "retention": 0.5,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  },
+  {
+    "method": "recent",
+    "retention": 0.75,
+    "n": 8,
+    "confirmed_correct": 0,
+    "pending_review": 0,
+    "accuracy": 0.0,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 0.0
+  }
+]

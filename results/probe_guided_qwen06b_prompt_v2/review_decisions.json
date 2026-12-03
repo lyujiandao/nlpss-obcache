@@ -1,0 +1,434 @@
+{
+  "0": {
+    "answer": 29,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "c2f53c922964442be9957dde6356fd854c163ce5b6b5d891078329eddae401c6"
+  },
+  "1": {
+    "answer": 2,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "b8de9cc4f0b6d8b5587ef0c4155b215578a70775bed98e59e12683b5371a24b1"
+  },
+  "2": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "3": {
+    "answer": null,
+    "status": "no_definite_answer",
+    "note": "输出达到长度上限，在重复内容中结束，没有完成最终结论；不从题目或参考答案补全。",
+    "text_sha256": "9fc3af45bd8f67af857485b4c24cd7e428c07394668aff7465b377462ea217a8"
+  },
+  "4": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "a135025383bb9e3908479cc3ce42482aa1f9d7c968b2cb50c503ff77857d6067"
+  },
+  "9": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "ebebb649681791fdc94393687263a1ee5f2114703644ca13b978a31a4c5c8ca9"
+  },
+  "10": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "ebebb649681791fdc94393687263a1ee5f2114703644ca13b978a31a4c5c8ca9"
+  },
+  "11": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "ebebb649681791fdc94393687263a1ee5f2114703644ca13b978a31a4c5c8ca9"
+  },
+  "12": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "ebebb649681791fdc94393687263a1ee5f2114703644ca13b978a31a4c5c8ca9"
+  },
+  "13": {
+    "answer": 52,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "e3038ee6c20705fef36925251470483eca7bc2b9b682e03cf3d8ab8882e8f279"
+  },
+  "15": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "16": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "e494adf49162abb8863f51f1fc92c0555e70b352dfbb24e296479c6e8f6d8389"
+  },
+  "17": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "19": {
+    "answer": 10,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "2fb951f2787339e6f529fa7dbd2f25b18b36054f3e7bf07ae552b95222cb998f"
+  },
+  "20": {
+    "answer": 10,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "2fb951f2787339e6f529fa7dbd2f25b18b36054f3e7bf07ae552b95222cb998f"
+  },
+  "22": {
+    "answer": 15,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "cf9c428a406e53fa94fd4c240b7e2a7c6f143d1dc09124719be1ae0145feed17"
+  },
+  "23": {
+    "answer": 15,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "cf9c428a406e53fa94fd4c240b7e2a7c6f143d1dc09124719be1ae0145feed17"
+  },
+  "24": {
+    "answer": 15,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "cf9c428a406e53fa94fd4c240b7e2a7c6f143d1dc09124719be1ae0145feed17"
+  },
+  "25": {
+    "answer": 15,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "cf9c428a406e53fa94fd4c240b7e2a7c6f143d1dc09124719be1ae0145feed17"
+  },
+  "26": {
+    "answer": 81,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "2324695bae220997bec6d628ec51c23af340a2dc933db56143788be98bea7fe2"
+  },
+  "27": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "5f5477c97e626399bef3b7ccdcf8b6b7a5923ce113cd4b9e89171798f8856c9a"
+  },
+  "28": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "29": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "bb352f04316fed20b7fc4e47d9a1da5d475e82d24c26cea9678122c6baeae910"
+  },
+  "30": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "72b6acffee22c794f9165e2edd40cef20375ceccc351c7b2a36e4325d6578ca2"
+  },
+  "32": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "d30c16868191dda3fb1a11ce54187ebf533a615e4af2fcc88c21da3c865ca55d"
+  },
+  "33": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "d30c16868191dda3fb1a11ce54187ebf533a615e4af2fcc88c21da3c865ca55d"
+  },
+  "34": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "d30c16868191dda3fb1a11ce54187ebf533a615e4af2fcc88c21da3c865ca55d"
+  },
+  "35": {
+    "answer": 9,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "38fa7d62a3615d35eeaef42cdf9eab66404b6b09b9567d199d77d821a11cc1ea"
+  },
+  "36": {
+    "answer": 9,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "bba0e2866125bf6c809d4dd91eee91d29ee7823b08cfee76327dd0a7530bd442"
+  },
+  "37": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "0bcb16fabf99502f8fd7371dae80861959943ee5d24a4b6809de0eea24af08e9"
+  },
+  "38": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "0bcb16fabf99502f8fd7371dae80861959943ee5d24a4b6809de0eea24af08e9"
+  },
+  "39": {
+    "answer": 116,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "87b3bed035c89b1551337c739d93e7e6353bf66066090eeae0ef695302ff2089"
+  },
+  "40": {
+    "answer": null,
+    "status": "no_definite_answer",
+    "note": "输出达到长度上限，在重复内容中结束，没有完成最终结论；不从题目或参考答案补全。",
+    "text_sha256": "ded3acc6bf5dad9f3a9fde64186c0f5bb8f3c4686cf03f7ace9b21ea5ff65847"
+  },
+  "41": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "44": {
+    "answer": null,
+    "status": "conflicting_answers",
+    "note": "开头 FINAL 写 12，但后文明确说全部卖出、没有剩余；没有一致的末尾定稿答案。",
+    "text_sha256": "ce182f29ac6768ee0c876e412055062dc3588a11b5b8f3c9daafd8fcb0cc94dd"
+  },
+  "45": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "d30c16868191dda3fb1a11ce54187ebf533a615e4af2fcc88c21da3c865ca55d"
+  },
+  "46": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "d30c16868191dda3fb1a11ce54187ebf533a615e4af2fcc88c21da3c865ca55d"
+  },
+  "49": {
+    "answer": 10,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "ca2a8045961f730a795a456be2a039b5a3ce7116efcddcd865e933857d4655a8"
+  },
+  "50": {
+    "answer": 10,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "ca2a8045961f730a795a456be2a039b5a3ce7116efcddcd865e933857d4655a8"
+  },
+  "52": {
+    "answer": 61,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "d071cfbc7aa79e9d02ed3eaea3af58d02b600e0cd60715b33e9592ae02a7bafa"
+  },
+  "53": {
+    "answer": null,
+    "status": "no_definite_answer",
+    "note": "输出达到长度上限，在重复内容中结束，没有完成最终结论；不从题目或参考答案补全。",
+    "text_sha256": "ded3acc6bf5dad9f3a9fde64186c0f5bb8f3c4686cf03f7ace9b21ea5ff65847"
+  },
+  "54": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "56": {
+    "answer": null,
+    "status": "no_definite_answer",
+    "note": "输出达到长度上限，在重复内容中结束，没有完成最终结论；不从题目或参考答案补全。",
+    "text_sha256": "c9000b8f8d325ae5454724f2c5d7012c0aeea5bc23b9936daf4a2420e79008a8"
+  },
+  "61": {
+    "answer": 13,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "393e84279f45f09535da9b0e1af9ab2a5c78998d065350ebb35332036d854c6d"
+  },
+  "62": {
+    "answer": 12,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "a2ebbe1a917555d0a963c1dcfdb17a6fadac986d9855bfa6b610318f398b9696"
+  },
+  "63": {
+    "answer": 13,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "393e84279f45f09535da9b0e1af9ab2a5c78998d065350ebb35332036d854c6d"
+  },
+  "64": {
+    "answer": 13,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "393e84279f45f09535da9b0e1af9ab2a5c78998d065350ebb35332036d854c6d"
+  },
+  "65": {
+    "answer": 96,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "1048cf0c32bc61c293b41eb200a0cbfbee3058970521f23869acde171832677c"
+  },
+  "66": {
+    "answer": 1900,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "dac75cbc8d71dc64a1df75c62402e8fe2c3680e4cf10ee70bf58a272535917c9"
+  },
+  "67": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "69": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "a48725f16b5616ee7cfce2ce0c271ac26c6ec6c0f34765fc08a3caf3a85aebea"
+  },
+  "71": {
+    "answer": null,
+    "status": "conflicting_answers",
+    "note": "开头 FINAL 写 12，但后文明确说全部卖出、没有剩余；没有一致的末尾定稿答案。",
+    "text_sha256": "f8d926e755de40fa95ea6835016505214a8ec1f9acc2e5c074d26d9b5caaf622"
+  },
+  "73": {
+    "answer": null,
+    "status": "conflicting_answers",
+    "note": "开头 FINAL 写 12，但后文明确说全部卖出、没有剩余；没有一致的末尾定稿答案。",
+    "text_sha256": "f8d926e755de40fa95ea6835016505214a8ec1f9acc2e5c074d26d9b5caaf622"
+  },
+  "76": {
+    "answer": 15,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "dac5c3e35b0e8fca4ae5d13a46037d30ce80dcf34abf4fe39441045cc4697967"
+  },
+  "79": {
+    "answer": null,
+    "status": "no_definite_answer",
+    "note": "输出达到长度上限，在重复内容中结束，没有完成最终结论；不从题目或参考答案补全。",
+    "text_sha256": "15e1bb80e682779185065be8f0191acd7170003b0ef086fd048629949f2f861d"
+  },
+  "80": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "81": {
+    "answer": null,
+    "status": "no_definite_answer",
+    "note": "输出达到长度上限，在重复内容中结束，没有完成最终结论；不从题目或参考答案补全。",
+    "text_sha256": "c9000b8f8d325ae5454724f2c5d7012c0aeea5bc23b9936daf4a2420e79008a8"
+  },
+  "82": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "e8ac61999e4d3976f3e3b04801304845115d6436947483ed8f4700c19e717ff6"
+  },
+  "83": {
+    "answer": 5,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "2513027a8e0771e4b34180b22f95a845e1020cf7a2ef370d9226083c1c006f98"
+  },
+  "85": {
+    "answer": 20,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "5eb5c4b1f982f11f929b9e4d6518e86b529dc3829526e8557ec4a1d95b46c3dc"
+  },
+  "86": {
+    "answer": 20,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "5eb5c4b1f982f11f929b9e4d6518e86b529dc3829526e8557ec4a1d95b46c3dc"
+  },
+  "87": {
+    "answer": 17,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "a4a48a509522a1482a902591e5ef4a5b7663fbf16e392ac2f4a58ed24f7350a2"
+  },
+  "88": {
+    "answer": 10,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "292ce05352cc9ad7f67a2930c273728ef9d475915d2879b31b4ba15cbe020d19"
+  },
+  "89": {
+    "answer": 17,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "a4a48a509522a1482a902591e5ef4a5b7663fbf16e392ac2f4a58ed24f7350a2"
+  },
+  "90": {
+    "answer": 17,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "2b71c40b843cf4dec69bcc9a9b6c94b45c6d28e40f8cf5a031d63ab91f76270c"
+  },
+  "91": {
+    "answer": 184,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "a4459376627efdbd0e0116d94b1ee4b68ba0e165680860dfaffc2f64948e53a2"
+  },
+  "92": {
+    "answer": 290,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "5e20f115c760d327f77931fe7cee971c7ea553b1a641764a014a7f65184fc212"
+  },
+  "93": {
+    "answer": 0,
+    "status": "numeric_answer",
+    "note": "FINAL 不在最后一行；已阅读后文，其明确结论仍为该数值，没有另一确定最终答案。",
+    "text_sha256": "941c0768f443049127e0fdd097200e0c3a643f07621656da28f1a1ac08e52da3"
+  },
+  "94": {
+    "answer": null,
+    "status": "no_definite_answer",
+    "note": "输出达到长度上限，在重复内容中结束，没有完成最终结论；不从题目或参考答案补全。",
+    "text_sha256": "c9000b8f8d325ae5454724f2c5d7012c0aeea5bc23b9936daf4a2420e79008a8"
+  },
+  "96": {
+    "answer": 18,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "94946d8d238975ff6e32d1907464a635f422856f5ae9e3ae0e53e9e7f1ee92cb"
+  },
+  "101": {
+    "answer": 21,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "a5a288abb743e6928edeba7716f8e3b4edc53751bcb8b550f9dabefa390aba6d"
+  },
+  "102": {
+    "answer": 21,
+    "status": "numeric_answer",
+    "note": "前后 FINAL 候选不同；末尾明确完成的 FINAL 与该段推理结论一致，采用末尾数值。",
+    "text_sha256": "a5a288abb743e6928edeba7716f8e3b4edc53751bcb8b550f9dabefa390aba6d"
+  }
+}
