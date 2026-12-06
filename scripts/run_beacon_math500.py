@@ -23,7 +23,8 @@ from scripts.compare_baselines import outcome_summary
 PROMPT_TEMPLATE="Solve the following mathematics problem. Show your reasoning and put your final answer in \\boxed{{...}}.\n\n{problem}"
 # Keys that must match before --resume may append to an existing run.
 RESUME_KEYS=["model","offset","rows","max_new_tokens","decode_max","decode_min","thinking","dtype","prompt_template",
-             "decoding","temperature","top_p","top_k","min_p","seed"]
+             "decoding","temperature","top_p","top_k","min_p","seed","beacon_count","recent_count",
+             "protected_recent","ridge","update_states","diagnostic_shadow_caches"]
 
 
 def expected_rounds(fed,decode_max,decode_min):
@@ -77,6 +78,13 @@ def main():
     parser.add_argument("--top-k",type=int,default=20)
     parser.add_argument("--min-p",type=float,default=0.0)
     parser.add_argument("--seed",type=int,default=42,help="sampling seed for a task = seed + row; identical across methods")
+    # Press knobs (defaults = BeaconOBCachePress defaults, so old commands behave the same).
+    parser.add_argument("--beacon-count",type=int,default=16,help="historical beacon probes (beacon_* methods)")
+    parser.add_argument("--recent-count",type=int,default=16,help="recent probes; method 'recent' uses beacon+recent recent queries")
+    parser.add_argument("--protected-recent",type=int,default=16,help="most recent KV always kept; also OBCache scoring window")
+    parser.add_argument("--ridge",type=float,default=0.01)
+    parser.add_argument("--update-states",type=int,default=8,help="retained generated values adjusted per KV head")
+    parser.add_argument("--no-future-diagnostics",action="store_true",help="skip shadow caches used for next-query error")
     parser.add_argument("--max-new-tokens",type=int,default=384)
     parser.add_argument("--decode-max",type=int,default=128)
     parser.add_argument("--decode-min",type=int,default=96)
@@ -105,10 +113,9 @@ def main():
     cuda=args.device.startswith("cuda")
     config=vars(args)|dict(dataset="HuggingFaceH4/MATH-500",selection=("explicit rows" if args.rows else "contiguous rows [offset, offset+tasks)")+", no filtering by answers",
         row_ids=row_ids,seed_scheme=None if args.decoding=="greedy" else "torch.Generator(device) seeded with seed+row, same for every method",
-        thinking=thinking,beacon_count=16,recent_count=16,
-        protected_recent=16,ridge=0.01,update_states=8,prompt_protected=True,
+        thinking=thinking,prompt_protected=True,
         budget_scope="generated KV only; prompt KV fully retained; decode_min includes protected_recent",
-        diagnostic_shadow_caches=True,torch=torch.__version__,transformers=importlib.metadata.version("transformers"),
+        diagnostic_shadow_caches=not args.no_future_diagnostics,torch=torch.__version__,transformers=importlib.metadata.version("transformers"),
         math_verify=importlib.metadata.version("math-verify"),git_commit=git_commit(root),
         hostname=socket.gethostname(),slurm_job_id=os.environ.get("SLURM_JOB_ID"),
         gpu=torch.cuda.get_device_name(0) if cuda else None,
@@ -142,7 +149,9 @@ def main():
             ids=tokenizer(prompt,return_tensors="pt").input_ids.to(args.device)
             for method in args.methods:
                 if (task["unique_id"],method) in done: continue
-                press=BeaconOBCachePress(method=method,decode_max=args.decode_max,decode_min=args.decode_min)
+                press=BeaconOBCachePress(method=method,decode_max=args.decode_max,decode_min=args.decode_min,
+                    protected_recent=args.protected_recent,beacon_count=args.beacon_count,recent_count=args.recent_count,
+                    ridge=args.ridge,update_states=args.update_states,future_diagnostics=not args.no_future_diagnostics)
                 if cuda:
                     torch.cuda.synchronize()
                     torch.cuda.reset_peak_memory_stats()

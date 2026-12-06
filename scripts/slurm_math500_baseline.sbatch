@@ -10,6 +10,9 @@
 # Submit from the repository root (logs/ must exist), e.g.
 #   OUT=results/qwen3_4b_baseline_smoke TASKS=3 MAX_NEW=8192 sbatch scripts/slurm_math500_baseline.sbatch
 # Re-submitting with RESUME=1 and the same OUT continues an interrupted run.
+# NOTE: defaults below are NOT the team settings (e.g. DECODING defaults to greedy so
+# older commands keep their meaning). Always pass the settings in
+# reports/A_baseline_接口说明.md explicitly.
 set -euo pipefail
 
 MODEL_ID=${MODEL_ID:-Qwen/Qwen3-4B}
@@ -25,6 +28,7 @@ RESUME=${RESUME:-0}
 ROWS=${ROWS:-}                 # e.g. "1,9,11"; overrides TASKS/OFFSET
 DECODING=${DECODING:-greedy}  # greedy | sample (Qwen3-recommended T=0.6, top_p=0.95, top_k=20, min_p=0)
 SEED=${SEED:-42}
+RUNNER_ARGS=${RUNNER_ARGS:-}      # extra runner flags, e.g. "--ridge 0.1 --update-states 4"
 
 source ~/miniconda3/etc/profile.d/conda.sh
 conda activate obcache
@@ -47,4 +51,4 @@ EXTRA=""
 [ -n "$ROWS" ] && EXTRA="$EXTRA --rows $ROWS"
 python scripts/run_beacon_math500.py --model "$MODEL" --tasks "$TASKS" --offset "$OFFSET" \
   --max-new-tokens "$MAX_NEW" --decode-max "$DECODE_MAX" --decode-min "$DECODE_MIN" \
-  --thinking "$THINKING" --decoding "$DECODING" --seed "$SEED" --methods $METHODS --output "$OUT" $EXTRA
+  --thinking "$THINKING" --decoding "$DECODING" --seed "$SEED" --methods $METHODS --output "$OUT" $EXTRA $RUNNER_ARGS

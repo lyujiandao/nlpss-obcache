@@ -18,6 +18,6 @@
     "decision": null,
     "reviewer": null,
     "rationale": null,
-    "note": "Two boxed values in the final answer section; problem asks for all integers. Pending decision by D; must apply the same rule to every method."
+    "note": "Two boxed values in the final answer section; problem asks for all integers. Pending decision by D. A decision applies only to this record (source directory + unique_id + method); other methods, budgets or seeds need their own entries. The shared grading rule should still be applied consistently to every record."
   }
 ]
