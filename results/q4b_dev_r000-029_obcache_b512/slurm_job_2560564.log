@@ -1,0 +1,63 @@
+ga130
+job 2560564
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-63deaaeb-0851-3f28-8f3e-84d8758351ba)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-f6359fbc-a5fa-57a1-56b8-a67654a36ccc)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-b96a14d3-879d-920e-274f-84c29a2565bf)
+  MIG 3g.40gb     Device  0: (UUID: MIG-e6124ec9-3003-50fa-8944-1981c1365d7d)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5afedeaa-7a5c-b949-f5b2-aa9c37fbd107)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-512bad90-f2e7-fd5e-8536-4d3626a4c7e0)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-1b61a1f8-a51d-0d2c-48ae-c67b3bdc96d4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-7b521d21-3596-b589-6c1a-9fefc265c3f7)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-10a0fcce-8f26-fb74-7304-d14e1d3de512)
+torch 2.11.0+cu128 cuda 12.8 NVIDIA A100-SXM4-80GB MIG 3g.40gb 39.2 GiB
+10 math-grading checks passed
+10 checks passed
+model snapshot: /weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+0 obcache tokens 1486 stop eos cache 538 / 1562 rounds 8.0 cache_ok True graded True 83s
+1 obcache tokens 6172 stop eos cache 551 / 6311 rounds 45.0 cache_ok True graded True 347s
+2 obcache tokens 5034 stop eos cache 502 / 5110 rounds 36.0 cache_ok True graded True 284s
+3 obcache tokens 1443 stop eos cache 462 / 1486 rounds 8.0 cache_ok True graded True 82s
+4 obcache tokens 5866 stop eos cache 858 / 6234 rounds 42.0 cache_ok True graded True 332s
+5 obcache tokens 3685 stop eos cache 555 / 3755 rounds 25.0 cache_ok True graded True 205s
+6 obcache tokens 4506 stop eos cache 458 / 4554 rounds 32.0 cache_ok True graded True 250s
+7 obcache tokens 3616 stop eos cache 511 / 3711 rounds 25.0 cache_ok True graded True 202s
+8 obcache tokens 1507 stop eos cache 546 / 1570 rounds 8.0 cache_ok True graded True 86s
+9 obcache tokens 16384 stop length cache 690 / 16562 rounds 124.0 cache_ok True needs_review None 927s
+10 obcache tokens 16384 stop length cache 566 / 16438 rounds 124.0 cache_ok True needs_review None 913s
+11 obcache tokens 16384 stop length cache 600 / 16472 rounds 124.0 cache_ok True needs_review None 937s
+12 obcache tokens 4965 stop eos cache 585 / 5065 rounds 35.0 cache_ok True graded True 283s
+13 obcache tokens 2125 stop eos cache 665 / 2329 rounds 13.0 cache_ok True graded True 121s
+14 obcache tokens 3641 stop eos cache 583 / 3783 rounds 25.0 cache_ok True graded True 207s
+15 obcache tokens 16384 stop length cache 719 / 16591 rounds 124.0 cache_ok True needs_review None 931s
+16 obcache tokens 4977 stop eos cache 549 / 5029 rounds 35.0 cache_ok True graded True 283s
+17 obcache tokens 16384 stop length cache 752 / 16624 rounds 124.0 cache_ok True needs_review None 930s
+18 obcache tokens 16384 stop length cache 691 / 16563 rounds 124.0 cache_ok True needs_review None 918s
+19 obcache tokens 9475 stop eos cache 463 / 9551 rounds 71.0 cache_ok True graded True 538s
+20 obcache tokens 1335 stop eos cache 480 / 1376 rounds 7.0 cache_ok True graded True 76s
+21 obcache tokens 16384 stop length cache 570 / 16442 rounds 124.0 cache_ok True needs_review None 918s
+22 obcache tokens 3687 stop eos cache 643 / 3843 rounds 25.0 cache_ok True graded True 202s
+23 obcache tokens 3128 stop eos cache 497 / 3185 rounds 21.0 cache_ok True graded True 171s
+24 obcache tokens 2824 stop eos cache 524 / 2956 rounds 19.0 cache_ok True graded True 155s
+25 obcache tokens 16384 stop length cache 620 / 16492 rounds 124.0 cache_ok True needs_review None 897s
+26 obcache tokens 16384 stop length cache 593 / 16465 rounds 124.0 cache_ok True needs_review None 898s
+27 obcache tokens 1543 stop eos cache 501 / 1653 rounds 9.0 cache_ok True graded True 84s
+28 obcache tokens 1739 stop eos cache 523 / 1803 rounds 10.0 cache_ok True graded True 95s
+29 obcache tokens 1641 stop eos cache 596 / 1748 rounds 9.0 cache_ok True graded True 90s
+[
+  {
+    "method": "obcache",
+    "n": 30,
+    "confirmed_correct": 21,
+    "confirmed_wrong": 0,
+    "needs_review": 9,
+    "accuracy": null,
+    "accuracy_lower_bound": 0.7,
+    "accuracy_upper_bound": 1.0,
+    "truncated": 9,
+    "mean_generated_tokens": 7395.033333333334,
+    "cache_checks_passed": 30,
+    "layer_events": 58464,
+    "total_seconds": 12447.070199748996,
+    "peak_allocated_mib": 7855.9482421875
+  }
+]

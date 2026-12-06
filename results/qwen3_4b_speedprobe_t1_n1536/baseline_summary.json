@@ -1,0 +1,34 @@
+[
+  {
+    "method": "full",
+    "n": 1,
+    "confirmed_correct": 0,
+    "confirmed_wrong": 0,
+    "needs_review": 1,
+    "accuracy": null,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 1.0,
+    "truncated": 1,
+    "mean_generated_tokens": 1536.0,
+    "cache_checks_passed": 1,
+    "layer_events": 0,
+    "total_seconds": 54.677544987993315,
+    "peak_allocated_mib": 7932.98095703125
+  },
+  {
+    "method": "obcache",
+    "n": 1,
+    "confirmed_correct": 0,
+    "confirmed_wrong": 0,
+    "needs_review": 1,
+    "accuracy": null,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 1.0,
+    "truncated": 1,
+    "mean_generated_tokens": 1536.0,
+    "cache_checks_passed": 1,
+    "layer_events": 72,
+    "total_seconds": 87.04627544399409,
+    "peak_allocated_mib": 7883.7451171875
+  }
+]

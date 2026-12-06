@@ -1,5 +1,6 @@
 """Checks for online FPS, repeated decode eviction, unchanged prefix and GQA fitting."""
 import json
+import sys
 from pathlib import Path
 import torch
 from transformers import Qwen3Config,Qwen3ForCausalLM
@@ -93,9 +94,11 @@ def main():
         "absolute key positions remain correct after repeated eviction",
         "validated updates cannot increase selection-validation MSE",
         "independent next-query diagnostics execute and shadows are released"])
-    root=Path("results/beacon_obcache_math500_smoke")
-    root.mkdir(parents=True,exist_ok=True)
-    (root/"checks.json").write_text(json.dumps(dict(passed=checks),indent=2))
+    # Write only when asked, so re-running checks never touches archived results.
+    if len(sys.argv)>1:
+        root=Path(sys.argv[1])
+        root.mkdir(parents=True,exist_ok=True)
+        (root/"checks.json").write_text(json.dumps(dict(passed=checks),indent=2))
     print(f"{len(checks)} checks passed")
 
 

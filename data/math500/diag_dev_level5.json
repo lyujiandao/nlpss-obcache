@@ -1,0 +1,89 @@
+{
+  "name": "diag_dev_level5",
+  "description": "Decoding diagnostic subset fixed before any sampled run: all Level-5 problems among dev rows 0-29. Rule uses only dataset metadata (level). Note: chosen after the greedy dev results were known; 5 of these 10 were truncated under greedy (Full or OBCache). For decoding diagnosis only, not a performance estimate.",
+  "rule": "level == 5 within dev_r000-029",
+  "dataset": "HuggingFaceH4/MATH-500",
+  "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "file_sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+  "rows": [
+    1,
+    9,
+    11,
+    12,
+    15,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "tasks": [
+    {
+      "row": 1,
+      "unique_id": "test/intermediate_algebra/1994.json",
+      "subject": "Intermediate Algebra",
+      "level": 5
+    },
+    {
+      "row": 9,
+      "unique_id": "test/prealgebra/1139.json",
+      "subject": "Prealgebra",
+      "level": 5
+    },
+    {
+      "row": 11,
+      "unique_id": "test/intermediate_algebra/1197.json",
+      "subject": "Intermediate Algebra",
+      "level": 5
+    },
+    {
+      "row": 12,
+      "unique_id": "test/number_theory/737.json",
+      "subject": "Number Theory",
+      "level": 5
+    },
+    {
+      "row": 15,
+      "unique_id": "test/precalculus/990.json",
+      "subject": "Precalculus",
+      "level": 5
+    },
+    {
+      "row": 22,
+      "unique_id": "test/algebra/1837.json",
+      "subject": "Algebra",
+      "level": 5
+    },
+    {
+      "row": 23,
+      "unique_id": "test/algebra/2193.json",
+      "subject": "Algebra",
+      "level": 5
+    },
+    {
+      "row": 24,
+      "unique_id": "test/algebra/2427.json",
+      "subject": "Algebra",
+      "level": 5
+    },
+    {
+      "row": 25,
+      "unique_id": "test/intermediate_algebra/1388.json",
+      "subject": "Intermediate Algebra",
+      "level": 5
+    },
+    {
+      "row": 26,
+      "unique_id": "test/counting_and_probability/525.json",
+      "subject": "Counting & Probability",
+      "level": 5
+    }
+  ],
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "seed_rule": "seed = 42 + row, identical for every method"
+  }
+}

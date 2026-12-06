@@ -1,0 +1,55 @@
+ga130
+job 2558610
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-63deaaeb-0851-3f28-8f3e-84d8758351ba)
+  MIG 3g.40gb     Device  0: (UUID: MIG-8a1ae081-d9b6-5d18-9a86-37fe73a2c664)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-f6359fbc-a5fa-57a1-56b8-a67654a36ccc)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-b96a14d3-879d-920e-274f-84c29a2565bf)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5afedeaa-7a5c-b949-f5b2-aa9c37fbd107)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-512bad90-f2e7-fd5e-8536-4d3626a4c7e0)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-1b61a1f8-a51d-0d2c-48ae-c67b3bdc96d4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-7b521d21-3596-b589-6c1a-9fefc265c3f7)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-10a0fcce-8f26-fb74-7304-d14e1d3de512)
+torch 2.11.0+cu128 cuda 12.8 NVIDIA A100-SXM4-80GB MIG 3g.40gb 39.2 GiB
+10 math-grading checks passed
+10 checks passed
+model snapshot: /weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+0 full tokens 1809 stop eos cache 1885 / 1885 rounds 0.0 cache_ok True graded True 60s
+0 obcache tokens 1678 stop eos cache 986 / 1754 rounds 3.0 cache_ok True graded True 89s
+1 full tokens 5489 stop eos cache 5628 / 5628 rounds 0.0 cache_ok True graded True 185s
+1 obcache tokens 5362 stop eos cache 1149 / 5501 rounds 17.0 cache_ok True graded True 286s
+2 full tokens 2813 stop eos cache 2889 / 2889 rounds 0.0 cache_ok True graded True 92s
+2 obcache tokens 2864 stop eos cache 892 / 2940 rounds 8.0 cache_ok True graded True 159s
+[
+  {
+    "method": "full",
+    "n": 3,
+    "confirmed_correct": 3,
+    "confirmed_wrong": 0,
+    "needs_review": 0,
+    "accuracy": 1.0,
+    "accuracy_lower_bound": 1.0,
+    "accuracy_upper_bound": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 3370.3333333333335,
+    "cache_checks_passed": 3,
+    "layer_events": 0,
+    "total_seconds": 337.3341787690006,
+    "peak_allocated_mib": 8562.47705078125
+  },
+  {
+    "method": "obcache",
+    "n": 3,
+    "confirmed_correct": 3,
+    "confirmed_wrong": 0,
+    "needs_review": 0,
+    "accuracy": 1.0,
+    "accuracy_lower_bound": 1.0,
+    "accuracy_upper_bound": 1.0,
+    "truncated": 0,
+    "mean_generated_tokens": 3301.3333333333335,
+    "cache_checks_passed": 3,
+    "layer_events": 1008,
+    "total_seconds": 533.8611644140037,
+    "peak_allocated_mib": 7896.3955078125
+  }
+]

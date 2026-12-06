@@ -1,0 +1,23 @@
+[
+  {
+    "unique_id": "test/intermediate_algebra/1388.json",
+    "row": 25,
+    "method": "full",
+    "decoding": "sample",
+    "seed": 67,
+    "source": "results/q4b_diag_level5_sample_full_obcache_b512",
+    "grader_status": "needs_review",
+    "grader_reasons": [
+      "multiple_distinct_final_answers"
+    ],
+    "candidates": [
+      "-2",
+      "1"
+    ],
+    "gold": "1,-2",
+    "decision": null,
+    "reviewer": null,
+    "rationale": null,
+    "note": "Two boxed values in the final answer section; problem asks for all integers. Pending decision by D; must apply the same rule to every method."
+  }
+]

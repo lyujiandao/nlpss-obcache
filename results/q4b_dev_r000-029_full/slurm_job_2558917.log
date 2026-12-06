@@ -1,0 +1,63 @@
+ga130
+job 2558917
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-63deaaeb-0851-3f28-8f3e-84d8758351ba)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-f6359fbc-a5fa-57a1-56b8-a67654a36ccc)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-b96a14d3-879d-920e-274f-84c29a2565bf)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5afedeaa-7a5c-b949-f5b2-aa9c37fbd107)
+  MIG 3g.40gb     Device  0: (UUID: MIG-bc719a9d-7c49-5080-b525-ad4f129163e9)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-512bad90-f2e7-fd5e-8536-4d3626a4c7e0)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-1b61a1f8-a51d-0d2c-48ae-c67b3bdc96d4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-7b521d21-3596-b589-6c1a-9fefc265c3f7)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-10a0fcce-8f26-fb74-7304-d14e1d3de512)
+torch 2.11.0+cu128 cuda 12.8 NVIDIA A100-SXM4-80GB MIG 3g.40gb 39.2 GiB
+10 math-grading checks passed
+10 checks passed
+model snapshot: /weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+0 full tokens 1809 stop eos cache 1885 / 1885 rounds 0.0 cache_ok True graded True 60s
+1 full tokens 5489 stop eos cache 5628 / 5628 rounds 0.0 cache_ok True graded True 188s
+2 full tokens 2813 stop eos cache 2889 / 2889 rounds 0.0 cache_ok True graded True 92s
+3 full tokens 2296 stop eos cache 2339 / 2339 rounds 0.0 cache_ok True graded True 76s
+4 full tokens 4279 stop eos cache 4647 / 4647 rounds 0.0 cache_ok True graded True 143s
+5 full tokens 3423 stop eos cache 3493 / 3493 rounds 0.0 cache_ok True graded True 112s
+6 full tokens 3710 stop eos cache 3758 / 3758 rounds 0.0 cache_ok True graded True 123s
+7 full tokens 3651 stop eos cache 3746 / 3746 rounds 0.0 cache_ok True graded True 120s
+8 full tokens 1867 stop eos cache 1930 / 1930 rounds 0.0 cache_ok True graded True 61s
+9 full tokens 16384 stop length cache 16562 / 16562 rounds 0.0 cache_ok True needs_review None 849s
+10 full tokens 7806 stop eos cache 7860 / 7860 rounds 0.0 cache_ok True graded True 287s
+11 full tokens 9438 stop eos cache 9526 / 9526 rounds 0.0 cache_ok True graded True 377s
+12 full tokens 3956 stop eos cache 4056 / 4056 rounds 0.0 cache_ok True graded True 133s
+13 full tokens 1298 stop eos cache 1502 / 1502 rounds 0.0 cache_ok True graded True 44s
+14 full tokens 2319 stop eos cache 2461 / 2461 rounds 0.0 cache_ok True graded True 78s
+15 full tokens 4194 stop eos cache 4401 / 4401 rounds 0.0 cache_ok True graded True 141s
+16 full tokens 3672 stop eos cache 3724 / 3724 rounds 0.0 cache_ok True graded True 123s
+17 full tokens 5328 stop eos cache 5568 / 5568 rounds 0.0 cache_ok True graded True 184s
+18 full tokens 16384 stop length cache 16563 / 16563 rounds 0.0 cache_ok True needs_review None 856s
+19 full tokens 3953 stop eos cache 4029 / 4029 rounds 0.0 cache_ok True graded True 133s
+20 full tokens 2923 stop eos cache 2964 / 2964 rounds 0.0 cache_ok True graded True 98s
+21 full tokens 8041 stop eos cache 8099 / 8099 rounds 0.0 cache_ok True graded True 304s
+22 full tokens 6939 stop eos cache 7095 / 7095 rounds 0.0 cache_ok True graded True 253s
+23 full tokens 2323 stop eos cache 2380 / 2380 rounds 0.0 cache_ok True graded True 78s
+24 full tokens 3682 stop eos cache 3814 / 3814 rounds 0.0 cache_ok True graded True 122s
+25 full tokens 7487 stop eos cache 7595 / 7595 rounds 0.0 cache_ok True graded True 275s
+26 full tokens 16384 stop length cache 16465 / 16465 rounds 0.0 cache_ok True needs_review None 847s
+27 full tokens 1879 stop eos cache 1989 / 1989 rounds 0.0 cache_ok True graded True 62s
+28 full tokens 1874 stop eos cache 1938 / 1938 rounds 0.0 cache_ok True graded True 62s
+29 full tokens 1606 stop eos cache 1713 / 1713 rounds 0.0 cache_ok True graded True 53s
+[
+  {
+    "method": "full",
+    "n": 30,
+    "confirmed_correct": 27,
+    "confirmed_wrong": 0,
+    "needs_review": 3,
+    "accuracy": null,
+    "accuracy_lower_bound": 0.9,
+    "accuracy_upper_bound": 1.0,
+    "truncated": 3,
+    "mean_generated_tokens": 5240.233333333334,
+    "cache_checks_passed": 30,
+    "layer_events": 0,
+    "total_seconds": 6331.194970666984,
+    "peak_allocated_mib": 10275.93994140625
+  }
+]

@@ -1,0 +1,51 @@
+ga130
+job 2558428
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-63deaaeb-0851-3f28-8f3e-84d8758351ba)
+  MIG 3g.40gb     Device  0: (UUID: MIG-1ee387bd-c67f-57b2-9d4f-54c755183222)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-f6359fbc-a5fa-57a1-56b8-a67654a36ccc)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-b96a14d3-879d-920e-274f-84c29a2565bf)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5afedeaa-7a5c-b949-f5b2-aa9c37fbd107)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-512bad90-f2e7-fd5e-8536-4d3626a4c7e0)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-1b61a1f8-a51d-0d2c-48ae-c67b3bdc96d4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-7b521d21-3596-b589-6c1a-9fefc265c3f7)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-10a0fcce-8f26-fb74-7304-d14e1d3de512)
+torch 2.11.0+cu128 cuda 12.8 NVIDIA A100-SXM4-80GB MIG 3g.40gb 39.2 GiB
+10 math-grading checks passed
+10 checks passed
+model snapshot: /weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+0 full tokens 1536 stop length cache 1612 / 1612 rounds 0.0 cache_ok True needs_review None 55s
+0 obcache tokens 1536 stop length cache 1100 / 1612 rounds 2.0 cache_ok True needs_review None 87s
+[
+  {
+    "method": "full",
+    "n": 1,
+    "confirmed_correct": 0,
+    "confirmed_wrong": 0,
+    "needs_review": 1,
+    "accuracy": null,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 1.0,
+    "truncated": 1,
+    "mean_generated_tokens": 1536.0,
+    "cache_checks_passed": 1,
+    "layer_events": 0,
+    "total_seconds": 54.677544987993315,
+    "peak_allocated_mib": 7932.98095703125
+  },
+  {
+    "method": "obcache",
+    "n": 1,
+    "confirmed_correct": 0,
+    "confirmed_wrong": 0,
+    "needs_review": 1,
+    "accuracy": null,
+    "accuracy_lower_bound": 0.0,
+    "accuracy_upper_bound": 1.0,
+    "truncated": 1,
+    "mean_generated_tokens": 1536.0,
+    "cache_checks_passed": 1,
+    "layer_events": 72,
+    "total_seconds": 87.04627544399409,
+    "peak_allocated_mib": 7883.7451171875
+  }
+]
