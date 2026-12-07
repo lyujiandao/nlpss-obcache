@@ -7,7 +7,7 @@
 - **所有人**：按第 1.3 节取 `emily/a-baselines` 分支，在**自己的** Skipjack 账号上按第 3.1 节装环境、下载模型。每人同一时间只能提交 1 个 Slurm 任务。
 - **B、C**：现在就可以开始，不用等 A 的补跑。先用 512→384 预算在第 0、3 行上各做一次小检查（第 3.3 节），测清楚补偿方法在 GPU 上的速度和接受率，再跑完整开发集。改代码前先看第 4 节：两人会改同一个文件。
 - **D**：先处理第 25 行的评分复核（`reports/D_评分复核_row25.md`），用 `scripts/check_run.py` 核对已有结果目录（第 5.2 节），开始搭报告框架。
-- **A**：盯完采样补跑，核实后合并出三组 baseline 的 30 题汇总，补交到同一分支。
+- **A**：采样补跑已完成，三组 baseline（Full、OBCache 512→384、OBCache 1024→768）的 30 题对照见 `results/q4b_dev_sample_compare.md` 和第 5.4 节。接下来支持 B/C 跑通、维护 runner。
 
 ---
 
@@ -22,8 +22,7 @@
 
 | 状态 | 内容 |
 |---|---|
-| 已完成并核实 | Qwen3-4B 在 Skipjack 上跑通；Full 不删除、OBCache 按预算删除（cache 大小和删除轮数逐条检查）；greedy 下 Full 和 OBCache 512→384 跑完开发集 30 题；采样与 greedy 在 10 道 Level 5 题上的配对诊断（Full + OBCache 512→384）；runner 支持采样、`--rows`、续跑、补偿超参数命令行参数 |
-| 正在运行（A 的账号，登录节点上的接力脚本） | 采样开发集补跑，共 70 次生成，依次为：① Full 补其余 20 题（job 2583830，写本文时已到第 28 行）② OBCache 512→384 补其余 20 题 ③ OBCache 1024→768 全部 30 题。预计 12-07 完成，以日志为准 |
+| 已完成并核实 | Qwen3-4B 在 Skipjack 上跑通；Full 不删除、OBCache 按预算删除（cache 大小和删除轮数逐条检查）；greedy 下 Full 和 OBCache 512→384 跑完开发集 30 题；采样与 greedy 在 10 道 Level 5 题上的配对诊断（Full + OBCache 512→384）；**采样开发集 30 题三组 baseline：Full、OBCache 512→384、OBCache 1024→768**（2026-12-06 补跑完成，job 2583830、2586256、2593800，见第 5.4 节）；runner 支持采样、`--rows`、续跑、补偿超参数命令行参数 |
 | 代码已就绪，但还**没有**在 Qwen3-4B 上跑过 | 三种补偿方法 `recent`、`beacon_always`、`beacon_validated`。只在 CPU 上用 Qwen3-0.6B 做过逻辑检查（第 3.6 节），不能当实验结果 |
 | 未开始（按组内约定暂不启动） | 正式 100 题评测、LongBench、第二个模型、大规模调参 |
 
@@ -57,7 +56,7 @@ git pull --ff-only                  # 本地已有这个分支时，用这一句
 | 生成上限 | `max_new_tokens=16384` | |
 | KV 预算 | 题目（prompt）KV 全部保留，**只给生成 KV 设预算**：某层生成 KV 达到 `decode_max` 时删到 `decode_min`，其中包含强制保留的最近 `protected_recent=16` 个位置 | 每层 cache 不超过 `prompt + decode_max − 1`。预算是固定 token 数，不是比例 |
 | 调试预算 | 512→384 | 先用它在开发集上调试 |
-| 1024→768 | OBCache 采样 30 题正在跑，还没有结果 | 不要因为它删得少就排除，也不要因为 512 掉分多就选 512 |
+| 1024→768 | OBCache 采样 30 题已完成（第 5.4 节） | 不要因为它删得少就排除，也不要因为 512 掉分多就选 512 |
 | 正式预算 | **待组内决定** | 见文末“待决定事项” |
 | 补偿超参数 | `beacon_count=16`、`recent_count=16`、`ridge=0.01`、`update_states=8`、开启 future diagnostics | 改动只用于消融，必须写进报告 |
 
@@ -88,7 +87,7 @@ runner 和 sbatch 的默认值为了让旧命令保持原意，都**不等于**�
 
 runner 新增的 `--beacon-count`、`--recent-count`、`--protected-recent`、`--ridge`、`--update-states`、`--no-future-diagnostics` 默认值和原来写死的值完全相同。这几个值会写进 `config.json`，续跑时也会核对。
 
-注意：这次提交改了 runner，所以它的 sha256 和已提交的采样结果目录里记录的 `64e5e33f…` 不同。改的只是参数入口，默认行为不变（在集群隔离副本 `~/obc-test` 里核对过：greedy 输出逐字一致，见第 3.6 节）。正在跑的补跑仍用旧版 runner，补跑结束前 A 不会更新集群上的那份代码。
+注意：这次提交改了 runner，所以它的 sha256 和已提交的采样结果目录里记录的 `64e5e33f…` 不同。改的只是参数入口，默认行为不变（在集群隔离副本 `~/obc-test` 里核对过：greedy 输出逐字一致，见第 3.6 节）。A 的所有采样 baseline（诊断 10 题和三组补跑）都是用旧版 runner `64e5e33f…` 跑的；B/C 用新版 runner 跑出的结果，`code_sha256.json` 里的 runner 哈希会不同，这是预期的，press 文件哈希不变（`281249ba…`）就说明删除逻辑相同。
 
 ---
 
@@ -304,7 +303,16 @@ runner 把 `events`（含每个 head 的 `accepted/skipped/before/candidate/fina
 
 每个结果目录包含：`config.json`（实际设置）、`tasks.json`（题目）、`records.jsonl`（每个（题目, 方法）一条，含全文、评分、停止原因、cache 检查、删除事件、耗时、显存）、`baseline_summary.json`、`screening.json`（待复核条目）、`code_sha256.json`、`slurm_job_*.log`。
 
-正在运行（A 的账号，跑完、核实后补交）：`results/q4b_dev_sample_full_rest20`、`results/q4b_dev_sample_obcache_b512_rest20`、`results/q4b_dev_sample_obcache_b1024_all30`。其中 rest20 指开发集里不在诊断子集中的 20 行。采样版 30 题结果由“诊断子集 10 题 + rest20”合并得到，命令如下（同一（题目, 方法）不会被重复计数，设置不一致会直接报错）：
+采样补跑（2026-12-06 完成，每个目录都通过 `check_run.py`，与诊断目录用的是同一版代码，runner 哈希 `64e5e33f…`）：
+
+| 目录 | 内容 | job |
+|---|---|---|
+| `results/q4b_dev_sample_full_rest20/` | 采样，Full，开发集中不在诊断子集里的 20 行 | 2583830 |
+| `results/q4b_dev_sample_obcache_b512_rest20/` | 采样，OBCache 512→384，同样 20 行 | 2586256 |
+| `results/q4b_dev_sample_obcache_b1024_all30/` | 采样，OBCache 1024→768，开发集全部 30 行 | 2593800 |
+| `results/q4b_dev_sample_compare.md/.json` | 采样开发集 30 题三组 baseline 的逐题比较 | — |
+
+采样版 30 题结果由“诊断子集 10 题 + rest20”合并得到（两部分行号不重叠，合起来正好是第 0–29 行）。`q4b_dev_sample_compare.md` 就是用下面这条命令生成的（同一（题目, 方法）不会被重复计数，设置不一致会直接报错）：
 
 ```bash
 python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
@@ -351,6 +359,16 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 | greedy，30 题 | OBCache 512→384 | 21 | 0 | 9（多出第 10、11、15、17、21、25 行） | 0 | 0.700 | 7395 |
 | 采样，诊断子集 10 题 | Full | 6 | 1（第 11 行） | 2（第 9、26 行） | 1（第 25 行） | 0.600 | 7114 |
 | 采样，诊断子集 10 题 | OBCache 512→384 | 5 | 0 | 5（第 9、11、15、25、26 行） | 0 | 0.500 | 10457 |
+| **采样，30 题** | Full | 24 | 1（第 11 行） | 4（第 7、9、18、26 行） | 1（第 25 行） | 0.800 | 5223 |
+| **采样，30 题** | OBCache 512→384 | 21 | 0 | 9（第 9、10、11、15、17、18、21、25、26 行） | 0 | 0.700 | 7433 |
+| **采样，30 题** | OBCache 1024→768 | 24 | 0 | 6（第 9、11、17、18、21、26 行） | 0 | 0.800 | 6141 |
+
+采样 30 题的总耗时（3g.40gb，含诊断与 beacon 池维护）：Full 111.7 分钟，OBCache 512→384 208.1 分钟，OBCache 1024→768 167.2 分钟。两种预算下 30 题**全部**触发了删除，所以“仅限触发删除的题目”的补充分析和主结果相同。第 25 行 Full 的判定还在等 D，判定前按“其他待复核”计，不算正确。
+
+采样 30 题的观察（单种子，只是观察）：
+- 按 Full 有没有解出来分开看：Full 答对的 24 题里，512→384 截断了 4 题（第 10、15、17、21 行），1024→768 截断了 2 题（第 17、21 行）；反过来，Full 截断的第 7 行，两种预算都答对了；Full 待复核的第 25 行，1024→768 答对了。
+- 1024→768 的预算内正确率和 Full 相同（0.800），但失败的题目不是同一批。单种子、30 题，不能据此说 1024→768 没有损失。Full 在第 7 行截断（greedy 下 3651 token 就答对了），也说明采样本身的波动不小。
+- 错误答案只有 Full 第 11 行一题；两种压缩预算的失败全部是写满 16384 token 仍没有最终答案。
 
 - greedy 下压缩伴随更多截断和更长的生成；这一轮没出现错误最终答案，但这不能推广成“压缩不会导致答错”。“压缩丢掉了中间推理信息，导致模型反复推导”只是待检验的假设。
 - 采样消除了 greedy 下的两处逐字循环（Full 第 9 行、OBCache 第 15 行），但 OBCache 截断的题和 greedy 下是同一组。这不能说明循环只有一个成因。
@@ -370,14 +388,14 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 
 | 时间 | A | B | C | D |
 |---|---|---|---|---|
-| 第 1 天 | 交接文档；监控补跑 | 装环境；读 `fit_values`；补偿方法小检查（ROWS=0,3，512→384），测速 | 装环境；读 probe 池和接受逻辑；小检查；核对拟合组/验证组互斥、绝对位置正确 | 第 25 行判定；用 `check_run.py` 核对已有目录；报告框架和 Related Work |
-| 第 2 天 | 补跑完成 → 核实、合并 → 三组 baseline 的 30 题汇总并推送；组内定正式预算 | `beacon_validated` 开发集 30 题（512→384） | `recent`、`beacon_always` 开发集 30 题（512→384） | 对新目录评分、复核；统一表格 |
+| 第 1 天 | 交接文档；采样补跑完成、核实、合并出三组 baseline 的 30 题对照并推送 | 装环境；读 `fit_values`；补偿方法小检查（ROWS=0,3，512→384），测速 | 装环境；读 probe 池和接受逻辑；小检查；核对拟合组/验证组互斥、绝对位置正确 | 第 25 行判定；用 `check_run.py` 核对已有目录；报告框架和 Related Work |
+| 第 2 天 | 组内定正式预算；协助 B/C 跑通、处理 runner 问题 | `beacon_validated` 开发集 30 题（512→384） | `recent`、`beacon_always` 开发集 30 题（512→384） | 对新目录评分、复核；统一表格 |
 | 第 3 天 | 正式预算如果不是 512→384，补齐对应的 baseline；处理 runner 问题 | 正式预算下补跑（如有需要）；有余力做一项小消融（ridge 或 update_states） | 正式预算下补跑（如有需要）；接受率和下一个 query 误差的分析 | 图表、失败案例、统计 |
 | 第 4 天 | 写模型/baseline 设置、结果和限制 | 写 Compensation Methods 及结果 | 写 Probe Construction、Validation 及结果 | 统稿、Contributions、引用、提交检查；poster 按实际截止时间安排 |
 
 - 上表中 B、C 的跑题分工是**建议**（每个配置只由一个人跑，避免重复），请组内确认。C 负责的两项核心消融是：`recent` 对 `beacon_validated`（都做验证，probe 总数都是 32），以及 `beacon_always` 对 `beacon_validated`。
 - 优先级：先完成同一预算下 Full / OBCache / 三种补偿方法在 30 题上的完整对照；再考虑第二个预算；最后才是消融。正式 100 题、LongBench、第二个模型、大规模调参暂不启动。
-- B、C 现在就可以开始：512→384 的 OBCache 采样 30 题结果会在补跑第 ② 阶段结束后齐全，不需要等第 ③ 阶段。
+- B、C 现在就可以开始：Full、OBCache 512→384、OBCache 1024→768 的采样 30 题结果都已齐全。
 
 ---
 
@@ -386,12 +404,12 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 - “push 后通过 PR 交给组员检查”：分支已经推送，**PR 还没开**，也没有合并到 main。
 - D 部分“在 `results/manual_reviews.json` 记录并统一应用”：评分**规则**统一适用，但每条人工判定只对它对应的那一条记录生效（同一结果目录、同一题、同一方法），不会自动套用到其他方法、预算或种子上（第 5.3 节）。
 - C 部分 recent-only 对 historical+recent 的比较：代码里的 `recent` 方法本来就做验证，所以与之对比的应是 `beacon_validated`。两者 probe 总数都是 32，满足“相同验证开关、相同 probe 总预算”。目前没有“recent + 不验证”这个组合。
-- “已完成：greedy 下 Full/OBCache 各 30 题”：其中 OBCache 是 512→384 预算。1024→768 只做过 3 题的 greedy smoke，30 题采样正在跑。
+- “已完成：greedy 下 Full/OBCache 各 30 题”：其中 OBCache 是 512→384 预算。1024→768 的 greedy 只做过 3 题 smoke；采样 30 题已于 12-06 完成。
 - 补充：sbatch 默认 `MAX_NEW=8192`、`DECODING=greedy`，都不是组内设置，必须显式传（第 2.1 节）。
 
 ## 待组内决定的事项
 
-1. 正式预算：512→384、1024→768，还是两个都用；要不要加 2048→1536。建议等 1024→768 结果出来后再定，依据是 Full 和 OBCache 之间是否有可测出的差距，不是“哪个掉分多”。
+1. 正式预算：512→384、1024→768，还是两个都用；要不要加 2048→1536。依据是 Full 和 OBCache 之间是否有可测出的差距，不是“哪个掉分多”。采样 30 题的结果（第 5.4 节）：Full 24、512→384 21、1024→768 24（答对题数）；1024→768 的总数与 Full 持平，但失败的题目不同。
 2. 种子数：维持单种子（42+行号），还是在时间允许时加第二个种子。
 3. 正式评估题集：只用开发集 30 题（结论标为探索性），还是另外预先固定一个没调过参的小题集（选题规则要在看结果之前定）。
 4. `max_new_tokens=16384` 是否保持不变。

@@ -1,0 +1,53 @@
+[
+  {
+    "method": "Full/sample",
+    "decoding": "sample",
+    "n": 30,
+    "correct": 24,
+    "wrong_answer": 1,
+    "truncated_no_answer": 4,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 1,
+    "accuracy_within_budget": 0.8,
+    "evicted_tasks": 0,
+    "cache_checks_passed": 30,
+    "mean_tokens": 5223.333333333333,
+    "total_minutes": 111.69896601029784,
+    "tokens_per_second": 23.38129671160868
+  },
+  {
+    "method": "obcache(512->384)/sample",
+    "decoding": "sample",
+    "n": 30,
+    "correct": 21,
+    "wrong_answer": 0,
+    "truncated_no_answer": 9,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 0,
+    "accuracy_within_budget": 0.7,
+    "evicted_tasks": 30,
+    "cache_checks_passed": 30,
+    "mean_tokens": 7432.833333333333,
+    "total_minutes": 208.08337259306668,
+    "tokens_per_second": 17.860228908989228
+  },
+  {
+    "method": "obcache(1024->768)/sample",
+    "decoding": "sample",
+    "n": 30,
+    "correct": 24,
+    "wrong_answer": 0,
+    "truncated_no_answer": 6,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 0,
+    "accuracy_within_budget": 0.8,
+    "evicted_tasks": 30,
+    "cache_checks_passed": 30,
+    "mean_tokens": 6140.633333333333,
+    "total_minutes": 167.23869552269898,
+    "tokens_per_second": 18.358889113972662
+  }
+]
