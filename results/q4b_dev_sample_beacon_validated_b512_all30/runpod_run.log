@@ -1,0 +1,155 @@
++++ dirname /workspace/obcache-b-dev30.zzQEexQj/run.sh
+++ cd /workspace/obcache-b-dev30.zzQEexQj
+++ pwd
++ work=/workspace/obcache-b-dev30.zzQEexQj
++ trap 'echo "$?" > "$work/exit_code"' EXIT
++ base=/workspace/obcache-b-row000.EHX1klfT
++ cd /workspace/obcache-b-row000.EHX1klfT/repo
++ source /workspace/obcache-b-row000.EHX1klfT/venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV=/workspace/obcache-b-row000.EHX1klfT/venv
+++ VIRTUAL_ENV=/workspace/obcache-b-row000.EHX1klfT/venv
+++ _OLD_VIRTUAL_PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/workspace/obcache-b-row000.EHX1klfT/venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ hash -r
++ export HF_HUB_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1 TOKENIZERS_PARALLELISM=false PYTHONPATH=/workspace/obcache-b-row000.EHX1klfT/repo
++ HF_HUB_OFFLINE=1
++ PYTHONDONTWRITEBYTECODE=1
++ TOKENIZERS_PARALLELISM=false
++ PYTHONPATH=/workspace/obcache-b-row000.EHX1klfT/repo
++ MODEL=/workspace/obcache-b-row000.EHX1klfT/hf/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+++ find -L /workspace/obcache-b-row000.EHX1klfT/hf/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c -maxdepth 1 -name '*.safetensors'
+++ wc -l
++ test 3 -eq 3
++ nvidia-smi
++ python -m pip freeze
+++ seq -s, 0 29
++ python -u scripts/run_beacon_math500.py --model /workspace/obcache-b-row000.EHX1klfT/hf/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c --rows 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29 --max-new-tokens 16384 --decode-max 512 --decode-min 384 --thinking on --decoding sample --temperature 0.6 --top-p 0.95 --top-k 20 --min-p 0 --seed 42 --device cuda --dtype float16 --beacon-count 16 --recent-count 16 --protected-recent 16 --ridge 0.01 --update-states 8 --methods obcache beacon_validated --output /workspace/obcache-b-dev30.zzQEexQj/results
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<02:46,  2.39it/s]Loading weights:  20%|██        | 80/398 [00:00<00:01, 187.35it/s]Loading weights:  29%|██▉       | 116/398 [00:00<00:01, 162.62it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 189.24it/s]Loading weights:  43%|████▎     | 173/398 [00:01<00:01, 205.16it/s]Loading weights:  51%|█████     | 201/398 [00:01<00:00, 218.73it/s]Loading weights:  59%|█████▉    | 234/398 [00:01<00:00, 240.14it/s]Loading weights:  66%|██████▌   | 262/398 [00:01<00:00, 247.63it/s]Loading weights:  73%|███████▎  | 290/398 [00:01<00:00, 220.12it/s]Loading weights:  81%|████████  | 322/398 [00:01<00:00, 240.01it/s]Loading weights:  87%|████████▋ | 348/398 [00:01<00:00, 244.52it/s]Loading weights:  95%|█████████▍| 377/398 [00:01<00:00, 248.43it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 207.80it/s]
+0 obcache tokens 1484 stop eos cache 536 / 1560 rounds 8.0 cache_ok True graded True 95s
+0 beacon_validated tokens 1961 stop eos cache 501 / 2037 rounds 12.0 cache_ok True graded True 128s
+1 obcache tokens 6600 stop eos cache 595 / 6739 rounds 48.0 cache_ok True graded True 423s
+1 beacon_validated tokens 2832 stop eos cache 539 / 2971 rounds 19.0 cache_ok True graded True 187s
+2 obcache tokens 4236 stop eos cache 472 / 4312 rounds 30.0 cache_ok True graded True 270s
+2 beacon_validated tokens 4161 stop eos cache 525 / 4237 rounds 29.0 cache_ok True graded True 273s
+3 obcache tokens 1997 stop eos cache 504 / 2040 rounds 12.0 cache_ok True graded True 127s
+3 beacon_validated tokens 1918 stop eos cache 553 / 1961 rounds 11.0 cache_ok True graded True 125s
+4 obcache tokens 9047 stop eos cache 839 / 9415 rounds 67.0 cache_ok True graded True 590s
+4 beacon_validated tokens 4697 stop eos cache 841 / 5065 rounds 33.0 cache_ok True graded True 316s
+5 obcache tokens 2780 stop eos cache 546 / 2850 rounds 18.0 cache_ok True graded True 178s
+5 beacon_validated tokens 3543 stop eos cache 541 / 3613 rounds 24.0 cache_ok True graded True 234s
+6 obcache tokens 3770 stop eos cache 490 / 3818 rounds 26.0 cache_ok True graded True 240s
+6 beacon_validated tokens 2891 stop eos cache 507 / 2939 rounds 19.0 cache_ok True graded True 189s
+7 obcache tokens 4065 stop eos cache 576 / 4160 rounds 28.0 cache_ok True graded True 259s
+7 beacon_validated tokens 4161 stop eos cache 544 / 4256 rounds 29.0 cache_ok True graded True 274s
+8 obcache tokens 1669 stop eos cache 452 / 1732 rounds 10.0 cache_ok True graded True 106s
+8 beacon_validated tokens 1674 stop eos cache 457 / 1737 rounds 10.0 cache_ok True graded True 109s
+9 obcache tokens 16384 stop length cache 690 / 16562 rounds 124.0 cache_ok True needs_review None 1056s
+9 beacon_validated tokens 16384 stop length cache 690 / 16562 rounds 124.0 cache_ok True needs_review None 1091s
+10 obcache tokens 16384 stop length cache 566 / 16438 rounds 124.0 cache_ok True needs_review None 1044s
+10 beacon_validated tokens 16384 stop length cache 566 / 16438 rounds 124.0 cache_ok True needs_review None 1078s
+11 obcache tokens 16384 stop length cache 600 / 16472 rounds 124.0 cache_ok True needs_review None 1047s
+11 beacon_validated tokens 16384 stop length cache 600 / 16472 rounds 124.0 cache_ok True needs_review None 1083s
+12 obcache tokens 5936 stop eos cache 532 / 6036 rounds 43.0 cache_ok True graded True 380s
+12 beacon_validated tokens 4916 stop eos cache 536 / 5016 rounds 35.0 cache_ok True graded True 324s
+13 obcache tokens 1304 stop eos cache 612 / 1508 rounds 7.0 cache_ok True graded True 84s
+13 beacon_validated tokens 1435 stop eos cache 615 / 1639 rounds 8.0 cache_ok True graded True 95s
+14 obcache tokens 2722 stop eos cache 560 / 2864 rounds 18.0 cache_ok True graded True 174s
+14 beacon_validated tokens 2982 stop eos cache 564 / 3124 rounds 20.0 cache_ok True graded True 197s
+15 obcache tokens 16384 stop length cache 719 / 16591 rounds 124.0 cache_ok True needs_review None 1057s
+15 beacon_validated tokens 16384 stop length cache 719 / 16591 rounds 124.0 cache_ok True needs_review None 1093s
+16 obcache tokens 2676 stop eos cache 552 / 2728 rounds 17.0 cache_ok True graded True 170s
+16 beacon_validated tokens 3402 stop eos cache 510 / 3454 rounds 23.0 cache_ok True graded True 223s
+17 obcache tokens 16384 stop length cache 752 / 16624 rounds 124.0 cache_ok True needs_review None 1059s
+17 beacon_validated tokens 16136 stop eos cache 632 / 16376 rounds 123.0 cache_ok True graded True 1079s
+18 obcache tokens 16384 stop length cache 691 / 16563 rounds 124.0 cache_ok True needs_review None 1052s
+18 beacon_validated tokens 16384 stop length cache 691 / 16563 rounds 124.0 cache_ok True needs_review None 1088s
+19 obcache tokens 7801 stop eos cache 581 / 7877 rounds 57.0 cache_ok True graded True 497s
+19 beacon_validated tokens 12980 stop eos cache 512 / 13056 rounds 98.0 cache_ok True graded True 855s
+20 obcache tokens 3801 stop eos cache 514 / 3842 rounds 26.0 cache_ok True graded True 241s
+20 beacon_validated tokens 2574 stop eos cache 439 / 2615 rounds 17.0 cache_ok True graded True 168s
+21 obcache tokens 16384 stop length cache 570 / 16442 rounds 124.0 cache_ok True needs_review None 1044s
+21 beacon_validated tokens 16384 stop length cache 570 / 16442 rounds 124.0 cache_ok True needs_review None 1078s
+22 obcache tokens 4334 stop eos cache 650 / 4490 rounds 30.0 cache_ok True graded True 278s
+22 beacon_validated tokens 2862 stop eos cache 586 / 3018 rounds 19.0 cache_ok True graded True 189s
+23 obcache tokens 1922 stop eos cache 443 / 1979 rounds 12.0 cache_ok True graded True 122s
+23 beacon_validated tokens 3008 stop eos cache 505 / 3065 rounds 20.0 cache_ok True graded True 197s
+24 obcache tokens 5081 stop eos cache 605 / 5213 rounds 36.0 cache_ok True graded True 325s
+24 beacon_validated tokens 9952 stop eos cache 612 / 10084 rounds 74.0 cache_ok True graded True 658s
+25 obcache tokens 16384 stop length cache 620 / 16492 rounds 124.0 cache_ok True needs_review None 1048s
+25 beacon_validated tokens 16384 stop length cache 620 / 16492 rounds 124.0 cache_ok True needs_review None 1083s
+26 obcache tokens 16384 stop length cache 593 / 16465 rounds 124.0 cache_ok True needs_review None 1046s
+26 beacon_validated tokens 16384 stop length cache 593 / 16465 rounds 124.0 cache_ok True needs_review None 1080s
+27 obcache tokens 1425 stop eos cache 511 / 1535 rounds 8.0 cache_ok True graded True 91s
+27 beacon_validated tokens 1232 stop eos cache 574 / 1342 rounds 6.0 cache_ok True graded True 80s
+28 obcache tokens 1760 stop eos cache 544 / 1824 rounds 10.0 cache_ok True graded True 112s
+28 beacon_validated tokens 2338 stop eos cache 482 / 2402 rounds 15.0 cache_ok True graded True 153s
+29 obcache tokens 1469 stop eos cache 552 / 1576 rounds 8.0 cache_ok True graded True 93s
+29 beacon_validated tokens 1429 stop eos cache 512 / 1536 rounds 8.0 cache_ok True graded True 93s
+[
+  {
+    "method": "obcache",
+    "n": 30,
+    "correct": 21,
+    "wrong_answer": 0,
+    "truncated_no_answer": 9,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 0,
+    "accuracy_within_budget": 0.7,
+    "mean_generated_tokens": 7444.5,
+    "cache_checks_passed": 30,
+    "layer_events": 58860,
+    "total_seconds": 14307.814187286887,
+    "peak_allocated_mib": 7855.9482421875
+  },
+  {
+    "method": "beacon_validated",
+    "n": 30,
+    "correct": 22,
+    "wrong_answer": 0,
+    "truncated_no_answer": 8,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 0,
+    "accuracy_within_budget": 0.7333333333333333,
+    "mean_generated_tokens": 7471.866666666667,
+    "cache_checks_passed": 30,
+    "layer_events": 59184,
+    "total_seconds": 14817.212453614222,
+    "peak_allocated_mib": 8153.6357421875
+  }
+]
++ python -u scripts/check_run.py /workspace/obcache-b-dev30.zzQEexQj/results
+settings: {"model": "/workspace/obcache-b-row000.EHX1klfT/hf/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c", "row_ids": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29], "methods": ["obcache", "beacon_validated"], "thinking": true, "decoding": "sample", "temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0, "seed": 42, "max_new_tokens": 16384, "decode_max": 512, "decode_min": 384, "protected_recent": 16, "beacon_count": 16, "recent_count": 16, "ridge": 0.01, "update_states": 8, "diagnostic_shadow_caches": true, "dtype": "float16", "slurm_job_id": null, "git_commit": "35e8853bd2801057ca1ef6310dc0ee3ce903f1aa"}
+code_sha256: {'kvpress/presses/beacon_obcache_press.py': '281249bab85f', 'evaluation/math500_grading.py': 'b6f706dca34d', 'scripts/run_beacon_math500.py': '889dbe3cdc95'}
+
+[obcache] records 30/30; stop {'eos': 21, 'length': 9}; evicted 30/30; cache_ok 30/30
+  correct 21  wrong 0  truncated_no_answer 9  no_answer 0  review 0  accuracy_within_budget 0.700
+  truncated rows [9, 10, 11, 15, 17, 18, 21, 25, 26]; mean tokens 7444; total 238.5 min; peak allocated 7856 MiB
+
+[beacon_validated] records 30/30; stop {'eos': 22, 'length': 8}; evicted 30/30; cache_ok 30/30
+  correct 22  wrong 0  truncated_no_answer 8  no_answer 0  review 0  accuracy_within_budget 0.733
+  truncated rows [9, 10, 11, 15, 18, 21, 25, 26]; mean tokens 7472; total 247.0 min; peak allocated 8154 MiB
+  compensation: head-events 473472, skipped 0, accepted 389157/473472 (82.2%)
+  next-query error (not used for acceptance): mean before 1.316e-04, after 1.261e-04, improved 40293/59184
+
+CHECK_PASSED
++ echo 0

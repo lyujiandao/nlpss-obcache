@@ -1,0 +1,125 @@
+{
+  "total": 30,
+  "pending": [
+    {
+      "task": 9,
+      "method": "beacon_validated",
+      "grading": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_line",
+        "candidates": [],
+        "correct": null,
+        "reasons": [
+          "no_explicit_final_answer",
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 10,
+      "method": "beacon_validated",
+      "grading": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_line",
+        "candidates": [],
+        "correct": null,
+        "reasons": [
+          "no_explicit_final_answer",
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 11,
+      "method": "beacon_validated",
+      "grading": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_line",
+        "candidates": [],
+        "correct": null,
+        "reasons": [
+          "no_explicit_final_answer",
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 15,
+      "method": "beacon_validated",
+      "grading": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_line",
+        "candidates": [],
+        "correct": null,
+        "reasons": [
+          "no_explicit_final_answer",
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 18,
+      "method": "beacon_validated",
+      "grading": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_line",
+        "candidates": [],
+        "correct": null,
+        "reasons": [
+          "no_explicit_final_answer",
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 21,
+      "method": "beacon_validated",
+      "grading": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_line",
+        "candidates": [],
+        "correct": null,
+        "reasons": [
+          "no_explicit_final_answer",
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 25,
+      "method": "beacon_validated",
+      "grading": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_line",
+        "candidates": [],
+        "correct": null,
+        "reasons": [
+          "no_explicit_final_answer",
+          "generation_limit_reached"
+        ]
+      }
+    },
+    {
+      "task": 26,
+      "method": "beacon_validated",
+      "grading": {
+        "status": "needs_review",
+        "answer": null,
+        "source": "final_line",
+        "candidates": [],
+        "correct": null,
+        "reasons": [
+          "no_explicit_final_answer",
+          "generation_limit_reached"
+        ]
+      }
+    }
+  ]
+}

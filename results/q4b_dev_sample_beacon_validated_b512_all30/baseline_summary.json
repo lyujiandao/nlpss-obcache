@@ -1,0 +1,18 @@
+[
+  {
+    "method": "beacon_validated",
+    "n": 30,
+    "correct": 22,
+    "wrong_answer": 0,
+    "truncated_no_answer": 8,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 0,
+    "accuracy_within_budget": 0.7333333333333333,
+    "mean_generated_tokens": 7471.866666666667,
+    "cache_checks_passed": 30,
+    "layer_events": 59184,
+    "total_seconds": 14817.212453614222,
+    "peak_allocated_mib": 8153.6357421875
+  }
+]
