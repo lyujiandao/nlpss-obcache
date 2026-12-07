@@ -16,7 +16,7 @@
 ### 1.1 分支
 
 - 代码和结果都在共享分支 `emily/a-baselines`：<https://github.com/lyujiandao/nlpss-obcache/tree/emily/a-baselines>
-- **尚未合并到 main，也还没开 PR。** 打算组内看过后再开 PR（第 4.3 节）。
+- **已于 2026-12-07 快进合并到 main**（没有走 PR，由 A 直接合并）。合并时 main 与 `emily/a-baselines` 内容完全相同，两者都可以用。之后 B/C 的改动从 main 开分支（第 4.3 节）。
 
 ### 1.2 进度
 
@@ -37,7 +37,7 @@ git switch emily/a-baselines        # 本地还没有这个分支时，会自动
 git pull --ff-only                  # 本地已有这个分支时，用这一句更新
 ```
 
-在这个分支的基础上开自己的分支，例如 `git switch -c b/compensation origin/emily/a-baselines`。不要直接往 `emily/a-baselines` 推送自己的算法改动（第 4.3 节）。
+合并后也可以直接用 main：`git switch main && git pull --ff-only`。在 main 的基础上开自己的分支，例如 `git switch -c b/compensation origin/main`。不要直接往 main 或 `emily/a-baselines` 推送自己的算法改动（第 4.3 节）。
 
 ---
 
@@ -311,8 +311,8 @@ runner 把 `events`（含每个 head 的 `accepted/skipped/before/candidate/fina
 
 ### 4.3 改同一个文件时怎么协调
 
-- B 和 C 都会改 `fit_values`。**每人在自己的分支上改**（例如 `b/compensation`、`c/probes`，都从 `origin/emily/a-baselines` 开出来），改动尽量小。动到 `fit_values` 的签名或返回值之前，先在群里说一声。
-- 合并顺序建议：组内看过后，A 先把 `emily/a-baselines` 通过 PR 合进 main；B、C 再 rebase 到 main 上，各开各的 PR，后开的人负责解决冲突。不要 force push 共享分支，不要直接推送 main。
+- B 和 C 都会改 `fit_values`。**每人在自己的分支上改**（例如 `b/compensation`、`c/probes`，都从 `origin/main` 开出来；已经从 `origin/emily/a-baselines` 开的分支不用重开，两者合并时内容相同），改动尽量小。动到 `fit_values` 的签名或返回值之前，先在群里说一声。
+- 合并顺序：A 的 `emily/a-baselines` 已于 2026-12-07 快进合并进 main。B、C 的改动建议各开各的 PR 合进 main，先合的人之后，后合的人 rebase 到最新 main 并解决冲突。不要 force push 共享分支或 main。
 - 代码一改，`code_sha256.json` 就会变。同一张结果表里，同一种方法的结果要来自同一版代码；用不同版本代码跑出的结果不能合并（`compare_baselines.py` 不检查哈希，需要自己确认）。
 - 每人只用自己的集群账号和自己的 GitHub 凭据。结果目录用新名字，不要覆盖别人的目录。
 
@@ -460,7 +460,7 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 
 ## 7. 对交接 PDF（NLPSS_ABCD_Team_Handoff）的更正
 
-- “push 后通过 PR 交给组员检查”：分支已经推送，**PR 还没开**，也没有合并到 main。
+- “push 后通过 PR 交给组员检查”：A 的分支没有走 PR，已于 2026-12-07 直接快进合并到 main。
 - D 部分“在 `results/manual_reviews.json` 记录并统一应用”：评分**规则**统一适用，但每条人工判定只对它对应的那一条记录生效（同一结果目录、同一题、同一方法），不会自动套用到其他方法、预算或种子上（第 5.3 节）。
 - C 部分 recent-only 对 historical+recent 的比较：代码里的 `recent` 方法本来就做验证，所以与之对比的应是 `beacon_validated`。两者 probe 总数都是 32，满足“相同验证开关、相同 probe 总预算”。目前没有“recent + 不验证”这个组合。
 - “已完成：greedy 下 Full/OBCache 各 30 题”：其中 OBCache 是 512→384 预算。1024→768 的 greedy 只做过 3 题 smoke；采样 30 题已于 12-06 完成。
@@ -474,5 +474,5 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 4. `max_new_tokens=16384` 是否保持不变。
 5. 第 25 行这类多个 `\boxed` 的判定规则（D）。
 6. B、C 的跑题分工是否按第 6.1 节的建议执行（B：`beacon_validated`；C：`recent`、`beacon_always`）；是否做 ridge / update_states 消融。
-7. PR 什么时候开、由谁审。
+7. B、C 的 PR 什么时候开、由谁审（A 的部分已直接合并进 main）。
 8. 计时用的运行是否关闭 future diagnostics（`RUNNER_ARGS="--no-future-diagnostics"`）。如果关闭，下一个 query 上的误差就没有了，需要另跑一次。
