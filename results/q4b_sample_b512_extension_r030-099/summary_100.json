@@ -1,0 +1,3862 @@
+{
+  "missing_rows": [],
+  "cumulative": {
+    "pairs": 100,
+    "outcomes": {
+      "obcache": {
+        "correct": 79,
+        "truncated_no_answer": 20,
+        "wrong": 1
+      },
+      "beacon_validated": {
+        "correct": 77,
+        "truncated_no_answer": 22,
+        "wrong": 1
+      }
+    },
+    "resource_by_gpu": {
+      "NVIDIA RTX 2000 Ada Generation": {
+        "obcache": {
+          "runs": 30,
+          "tokens": 223335,
+          "seconds": 14307.814187286887,
+          "peak_allocated_mib": 7855.9482421875
+        },
+        "beacon_validated": {
+          "runs": 30,
+          "tokens": 224156,
+          "seconds": 14817.212453614222,
+          "peak_allocated_mib": 8153.6357421875
+        }
+      },
+      "NVIDIA RTX 4000 Ada Generation": {
+        "obcache": {
+          "runs": 70,
+          "tokens": 419345,
+          "seconds": 29116.77530761296,
+          "peak_allocated_mib": 7860.439453125
+        },
+        "beacon_validated": {
+          "runs": 70,
+          "tokens": 414964,
+          "seconds": 30113.24247214268,
+          "peak_allocated_mib": 8156.52099609375
+        }
+      }
+    },
+    "outcome_changes": [
+      [
+        17,
+        "truncated_no_answer",
+        "correct"
+      ],
+      [
+        46,
+        "truncated_no_answer",
+        "correct"
+      ],
+      [
+        60,
+        "correct",
+        "truncated_no_answer"
+      ],
+      [
+        62,
+        "correct",
+        "wrong"
+      ],
+      [
+        63,
+        "correct",
+        "truncated_no_answer"
+      ],
+      [
+        64,
+        "wrong",
+        "truncated_no_answer"
+      ],
+      [
+        84,
+        "correct",
+        "truncated_no_answer"
+      ]
+    ],
+    "accepted": 1094840,
+    "fitted": 1333728,
+    "next_query_mse_per_question_equal_weight": {
+      "before": 0.00012293267426461722,
+      "after": 0.0001176888066276594
+    }
+  },
+  "new_only": {
+    "pairs": 70,
+    "outcomes": {
+      "obcache": {
+        "correct": 58,
+        "truncated_no_answer": 11,
+        "wrong": 1
+      },
+      "beacon_validated": {
+        "correct": 55,
+        "truncated_no_answer": 14,
+        "wrong": 1
+      }
+    },
+    "resource_by_gpu": {
+      "NVIDIA RTX 4000 Ada Generation": {
+        "obcache": {
+          "runs": 70,
+          "tokens": 419345,
+          "seconds": 29116.77530761296,
+          "peak_allocated_mib": 7860.439453125
+        },
+        "beacon_validated": {
+          "runs": 70,
+          "tokens": 414964,
+          "seconds": 30113.24247214268,
+          "peak_allocated_mib": 8156.52099609375
+        }
+      }
+    },
+    "outcome_changes": [
+      [
+        46,
+        "truncated_no_answer",
+        "correct"
+      ],
+      [
+        60,
+        "correct",
+        "truncated_no_answer"
+      ],
+      [
+        62,
+        "correct",
+        "wrong"
+      ],
+      [
+        63,
+        "correct",
+        "truncated_no_answer"
+      ],
+      [
+        64,
+        "wrong",
+        "truncated_no_answer"
+      ],
+      [
+        84,
+        "correct",
+        "truncated_no_answer"
+      ]
+    ],
+    "accepted": 705683,
+    "fitted": 860256,
+    "next_query_mse_per_question_equal_weight": {
+      "before": 0.00012547198936157145,
+      "after": 0.00012060211998879438
+    }
+  },
+  "rows": {
+    "0": {
+      "obcache": {
+        "unique_id": "test/precalculus/807.json",
+        "seed": 42,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 1484,
+        "seconds": 94.64641075604595,
+        "peak_allocated_mib": 7810.341796875,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/807.json",
+        "seed": 42,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 1961,
+        "seconds": 127.9958709939383,
+        "peak_allocated_mib": 7970.89794921875,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 2804,
+        "fitted": 3456,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00013262522130798985,
+          "after": 0.0001171011625219199
+        }
+      }
+    },
+    "1": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1994.json",
+        "seed": 43,
+        "prompt_tokens": 140,
+        "stop_reason": "eos",
+        "generated_tokens": 6600,
+        "seconds": 423.0559762120247,
+        "peak_allocated_mib": 7810.7265625,
+        "eviction_rounds": 48.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1994.json",
+        "seed": 43,
+        "prompt_tokens": 140,
+        "stop_reason": "eos",
+        "generated_tokens": 2832,
+        "seconds": 186.7050540628843,
+        "peak_allocated_mib": 8027.10888671875,
+        "eviction_rounds": 19.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 4020,
+        "fitted": 5472,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 6.952389411872953e-05,
+          "after": 7.0569325514918e-05
+        }
+      }
+    },
+    "2": {
+      "obcache": {
+        "unique_id": "test/algebra/2584.json",
+        "seed": 44,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 4236,
+        "seconds": 269.93289111205377,
+        "peak_allocated_mib": 7800.283203125,
+        "eviction_rounds": 30.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2584.json",
+        "seed": 44,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 4161,
+        "seconds": 273.03591005597264,
+        "peak_allocated_mib": 7969.10498046875,
+        "eviction_rounds": 29.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 6380,
+        "fitted": 8352,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 9.28662904463146e-05,
+          "after": 8.490580525751261e-05
+        }
+      }
+    },
+    "3": {
+      "obcache": {
+        "unique_id": "test/number_theory/572.json",
+        "seed": 45,
+        "prompt_tokens": 44,
+        "stop_reason": "eos",
+        "generated_tokens": 1997,
+        "seconds": 126.65309790405445,
+        "peak_allocated_mib": 7796.6396484375,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/572.json",
+        "seed": 45,
+        "prompt_tokens": 44,
+        "stop_reason": "eos",
+        "generated_tokens": 1918,
+        "seconds": 124.50599073199555,
+        "peak_allocated_mib": 7948.58203125,
+        "eviction_rounds": 11.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 2380,
+        "fitted": 3168,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 4.7784848480072045e-05,
+          "after": 4.892500123453873e-05
+        }
+      }
+    },
+    "4": {
+      "obcache": {
+        "unique_id": "test/algebra/1349.json",
+        "seed": 46,
+        "prompt_tokens": 369,
+        "stop_reason": "eos",
+        "generated_tokens": 9047,
+        "seconds": 589.8643590980209,
+        "peak_allocated_mib": 7855.9482421875,
+        "eviction_rounds": 67.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/1349.json",
+        "seed": 46,
+        "prompt_tokens": 369,
+        "stop_reason": "eos",
+        "generated_tokens": 4697,
+        "seconds": 315.9384718381334,
+        "peak_allocated_mib": 8153.6357421875,
+        "eviction_rounds": 33.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 8124,
+        "fitted": 9504,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00019891235413729152,
+          "after": 0.00019033891907385383
+        }
+      }
+    },
+    "5": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1622.json",
+        "seed": 47,
+        "prompt_tokens": 71,
+        "stop_reason": "eos",
+        "generated_tokens": 2780,
+        "seconds": 177.70016085007228,
+        "peak_allocated_mib": 7799.1796875,
+        "eviction_rounds": 18.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1622.json",
+        "seed": 47,
+        "prompt_tokens": 71,
+        "stop_reason": "eos",
+        "generated_tokens": 3543,
+        "seconds": 234.1653625559993,
+        "peak_allocated_mib": 7966.5322265625,
+        "eviction_rounds": 24.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 5843,
+        "fitted": 6912,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010698058615665751,
+          "after": 9.529745208181062e-05
+        }
+      }
+    },
+    "6": {
+      "obcache": {
+        "unique_id": "test/number_theory/515.json",
+        "seed": 48,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 3770,
+        "seconds": 240.22362960595638,
+        "peak_allocated_mib": 7795.1806640625,
+        "eviction_rounds": 26.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/515.json",
+        "seed": 48,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 2891,
+        "seconds": 188.51038630516268,
+        "peak_allocated_mib": 7951.38720703125,
+        "eviction_rounds": 19.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 4759,
+        "fitted": 5472,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010795710658027512,
+          "after": 9.992436001986295e-05
+        }
+      }
+    },
+    "7": {
+      "obcache": {
+        "unique_id": "test/precalculus/927.json",
+        "seed": 49,
+        "prompt_tokens": 96,
+        "stop_reason": "eos",
+        "generated_tokens": 4065,
+        "seconds": 258.68736857012846,
+        "peak_allocated_mib": 7800.36279296875,
+        "eviction_rounds": 28.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/927.json",
+        "seed": 49,
+        "prompt_tokens": 96,
+        "stop_reason": "eos",
+        "generated_tokens": 4161,
+        "seconds": 273.5209318760317,
+        "peak_allocated_mib": 7978.11962890625,
+        "eviction_rounds": 29.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 7080,
+        "fitted": 8352,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001700349999536574,
+          "after": 0.00015859937989330712
+        }
+      }
+    },
+    "8": {
+      "obcache": {
+        "unique_id": "test/algebra/2036.json",
+        "seed": 50,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1669,
+        "seconds": 106.04310855898075,
+        "peak_allocated_mib": 7796.4541015625,
+        "eviction_rounds": 10.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2036.json",
+        "seed": 50,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1674,
+        "seconds": 108.99249143199995,
+        "peak_allocated_mib": 7963.5322265625,
+        "eviction_rounds": 10.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 2345,
+        "fitted": 2880,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 9.02743504147294e-05,
+          "after": 8.421083400597476e-05
+        }
+      }
+    },
+    "9": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1139.json",
+        "seed": 51,
+        "prompt_tokens": 179,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1055.7990778179374,
+        "peak_allocated_mib": 7813.35009765625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1139.json",
+        "seed": 51,
+        "prompt_tokens": 179,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1090.8172869060654,
+        "peak_allocated_mib": 8050.47509765625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 29826,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00017102249057941667,
+          "after": 0.00016284525033854208
+        }
+      }
+    },
+    "10": {
+      "obcache": {
+        "unique_id": "test/number_theory/1032.json",
+        "seed": 52,
+        "prompt_tokens": 55,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1044.1280329590663,
+        "peak_allocated_mib": 7798.0810546875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/1032.json",
+        "seed": 52,
+        "prompt_tokens": 55,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1077.538023659028,
+        "peak_allocated_mib": 7959.44384765625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 30385,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00011296239891990368,
+          "after": 0.00010364226861576659
+        }
+      }
+    },
+    "11": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1197.json",
+        "seed": 53,
+        "prompt_tokens": 89,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1046.7831251139287,
+        "peak_allocated_mib": 7800.14697265625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1197.json",
+        "seed": 53,
+        "prompt_tokens": 89,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1083.3030086590443,
+        "peak_allocated_mib": 7975.13916015625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 29187,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010950615041004956,
+          "after": 0.00010529381813066927
+        }
+      }
+    },
+    "12": {
+      "obcache": {
+        "unique_id": "test/number_theory/737.json",
+        "seed": 54,
+        "prompt_tokens": 101,
+        "stop_reason": "eos",
+        "generated_tokens": 5936,
+        "seconds": 379.825852583861,
+        "peak_allocated_mib": 7800.56396484375,
+        "eviction_rounds": 43.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/737.json",
+        "seed": 54,
+        "prompt_tokens": 101,
+        "stop_reason": "eos",
+        "generated_tokens": 4916,
+        "seconds": 324.42583793005906,
+        "peak_allocated_mib": 7979.34521484375,
+        "eviction_rounds": 35.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 7957,
+        "fitted": 10080,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001089720273167897,
+          "after": 0.00010700734590752208
+        }
+      }
+    },
+    "13": {
+      "obcache": {
+        "unique_id": "test/geometry/248.json",
+        "seed": 55,
+        "prompt_tokens": 205,
+        "stop_reason": "eos",
+        "generated_tokens": 1304,
+        "seconds": 83.76793153514154,
+        "peak_allocated_mib": 7825.2822265625,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/geometry/248.json",
+        "seed": 55,
+        "prompt_tokens": 205,
+        "stop_reason": "eos",
+        "generated_tokens": 1435,
+        "seconds": 94.56673398404382,
+        "peak_allocated_mib": 8061.74560546875,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 1935,
+        "fitted": 2304,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 5.4327543754241324e-05,
+          "after": 4.926981462046361e-05
+        }
+      }
+    },
+    "14": {
+      "obcache": {
+        "unique_id": "test/precalculus/1303.json",
+        "seed": 56,
+        "prompt_tokens": 143,
+        "stop_reason": "eos",
+        "generated_tokens": 2722,
+        "seconds": 174.43067413009703,
+        "peak_allocated_mib": 7811.0361328125,
+        "eviction_rounds": 18.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/1303.json",
+        "seed": 56,
+        "prompt_tokens": 143,
+        "stop_reason": "eos",
+        "generated_tokens": 2982,
+        "seconds": 196.89666894101538,
+        "peak_allocated_mib": 8030.18896484375,
+        "eviction_rounds": 20.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 4967,
+        "fitted": 5760,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00014774159797203978,
+          "after": 0.00014033755106443262
+        }
+      }
+    },
+    "15": {
+      "obcache": {
+        "unique_id": "test/precalculus/990.json",
+        "seed": 57,
+        "prompt_tokens": 208,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1057.3719347938895,
+        "peak_allocated_mib": 7825.25341796875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/990.json",
+        "seed": 57,
+        "prompt_tokens": 208,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1092.833008519141,
+        "peak_allocated_mib": 8062.98974609375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 28761,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00016424358597916862,
+          "after": 0.00015661504450148188
+        }
+      }
+    },
+    "16": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/134.json",
+        "seed": 58,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 2676,
+        "seconds": 170.08011581888422,
+        "peak_allocated_mib": 7798.6611328125,
+        "eviction_rounds": 17.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/134.json",
+        "seed": 58,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 3402,
+        "seconds": 223.14037161297165,
+        "peak_allocated_mib": 7958.91064453125,
+        "eviction_rounds": 23.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 5688,
+        "fitted": 6624,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00013290896033151857,
+          "after": 0.0001307651608172958
+        }
+      }
+    },
+    "17": {
+      "obcache": {
+        "unique_id": "test/precalculus/1199.json",
+        "seed": 59,
+        "prompt_tokens": 241,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1059.3047550059855,
+        "peak_allocated_mib": 7825.3154296875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/1199.json",
+        "seed": 59,
+        "prompt_tokens": 241,
+        "stop_reason": "eos",
+        "generated_tokens": 16136,
+        "seconds": 1078.754106709035,
+        "peak_allocated_mib": 8082.92236328125,
+        "eviction_rounds": 123.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 29428,
+        "fitted": 35424,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00012126369301958328,
+          "after": 0.00011310385187339685
+        }
+      }
+    },
+    "18": {
+      "obcache": {
+        "unique_id": "test/geometry/434.json",
+        "seed": 60,
+        "prompt_tokens": 180,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1051.702300637029,
+        "peak_allocated_mib": 7813.49853515625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/geometry/434.json",
+        "seed": 60,
+        "prompt_tokens": 180,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1088.32329429104,
+        "peak_allocated_mib": 8050.25439453125,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 29871,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00014969924655817784,
+          "after": 0.00014645169900186938
+        }
+      }
+    },
+    "19": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1000.json",
+        "seed": 61,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 7801,
+        "seconds": 497.2794455939438,
+        "peak_allocated_mib": 7800.283203125,
+        "eviction_rounds": 57.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1000.json",
+        "seed": 61,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 12980,
+        "seconds": 854.834368056152,
+        "peak_allocated_mib": 7969.10498046875,
+        "eviction_rounds": 98.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 22752,
+        "fitted": 28224,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00016020299506762763,
+          "after": 0.00015581654695232607
+        }
+      }
+    },
+    "20": {
+      "obcache": {
+        "unique_id": "test/algebra/1098.json",
+        "seed": 62,
+        "prompt_tokens": 42,
+        "stop_reason": "eos",
+        "generated_tokens": 3801,
+        "seconds": 241.16309714200906,
+        "peak_allocated_mib": 7797.2197265625,
+        "eviction_rounds": 26.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/1098.json",
+        "seed": 62,
+        "prompt_tokens": 42,
+        "stop_reason": "eos",
+        "generated_tokens": 2574,
+        "seconds": 168.0349182228092,
+        "peak_allocated_mib": 7947.3515625,
+        "eviction_rounds": 17.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 4170,
+        "fitted": 4896,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00022710790446021567,
+          "after": 0.0002005379391843678
+        }
+      }
+    },
+    "21": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/607.json",
+        "seed": 63,
+        "prompt_tokens": 59,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1044.2200319648255,
+        "peak_allocated_mib": 7796.9208984375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/607.json",
+        "seed": 63,
+        "prompt_tokens": 59,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1078.2054960741661,
+        "peak_allocated_mib": 7961.9033203125,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 29149,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00017258460201706097,
+          "after": 0.0001732301736692414
+        }
+      }
+    },
+    "22": {
+      "obcache": {
+        "unique_id": "test/algebra/1837.json",
+        "seed": 64,
+        "prompt_tokens": 157,
+        "stop_reason": "eos",
+        "generated_tokens": 4334,
+        "seconds": 277.61000286089256,
+        "peak_allocated_mib": 7810.91845703125,
+        "eviction_rounds": 30.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/1837.json",
+        "seed": 64,
+        "prompt_tokens": 157,
+        "stop_reason": "eos",
+        "generated_tokens": 2862,
+        "seconds": 188.50791000504978,
+        "peak_allocated_mib": 8035.95947265625,
+        "eviction_rounds": 19.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 4290,
+        "fitted": 5472,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.880854367322055e-05,
+          "after": 7.639347760766992e-05
+        }
+      }
+    },
+    "23": {
+      "obcache": {
+        "unique_id": "test/algebra/2193.json",
+        "seed": 65,
+        "prompt_tokens": 58,
+        "stop_reason": "eos",
+        "generated_tokens": 1922,
+        "seconds": 121.98820181703195,
+        "peak_allocated_mib": 7797.2197265625,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2193.json",
+        "seed": 65,
+        "prompt_tokens": 58,
+        "stop_reason": "eos",
+        "generated_tokens": 3008,
+        "seconds": 196.7228825080674,
+        "peak_allocated_mib": 7960.6650390625,
+        "eviction_rounds": 20.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 4709,
+        "fitted": 5760,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 6.7476545531115e-05,
+          "after": 6.432676458292263e-05
+        }
+      }
+    },
+    "24": {
+      "obcache": {
+        "unique_id": "test/algebra/2427.json",
+        "seed": 66,
+        "prompt_tokens": 133,
+        "stop_reason": "eos",
+        "generated_tokens": 5081,
+        "seconds": 325.158416565042,
+        "peak_allocated_mib": 7811.140625,
+        "eviction_rounds": 36.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2427.json",
+        "seed": 66,
+        "prompt_tokens": 133,
+        "stop_reason": "eos",
+        "generated_tokens": 9952,
+        "seconds": 657.8894297089428,
+        "peak_allocated_mib": 8027.7744140625,
+        "eviction_rounds": 74.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 17361,
+        "fitted": 21312,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 9.10096447312918e-05,
+          "after": 8.846728213180539e-05
+        }
+      }
+    },
+    "25": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1388.json",
+        "seed": 67,
+        "prompt_tokens": 109,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1048.1808560809586,
+        "peak_allocated_mib": 7802.544921875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1388.json",
+        "seed": 67,
+        "prompt_tokens": 109,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1082.598526894115,
+        "peak_allocated_mib": 7984.255859375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 29322,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00011888732260799609,
+          "after": 0.00011415801127108622
+        }
+      }
+    },
+    "26": {
+      "obcache": {
+        "unique_id": "test/counting_and_probability/525.json",
+        "seed": 68,
+        "prompt_tokens": 82,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1046.4712323721033,
+        "peak_allocated_mib": 7799.93115234375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/counting_and_probability/525.json",
+        "seed": 68,
+        "prompt_tokens": 82,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1080.4771664161235,
+        "peak_allocated_mib": 7972.2421875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 28935,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010439765154684773,
+          "after": 0.00010156452803044556
+        }
+      }
+    },
+    "27": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1840.json",
+        "seed": 69,
+        "prompt_tokens": 111,
+        "stop_reason": "eos",
+        "generated_tokens": 1425,
+        "seconds": 90.6134868171066,
+        "peak_allocated_mib": 7802.80322265625,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1840.json",
+        "seed": 69,
+        "prompt_tokens": 111,
+        "stop_reason": "eos",
+        "generated_tokens": 1232,
+        "seconds": 79.99276356608607,
+        "peak_allocated_mib": 7985.35546875,
+        "eviction_rounds": 6.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 1355,
+        "fitted": 1728,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.922419469430508e-05,
+          "after": 6.739850554091818e-05
+        }
+      }
+    },
+    "28": {
+      "obcache": {
+        "unique_id": "test/precalculus/779.json",
+        "seed": 70,
+        "prompt_tokens": 65,
+        "stop_reason": "eos",
+        "generated_tokens": 1760,
+        "seconds": 111.68772303778678,
+        "peak_allocated_mib": 7799.0244140625,
+        "eviction_rounds": 10.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/779.json",
+        "seed": 70,
+        "prompt_tokens": 65,
+        "stop_reason": "eos",
+        "generated_tokens": 2338,
+        "seconds": 152.8122316771187,
+        "peak_allocated_mib": 7963.6005859375,
+        "eviction_rounds": 15.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 3609,
+        "fitted": 4320,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.226870414123643e-05,
+          "after": 8.231711344219274e-05
+        }
+      }
+    },
+    "29": {
+      "obcache": {
+        "unique_id": "test/counting_and_probability/666.json",
+        "seed": 71,
+        "prompt_tokens": 108,
+        "stop_reason": "eos",
+        "generated_tokens": 1469,
+        "seconds": 93.44088997202925,
+        "peak_allocated_mib": 7802.41357421875,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/counting_and_probability/666.json",
+        "seed": 71,
+        "prompt_tokens": 108,
+        "stop_reason": "eos",
+        "generated_tokens": 1429,
+        "seconds": 93.16794942202978,
+        "peak_allocated_mib": 7984.279296875,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 2000 Ada Generation",
+        "accepted": 1765,
+        "fitted": 2304,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 3.86527162441968e-05,
+          "after": 3.7317876662217804e-05
+        }
+      }
+    },
+    "30": {
+      "obcache": {
+        "unique_id": "test/number_theory/864.json",
+        "seed": 72,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 4769,
+        "seconds": 339.3889449101407,
+        "peak_allocated_mib": 7808.7666015625,
+        "eviction_rounds": 34.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/864.json",
+        "seed": 72,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 4064,
+        "seconds": 301.40701275411993,
+        "peak_allocated_mib": 7956.78759765625,
+        "eviction_rounds": 28.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 6362,
+        "fitted": 8064,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00011530456108496811,
+          "after": 0.00010527382584814128
+        }
+      }
+    },
+    "31": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1302.json",
+        "seed": 73,
+        "prompt_tokens": 40,
+        "stop_reason": "eos",
+        "generated_tokens": 2072,
+        "seconds": 147.2270743320696,
+        "peak_allocated_mib": 7807.9052734375,
+        "eviction_rounds": 13.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1302.json",
+        "seed": 73,
+        "prompt_tokens": 40,
+        "stop_reason": "eos",
+        "generated_tokens": 1532,
+        "seconds": 111.86083516990766,
+        "peak_allocated_mib": 7952.17138671875,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1878,
+        "fitted": 2304,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.774758827126108e-05,
+          "after": 7.506480230991109e-05
+        }
+      }
+    },
+    "32": {
+      "obcache": {
+        "unique_id": "test/counting_and_probability/134.json",
+        "seed": 74,
+        "prompt_tokens": 81,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1174.566438928945,
+        "peak_allocated_mib": 7805.28662109375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/counting_and_probability/134.json",
+        "seed": 74,
+        "prompt_tokens": 81,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1217.3763549670111,
+        "peak_allocated_mib": 7973.234375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 30084,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00012806506280755962,
+          "after": 0.00011851352163222039
+        }
+      }
+    },
+    "33": {
+      "obcache": {
+        "unique_id": "test/algebra/1072.json",
+        "seed": 75,
+        "prompt_tokens": 78,
+        "stop_reason": "eos",
+        "generated_tokens": 5713,
+        "seconds": 417.63064562599175,
+        "peak_allocated_mib": 7806.16552734375,
+        "eviction_rounds": 41.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/1072.json",
+        "seed": 75,
+        "prompt_tokens": 78,
+        "stop_reason": "eos",
+        "generated_tokens": 5798,
+        "seconds": 421.06563560897484,
+        "peak_allocated_mib": 7969.82373046875,
+        "eviction_rounds": 42.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 10179,
+        "fitted": 12096,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 5.6578817566747354e-05,
+          "after": 5.573379834520965e-05
+        }
+      }
+    },
+    "34": {
+      "obcache": {
+        "unique_id": "test/counting_and_probability/119.json",
+        "seed": 76,
+        "prompt_tokens": 63,
+        "stop_reason": "eos",
+        "generated_tokens": 3684,
+        "seconds": 263.6395838740282,
+        "peak_allocated_mib": 7805.8662109375,
+        "eviction_rounds": 25.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/counting_and_probability/119.json",
+        "seed": 76,
+        "prompt_tokens": 63,
+        "stop_reason": "eos",
+        "generated_tokens": 5740,
+        "seconds": 419.29933092882857,
+        "peak_allocated_mib": 7961.3349609375,
+        "eviction_rounds": 41.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 10085,
+        "fitted": 11808,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.373904644604637e-05,
+          "after": 8.16715688241675e-05
+        }
+      }
+    },
+    "35": {
+      "obcache": {
+        "unique_id": "test/number_theory/627.json",
+        "seed": 77,
+        "prompt_tokens": 71,
+        "stop_reason": "eos",
+        "generated_tokens": 3999,
+        "seconds": 280.0870225979015,
+        "peak_allocated_mib": 7808.18701171875,
+        "eviction_rounds": 28.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/627.json",
+        "seed": 77,
+        "prompt_tokens": 71,
+        "stop_reason": "eos",
+        "generated_tokens": 4182,
+        "seconds": 307.37631249194965,
+        "peak_allocated_mib": 7966.4951171875,
+        "eviction_rounds": 29.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 7089,
+        "fitted": 8352,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.697864133164977e-05,
+          "after": 7.250315420539222e-05
+        }
+      }
+    },
+    "36": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/428.json",
+        "seed": 78,
+        "prompt_tokens": 59,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1144.2550677100662,
+        "peak_allocated_mib": 7807.0263671875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/428.json",
+        "seed": 78,
+        "prompt_tokens": 59,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1196.2705501471646,
+        "peak_allocated_mib": 7958.5869140625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 29147,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00014718840054344127,
+          "after": 0.00014386981701615422
+        }
+      }
+    },
+    "37": {
+      "obcache": {
+        "unique_id": "test/geometry/967.json",
+        "seed": 79,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1533,
+        "seconds": 108.69497755100019,
+        "peak_allocated_mib": 7805.5849609375,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/geometry/967.json",
+        "seed": 79,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 2093,
+        "seconds": 153.95135117694736,
+        "peak_allocated_mib": 7963.8896484375,
+        "eviction_rounds": 13.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 3042,
+        "fitted": 3744,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00012312588661919004,
+          "after": 0.000112976561832397
+        }
+      }
+    },
+    "38": {
+      "obcache": {
+        "unique_id": "test/algebra/24.json",
+        "seed": 80,
+        "prompt_tokens": 72,
+        "stop_reason": "eos",
+        "generated_tokens": 1170,
+        "seconds": 83.11514460598119,
+        "peak_allocated_mib": 7807.90576171875,
+        "eviction_rounds": 6.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/24.json",
+        "seed": 80,
+        "prompt_tokens": 72,
+        "stop_reason": "eos",
+        "generated_tokens": 1268,
+        "seconds": 91.01972888619639,
+        "peak_allocated_mib": 7967.5419921875,
+        "eviction_rounds": 6.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1461,
+        "fitted": 1728,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 9.519286441187039e-05,
+          "after": 9.147321203705082e-05
+        }
+      }
+    },
+    "39": {
+      "obcache": {
+        "unique_id": "test/number_theory/45.json",
+        "seed": 81,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 1943,
+        "seconds": 134.57780820992775,
+        "peak_allocated_mib": 7807.6064453125,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/45.json",
+        "seed": 81,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 2440,
+        "seconds": 177.7439051498659,
+        "peak_allocated_mib": 7957.0205078125,
+        "eviction_rounds": 16.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 3433,
+        "fitted": 4608,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010400497800084402,
+          "after": 9.816749513154772e-05
+        }
+      }
+    },
+    "40": {
+      "obcache": {
+        "unique_id": "test/prealgebra/930.json",
+        "seed": 82,
+        "prompt_tokens": 141,
+        "stop_reason": "eos",
+        "generated_tokens": 7044,
+        "seconds": 509.8924236379098,
+        "peak_allocated_mib": 7809.83251953125,
+        "eviction_rounds": 52.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/930.json",
+        "seed": 82,
+        "prompt_tokens": 141,
+        "stop_reason": "eos",
+        "generated_tokens": 3471,
+        "seconds": 261.8945140929427,
+        "peak_allocated_mib": 8028.14599609375,
+        "eviction_rounds": 24.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 5701,
+        "fitted": 6912,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.000135134557943582,
+          "after": 0.0001282260219727475
+        }
+      }
+    },
+    "41": {
+      "obcache": {
+        "unique_id": "test/geometry/627.json",
+        "seed": 83,
+        "prompt_tokens": 80,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1193.1265474569518,
+        "peak_allocated_mib": 7799.85791015625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/geometry/627.json",
+        "seed": 83,
+        "prompt_tokens": 80,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1269.9324419810437,
+        "peak_allocated_mib": 7971.87255859375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 29251,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001239425666804154,
+          "after": 0.0001213027533830958
+        }
+      }
+    },
+    "42": {
+      "obcache": {
+        "unique_id": "test/algebra/2214.json",
+        "seed": 84,
+        "prompt_tokens": 69,
+        "stop_reason": "eos",
+        "generated_tokens": 1573,
+        "seconds": 114.92685802094638,
+        "peak_allocated_mib": 7798.66162109375,
+        "eviction_rounds": 9.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2214.json",
+        "seed": 84,
+        "prompt_tokens": 69,
+        "stop_reason": "eos",
+        "generated_tokens": 1509,
+        "seconds": 114.05921875103377,
+        "peak_allocated_mib": 7966.1259765625,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1978,
+        "fitted": 2304,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 6.75359206516488e-05,
+          "after": 5.960616574797307e-05
+        }
+      }
+    },
+    "43": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1454.json",
+        "seed": 85,
+        "prompt_tokens": 115,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1207.4079883000813,
+        "peak_allocated_mib": 7809.30859375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1454.json",
+        "seed": 85,
+        "prompt_tokens": 115,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1249.4638205990195,
+        "peak_allocated_mib": 7993.25244140625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 29257,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00011564489401476243,
+          "after": 0.00011136513333053168
+        }
+      }
+    },
+    "44": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1558.json",
+        "seed": 86,
+        "prompt_tokens": 94,
+        "stop_reason": "eos",
+        "generated_tokens": 2514,
+        "seconds": 181.06735535804182,
+        "peak_allocated_mib": 7800.3115234375,
+        "eviction_rounds": 16.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1558.json",
+        "seed": 86,
+        "prompt_tokens": 94,
+        "stop_reason": "eos",
+        "generated_tokens": 2955,
+        "seconds": 222.1467800391838,
+        "peak_allocated_mib": 7976.89697265625,
+        "eviction_rounds": 20.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 4759,
+        "fitted": 5760,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 6.66995498158407e-05,
+          "after": 6.59362337509369e-05
+        }
+      }
+    },
+    "45": {
+      "obcache": {
+        "unique_id": "test/geometry/178.json",
+        "seed": 87,
+        "prompt_tokens": 67,
+        "stop_reason": "eos",
+        "generated_tokens": 2074,
+        "seconds": 149.11446561617777,
+        "peak_allocated_mib": 7799.24169921875,
+        "eviction_rounds": 13.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/geometry/178.json",
+        "seed": 87,
+        "prompt_tokens": 67,
+        "stop_reason": "eos",
+        "generated_tokens": 1572,
+        "seconds": 119.88966756197624,
+        "peak_allocated_mib": 7965.4853515625,
+        "eviction_rounds": 9.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2275,
+        "fitted": 2592,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 3.666172147586832e-05,
+          "after": 5.7540257487466835e-05
+        }
+      }
+    },
+    "46": {
+      "obcache": {
+        "unique_id": "test/precalculus/285.json",
+        "seed": 88,
+        "prompt_tokens": 74,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1151.2106683109887,
+        "peak_allocated_mib": 7799.6748046875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/285.json",
+        "seed": 88,
+        "prompt_tokens": 74,
+        "stop_reason": "eos",
+        "generated_tokens": 14346,
+        "seconds": 1036.9181170531083,
+        "peak_allocated_mib": 7969.06982421875,
+        "eviction_rounds": 109.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 26139,
+        "fitted": 31392,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00012569896363053782,
+          "after": 0.00012145631154285525
+        }
+      }
+    },
+    "47": {
+      "obcache": {
+        "unique_id": "test/algebra/305.json",
+        "seed": 89,
+        "prompt_tokens": 81,
+        "stop_reason": "eos",
+        "generated_tokens": 1991,
+        "seconds": 135.66372085898183,
+        "peak_allocated_mib": 7800.32421875,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/305.json",
+        "seed": 89,
+        "prompt_tokens": 81,
+        "stop_reason": "eos",
+        "generated_tokens": 2358,
+        "seconds": 167.16564792697318,
+        "peak_allocated_mib": 7971.884765625,
+        "eviction_rounds": 15.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 3203,
+        "fitted": 4320,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00013088482889900605,
+          "after": 0.00012104803739434702
+        }
+      }
+    },
+    "48": {
+      "obcache": {
+        "unique_id": "test/algebra/1265.json",
+        "seed": 90,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 1919,
+        "seconds": 130.24031608412042,
+        "peak_allocated_mib": 7795.1806640625,
+        "eviction_rounds": 11.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/1265.json",
+        "seed": 90,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 1690,
+        "seconds": 119.09928975300863,
+        "peak_allocated_mib": 7951.38720703125,
+        "eviction_rounds": 10.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2225,
+        "fitted": 2880,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 6.500720061380052e-05,
+          "after": 5.527793320578351e-05
+        }
+      }
+    },
+    "49": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1388.json",
+        "seed": 91,
+        "prompt_tokens": 56,
+        "stop_reason": "eos",
+        "generated_tokens": 1371,
+        "seconds": 93.2058512067888,
+        "peak_allocated_mib": 7797.7998046875,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1388.json",
+        "seed": 91,
+        "prompt_tokens": 56,
+        "stop_reason": "eos",
+        "generated_tokens": 1379,
+        "seconds": 96.37762992293574,
+        "peak_allocated_mib": 7959.83251953125,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1690,
+        "fitted": 2016,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00025340136339728193,
+          "after": 0.00023684792803691838
+        }
+      }
+    },
+    "50": {
+      "obcache": {
+        "unique_id": "test/number_theory/1055.json",
+        "seed": 92,
+        "prompt_tokens": 130,
+        "stop_reason": "eos",
+        "generated_tokens": 12117,
+        "seconds": 828.8240100720432,
+        "peak_allocated_mib": 7806.115234375,
+        "eviction_rounds": 91.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/1055.json",
+        "seed": 92,
+        "prompt_tokens": 130,
+        "stop_reason": "eos",
+        "generated_tokens": 9999,
+        "seconds": 731.486080596922,
+        "peak_allocated_mib": 8029.9267578125,
+        "eviction_rounds": 75.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 17348,
+        "fitted": 21600,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.595436087834989e-05,
+          "after": 7.11077392316797e-05
+        }
+      }
+    },
+    "51": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1217.json",
+        "seed": 93,
+        "prompt_tokens": 51,
+        "stop_reason": "eos",
+        "generated_tokens": 3300,
+        "seconds": 229.07755559915677,
+        "peak_allocated_mib": 7799.2412109375,
+        "eviction_rounds": 22.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1217.json",
+        "seed": 93,
+        "prompt_tokens": 51,
+        "stop_reason": "eos",
+        "generated_tokens": 2266,
+        "seconds": 164.1890316051431,
+        "peak_allocated_mib": 7952.84423828125,
+        "eviction_rounds": 14.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 3164,
+        "fitted": 4032,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 4.914305868641833e-05,
+          "after": 5.033432278423957e-05
+        }
+      }
+    },
+    "52": {
+      "obcache": {
+        "unique_id": "test/prealgebra/951.json",
+        "seed": 94,
+        "prompt_tokens": 60,
+        "stop_reason": "eos",
+        "generated_tokens": 1962,
+        "seconds": 137.7394861660432,
+        "peak_allocated_mib": 7797.1171875,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/951.json",
+        "seed": 94,
+        "prompt_tokens": 60,
+        "stop_reason": "eos",
+        "generated_tokens": 1772,
+        "seconds": 126.78446183889173,
+        "peak_allocated_mib": 7961.4462890625,
+        "eviction_rounds": 10.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2300,
+        "fitted": 2880,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0004607816085102338,
+          "after": 0.0003870601349905319
+        }
+      }
+    },
+    "53": {
+      "obcache": {
+        "unique_id": "test/precalculus/1105.json",
+        "seed": 95,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 2029,
+        "seconds": 144.10873221699148,
+        "peak_allocated_mib": 7797.5009765625,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/1105.json",
+        "seed": 95,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 2050,
+        "seconds": 147.2602685499005,
+        "peak_allocated_mib": 7958.3876953125,
+        "eviction_rounds": 13.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2841,
+        "fitted": 3744,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00013361156927751378,
+          "after": 0.0001366986952152203
+        }
+      }
+    },
+    "54": {
+      "obcache": {
+        "unique_id": "test/prealgebra/572.json",
+        "seed": 96,
+        "prompt_tokens": 43,
+        "stop_reason": "eos",
+        "generated_tokens": 1220,
+        "seconds": 83.23055881517939,
+        "peak_allocated_mib": 7796.9208984375,
+        "eviction_rounds": 6.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/572.json",
+        "seed": 96,
+        "prompt_tokens": 43,
+        "stop_reason": "eos",
+        "generated_tokens": 1319,
+        "seconds": 92.99943031696603,
+        "peak_allocated_mib": 7947.787109375,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1623,
+        "fitted": 2016,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00024015512077446213,
+          "after": 0.00023082620560927356
+        }
+      }
+    },
+    "55": {
+      "obcache": {
+        "unique_id": "test/algebra/187.json",
+        "seed": 97,
+        "prompt_tokens": 83,
+        "stop_reason": "eos",
+        "generated_tokens": 2605,
+        "seconds": 177.3190026851371,
+        "peak_allocated_mib": 7800.369140625,
+        "eviction_rounds": 17.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/187.json",
+        "seed": 97,
+        "prompt_tokens": 83,
+        "stop_reason": "eos",
+        "generated_tokens": 2538,
+        "seconds": 179.84502194193192,
+        "peak_allocated_mib": 7973.615234375,
+        "eviction_rounds": 16.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 3642,
+        "fitted": 4608,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.951431407201881e-05,
+          "after": 8.080154463104468e-05
+        }
+      }
+    },
+    "56": {
+      "obcache": {
+        "unique_id": "test/algebra/769.json",
+        "seed": 98,
+        "prompt_tokens": 56,
+        "stop_reason": "eos",
+        "generated_tokens": 1544,
+        "seconds": 104.88353778491728,
+        "peak_allocated_mib": 7797.7998046875,
+        "eviction_rounds": 9.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/769.json",
+        "seed": 98,
+        "prompt_tokens": 56,
+        "stop_reason": "eos",
+        "generated_tokens": 1896,
+        "seconds": 133.70364611013792,
+        "peak_allocated_mib": 7959.83251953125,
+        "eviction_rounds": 11.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2607,
+        "fitted": 3168,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 6.240709938731602e-05,
+          "after": 5.989193399245287e-05
+        }
+      }
+    },
+    "57": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1168.json",
+        "seed": 99,
+        "prompt_tokens": 84,
+        "stop_reason": "eos",
+        "generated_tokens": 1616,
+        "seconds": 110.7184349221643,
+        "peak_allocated_mib": 7800.373046875,
+        "eviction_rounds": 9.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1168.json",
+        "seed": 99,
+        "prompt_tokens": 84,
+        "stop_reason": "eos",
+        "generated_tokens": 1525,
+        "seconds": 108.51873205415905,
+        "peak_allocated_mib": 7972.625,
+        "eviction_rounds": 8.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1683,
+        "fitted": 2304,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010685252101374744,
+          "after": 0.00016400791347508873
+        }
+      }
+    },
+    "58": {
+      "obcache": {
+        "unique_id": "test/algebra/722.json",
+        "seed": 100,
+        "prompt_tokens": 46,
+        "stop_reason": "eos",
+        "generated_tokens": 4119,
+        "seconds": 280.3619109389838,
+        "peak_allocated_mib": 7796.0595703125,
+        "eviction_rounds": 29.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/722.json",
+        "seed": 100,
+        "prompt_tokens": 46,
+        "stop_reason": "eos",
+        "generated_tokens": 2426,
+        "seconds": 171.67325936094858,
+        "peak_allocated_mib": 7949.439453125,
+        "eviction_rounds": 15.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 3644,
+        "fitted": 4320,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.487484163610917e-05,
+          "after": 7.183287941826256e-05
+        }
+      }
+    },
+    "59": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1247.json",
+        "seed": 101,
+        "prompt_tokens": 79,
+        "stop_reason": "eos",
+        "generated_tokens": 1580,
+        "seconds": 106.05479382094927,
+        "peak_allocated_mib": 7799.59619140625,
+        "eviction_rounds": 9.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1247.json",
+        "seed": 101,
+        "prompt_tokens": 79,
+        "stop_reason": "eos",
+        "generated_tokens": 1580,
+        "seconds": 109.9315046640113,
+        "peak_allocated_mib": 7970.60888671875,
+        "eviction_rounds": 9.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1921,
+        "fitted": 2592,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.069177600206024e-05,
+          "after": 6.0709006466057125e-05
+        }
+      }
+    },
+    "60": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/956.json",
+        "seed": 102,
+        "prompt_tokens": 80,
+        "stop_reason": "eos",
+        "generated_tokens": 10574,
+        "seconds": 711.3538608220406,
+        "peak_allocated_mib": 7809.47900390625,
+        "eviction_rounds": 79.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/956.json",
+        "seed": 102,
+        "prompt_tokens": 80,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1151.3273627290037,
+        "peak_allocated_mib": 7972.25927734375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 29363,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00021697106048497992,
+          "after": 0.00021237558751560707
+        }
+      }
+    },
+    "61": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1247.json",
+        "seed": 103,
+        "prompt_tokens": 99,
+        "stop_reason": "eos",
+        "generated_tokens": 14885,
+        "seconds": 1019.654694449855,
+        "peak_allocated_mib": 7813.22021484375,
+        "eviction_rounds": 113.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1247.json",
+        "seed": 103,
+        "prompt_tokens": 99,
+        "stop_reason": "eos",
+        "generated_tokens": 5817,
+        "seconds": 420.8056823529769,
+        "peak_allocated_mib": 7980.17919921875,
+        "eviction_rounds": 42.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 10204,
+        "fitted": 12096,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010338742640892086,
+          "after": 9.716358802937392e-05
+        }
+      }
+    },
+    "62": {
+      "obcache": {
+        "unique_id": "test/precalculus/675.json",
+        "seed": 104,
+        "prompt_tokens": 135,
+        "stop_reason": "eos",
+        "generated_tokens": 9172,
+        "seconds": 631.1880158288404,
+        "peak_allocated_mib": 7812.060546875,
+        "eviction_rounds": 68.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/675.json",
+        "seed": 104,
+        "prompt_tokens": 135,
+        "stop_reason": "eos",
+        "generated_tokens": 5138,
+        "seconds": 370.16567668900825,
+        "peak_allocated_mib": 8026.4248046875,
+        "eviction_rounds": 37.0,
+        "outcome": "wrong",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 8509,
+        "fitted": 10656,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001016316962767354,
+          "after": 0.00010350620093477412
+        }
+      }
+    },
+    "63": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/279.json",
+        "seed": 105,
+        "prompt_tokens": 119,
+        "stop_reason": "eos",
+        "generated_tokens": 7899,
+        "seconds": 543.5769092568662,
+        "peak_allocated_mib": 7810.3212890625,
+        "eviction_rounds": 58.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/279.json",
+        "seed": 105,
+        "prompt_tokens": 119,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1192.0447150240652,
+        "peak_allocated_mib": 7995.33837890625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 28907,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001856409534350494,
+          "after": 0.00018162290550531566
+        }
+      }
+    },
+    "64": {
+      "obcache": {
+        "unique_id": "test/precalculus/1146.json",
+        "seed": 106,
+        "prompt_tokens": 95,
+        "stop_reason": "eos",
+        "generated_tokens": 14980,
+        "seconds": 1031.0349860950373,
+        "peak_allocated_mib": 7800.49560546875,
+        "eviction_rounds": 114.0,
+        "outcome": "wrong",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/1146.json",
+        "seed": 106,
+        "prompt_tokens": 95,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1181.8361395702232,
+        "peak_allocated_mib": 7977.91845703125,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 29320,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.836925370431853e-05,
+          "after": 8.88369385845738e-05
+        }
+      }
+    },
+    "65": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1747.json",
+        "seed": 107,
+        "prompt_tokens": 50,
+        "stop_reason": "eos",
+        "generated_tokens": 1320,
+        "seconds": 88.3532648710534,
+        "peak_allocated_mib": 7796.21923828125,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1747.json",
+        "seed": 107,
+        "prompt_tokens": 50,
+        "stop_reason": "eos",
+        "generated_tokens": 1319,
+        "seconds": 91.28733417298645,
+        "peak_allocated_mib": 7950.77392578125,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1523,
+        "fitted": 2016,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.645645788470357e-05,
+          "after": 6.933210284397804e-05
+        }
+      }
+    },
+    "66": {
+      "obcache": {
+        "unique_id": "test/algebra/2046.json",
+        "seed": 108,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 2335,
+        "seconds": 156.00538968108594,
+        "peak_allocated_mib": 7798.96044921875,
+        "eviction_rounds": 15.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2046.json",
+        "seed": 108,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 3435,
+        "seconds": 240.05820237705484,
+        "peak_allocated_mib": 7966.5556640625,
+        "eviction_rounds": 23.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 5717,
+        "fitted": 6624,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00015370831898084937,
+          "after": 0.0001410249299125984
+        }
+      }
+    },
+    "67": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1233.json",
+        "seed": 109,
+        "prompt_tokens": 80,
+        "stop_reason": "eos",
+        "generated_tokens": 3457,
+        "seconds": 241.9586461118888,
+        "peak_allocated_mib": 7799.85791015625,
+        "eviction_rounds": 24.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1233.json",
+        "seed": 109,
+        "prompt_tokens": 80,
+        "stop_reason": "eos",
+        "generated_tokens": 4283,
+        "seconds": 304.267293777084,
+        "peak_allocated_mib": 7971.87255859375,
+        "eviction_rounds": 30.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 7534,
+        "fitted": 8640,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 5.7805918365820503e-05,
+          "after": 5.389459784635638e-05
+        }
+      }
+    },
+    "68": {
+      "obcache": {
+        "unique_id": "test/precalculus/1313.json",
+        "seed": 110,
+        "prompt_tokens": 96,
+        "stop_reason": "eos",
+        "generated_tokens": 6839,
+        "seconds": 466.31202928815037,
+        "peak_allocated_mib": 7800.36279296875,
+        "eviction_rounds": 50.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/1313.json",
+        "seed": 110,
+        "prompt_tokens": 96,
+        "stop_reason": "eos",
+        "generated_tokens": 7926,
+        "seconds": 564.8744759559631,
+        "peak_allocated_mib": 7978.11962890625,
+        "eviction_rounds": 58.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 13586,
+        "fitted": 16704,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.198213854278773e-05,
+          "after": 7.028427527459565e-05
+        }
+      }
+    },
+    "69": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/207.json",
+        "seed": 111,
+        "prompt_tokens": 86,
+        "stop_reason": "eos",
+        "generated_tokens": 3231,
+        "seconds": 221.63065209193155,
+        "peak_allocated_mib": 7800.38916015625,
+        "eviction_rounds": 22.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/207.json",
+        "seed": 111,
+        "prompt_tokens": 86,
+        "stop_reason": "eos",
+        "generated_tokens": 2530,
+        "seconds": 179.21842119004577,
+        "peak_allocated_mib": 7975.052734375,
+        "eviction_rounds": 16.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 3752,
+        "fitted": 4608,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010967501567171745,
+          "after": 0.00010301392849239772
+        }
+      }
+    },
+    "70": {
+      "obcache": {
+        "unique_id": "test/number_theory/46.json",
+        "seed": 112,
+        "prompt_tokens": 51,
+        "stop_reason": "eos",
+        "generated_tokens": 2702,
+        "seconds": 186.49207417992875,
+        "peak_allocated_mib": 7809.3466796875,
+        "eviction_rounds": 18.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/46.json",
+        "seed": 112,
+        "prompt_tokens": 51,
+        "stop_reason": "eos",
+        "generated_tokens": 2290,
+        "seconds": 161.35002735885791,
+        "peak_allocated_mib": 7956.42626953125,
+        "eviction_rounds": 14.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2954,
+        "fitted": 4032,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.688269849913573e-05,
+          "after": 8.864231050729305e-05
+        }
+      }
+    },
+    "71": {
+      "obcache": {
+        "unique_id": "test/number_theory/516.json",
+        "seed": 113,
+        "prompt_tokens": 57,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1106.41962784715,
+        "peak_allocated_mib": 7807.6064453125,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/516.json",
+        "seed": 113,
+        "prompt_tokens": 57,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1165.5450491020456,
+        "peak_allocated_mib": 7957.0205078125,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 29943,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00018576972243168348,
+          "after": 0.00018026568982862915
+        }
+      }
+    },
+    "72": {
+      "obcache": {
+        "unique_id": "test/geometry/456.json",
+        "seed": 114,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1292,
+        "seconds": 87.04117716895416,
+        "peak_allocated_mib": 7805.5849609375,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/geometry/456.json",
+        "seed": 114,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1294,
+        "seconds": 90.45548719819635,
+        "peak_allocated_mib": 7963.8896484375,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1680,
+        "fitted": 2016,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 6.229588827626088e-05,
+          "after": 6.427312728872283e-05
+        }
+      }
+    },
+    "73": {
+      "obcache": {
+        "unique_id": "test/algebra/2253.json",
+        "seed": 115,
+        "prompt_tokens": 101,
+        "stop_reason": "eos",
+        "generated_tokens": 2670,
+        "seconds": 180.56747209909372,
+        "peak_allocated_mib": 7808.76708984375,
+        "eviction_rounds": 17.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2253.json",
+        "seed": 115,
+        "prompt_tokens": 101,
+        "stop_reason": "eos",
+        "generated_tokens": 1976,
+        "seconds": 138.12795203691348,
+        "peak_allocated_mib": 7983.47607421875,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2688,
+        "fitted": 3456,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00015363069014252674,
+          "after": 0.00014102953295337106
+        }
+      }
+    },
+    "74": {
+      "obcache": {
+        "unique_id": "test/precalculus/24313.json",
+        "seed": 116,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 2985,
+        "seconds": 201.42647900711745,
+        "peak_allocated_mib": 7807.6064453125,
+        "eviction_rounds": 20.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/24313.json",
+        "seed": 116,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 2292,
+        "seconds": 160.23607123619877,
+        "peak_allocated_mib": 7957.0205078125,
+        "eviction_rounds": 14.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 3427,
+        "fitted": 4032,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 5.926589516992378e-05,
+          "after": 7.11939693654647e-05
+        }
+      }
+    },
+    "75": {
+      "obcache": {
+        "unique_id": "test/counting_and_probability/1114.json",
+        "seed": 117,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 2509,
+        "seconds": 170.08342531998642,
+        "peak_allocated_mib": 7809.06591796875,
+        "eviction_rounds": 16.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/counting_and_probability/1114.json",
+        "seed": 117,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 3427,
+        "seconds": 240.730716280872,
+        "peak_allocated_mib": 7965.4404296875,
+        "eviction_rounds": 23.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 5468,
+        "fitted": 6624,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00014320340138313737,
+          "after": 0.00013404222934874915
+        }
+      }
+    },
+    "76": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/623.json",
+        "seed": 118,
+        "prompt_tokens": 69,
+        "stop_reason": "eos",
+        "generated_tokens": 9268,
+        "seconds": 624.7957737899851,
+        "peak_allocated_mib": 7808.76708984375,
+        "eviction_rounds": 69.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/623.json",
+        "seed": 118,
+        "prompt_tokens": 69,
+        "stop_reason": "eos",
+        "generated_tokens": 5072,
+        "seconds": 357.1588440700434,
+        "peak_allocated_mib": 7966.1435546875,
+        "eviction_rounds": 36.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 7712,
+        "fitted": 10368,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001921887848818617,
+          "after": 0.0001746280028516425
+        }
+      }
+    },
+    "77": {
+      "obcache": {
+        "unique_id": "test/algebra/1004.json",
+        "seed": 119,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 950,
+        "seconds": 63.70674111903645,
+        "peak_allocated_mib": 7805.2861328125,
+        "eviction_rounds": 4.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/1004.json",
+        "seed": 119,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 943,
+        "seconds": 65.40229589794762,
+        "peak_allocated_mib": 7953.97705078125,
+        "eviction_rounds": 4.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 818,
+        "fitted": 1152,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.066342314617792e-05,
+          "after": 9.64831596254909e-05
+        }
+      }
+    },
+    "78": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/47.json",
+        "seed": 120,
+        "prompt_tokens": 99,
+        "stop_reason": "eos",
+        "generated_tokens": 5940,
+        "seconds": 402.0579699310474,
+        "peak_allocated_mib": 7809.34716796875,
+        "eviction_rounds": 43.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/47.json",
+        "seed": 120,
+        "prompt_tokens": 99,
+        "stop_reason": "eos",
+        "generated_tokens": 3579,
+        "seconds": 252.274396938039,
+        "peak_allocated_mib": 7983.20068359375,
+        "eviction_rounds": 24.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 5517,
+        "fitted": 6912,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010351001718960989,
+          "after": 9.762292916603309e-05
+        }
+      }
+    },
+    "79": {
+      "obcache": {
+        "unique_id": "test/prealgebra/192.json",
+        "seed": 121,
+        "prompt_tokens": 52,
+        "stop_reason": "eos",
+        "generated_tokens": 1254,
+        "seconds": 85.32795063103549,
+        "peak_allocated_mib": 7809.0654296875,
+        "eviction_rounds": 6.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/192.json",
+        "seed": 121,
+        "prompt_tokens": 52,
+        "stop_reason": "eos",
+        "generated_tokens": 1217,
+        "seconds": 84.15413102298044,
+        "peak_allocated_mib": 7956.26220703125,
+        "eviction_rounds": 6.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1343,
+        "fitted": 1728,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001334511393594216,
+          "after": 0.00012158790965995554
+        }
+      }
+    },
+    "80": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/1849.json",
+        "seed": 122,
+        "prompt_tokens": 76,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1105.3039437860716,
+        "peak_allocated_mib": 7810.63916015625,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/1849.json",
+        "seed": 122,
+        "prompt_tokens": 76,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1157.0135591239668,
+        "peak_allocated_mib": 7968.86865234375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 28077,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00013880148971050872,
+          "after": 0.00013475834224941724
+        }
+      }
+    },
+    "81": {
+      "obcache": {
+        "unique_id": "test/algebra/1035.json",
+        "seed": 123,
+        "prompt_tokens": 79,
+        "stop_reason": "eos",
+        "generated_tokens": 1791,
+        "seconds": 120.84496158384718,
+        "peak_allocated_mib": 7809.73974609375,
+        "eviction_rounds": 10.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/1035.json",
+        "seed": 123,
+        "prompt_tokens": 79,
+        "stop_reason": "eos",
+        "generated_tokens": 2004,
+        "seconds": 140.2063395199366,
+        "peak_allocated_mib": 7972.07177734375,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2816,
+        "fitted": 3456,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0002688293773065289,
+          "after": 0.00025867312757012055
+        }
+      }
+    },
+    "82": {
+      "obcache": {
+        "unique_id": "test/algebra/2700.json",
+        "seed": 124,
+        "prompt_tokens": 117,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1104.024193635909,
+        "peak_allocated_mib": 7812.64013671875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2700.json",
+        "seed": 124,
+        "prompt_tokens": 117,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1173.5862647981849,
+        "peak_allocated_mib": 7989.42236328125,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 30549,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00012413239044222854,
+          "after": 0.00011930996059111675
+        }
+      }
+    },
+    "83": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/2046.json",
+        "seed": 125,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 2844,
+        "seconds": 196.25874749105424,
+        "peak_allocated_mib": 7812.6396484375,
+        "eviction_rounds": 19.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/2046.json",
+        "seed": 125,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 8653,
+        "seconds": 631.4558098318521,
+        "peak_allocated_mib": 7955.51806640625,
+        "eviction_rounds": 64.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 15239,
+        "fitted": 18432,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00011783494213750027,
+          "after": 0.00011009125683130973
+        }
+      }
+    },
+    "84": {
+      "obcache": {
+        "unique_id": "test/algebra/893.json",
+        "seed": 126,
+        "prompt_tokens": 86,
+        "stop_reason": "eos",
+        "generated_tokens": 9793,
+        "seconds": 682.1711566909216,
+        "peak_allocated_mib": 7812.35888671875,
+        "eviction_rounds": 73.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/893.json",
+        "seed": 126,
+        "prompt_tokens": 86,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1197.1710568738636,
+        "peak_allocated_mib": 7973.888671875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 28724,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.70313448045736e-05,
+          "after": 7.56692832035204e-05
+        }
+      }
+    },
+    "85": {
+      "obcache": {
+        "unique_id": "test/geometry/353.json",
+        "seed": 127,
+        "prompt_tokens": 91,
+        "stop_reason": "eos",
+        "generated_tokens": 1847,
+        "seconds": 131.2276648369152,
+        "peak_allocated_mib": 7810.89990234375,
+        "eviction_rounds": 11.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/geometry/353.json",
+        "seed": 127,
+        "prompt_tokens": 91,
+        "stop_reason": "eos",
+        "generated_tokens": 1707,
+        "seconds": 125.29348475695588,
+        "peak_allocated_mib": 7976.34423828125,
+        "eviction_rounds": 10.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2513,
+        "fitted": 2880,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 4.8789311099639576e-05,
+          "after": 5.4762341610883585e-05
+        }
+      }
+    },
+    "86": {
+      "obcache": {
+        "unique_id": "test/prealgebra/307.json",
+        "seed": 128,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 1013,
+        "seconds": 72.39063036302105,
+        "peak_allocated_mib": 7812.93896484375,
+        "eviction_rounds": 4.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/307.json",
+        "seed": 128,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 1013,
+        "seconds": 71.60304786008783,
+        "peak_allocated_mib": 7964.5654296875,
+        "eviction_rounds": 4.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 906,
+        "fitted": 1152,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 3.5429443974265164e-05,
+          "after": 2.9603997418063226e-05
+        }
+      }
+    },
+    "87": {
+      "obcache": {
+        "unique_id": "test/algebra/567.json",
+        "seed": 129,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 4588,
+        "seconds": 316.62349195894785,
+        "peak_allocated_mib": 7812.6396484375,
+        "eviction_rounds": 32.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/567.json",
+        "seed": 129,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 3653,
+        "seconds": 262.91011739405803,
+        "peak_allocated_mib": 7955.51806640625,
+        "eviction_rounds": 25.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 6082,
+        "fitted": 7200,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 9.779424751968691e-05,
+          "after": 8.629786050293989e-05
+        }
+      }
+    },
+    "88": {
+      "obcache": {
+        "unique_id": "test/algebra/892.json",
+        "seed": 130,
+        "prompt_tokens": 117,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1156.6203040638939,
+        "peak_allocated_mib": 7812.64013671875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/892.json",
+        "seed": 130,
+        "prompt_tokens": 117,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1196.5102840401232,
+        "peak_allocated_mib": 7989.42236328125,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 29679,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00014078698114323822,
+          "after": 0.0001356458164989535
+        }
+      }
+    },
+    "89": {
+      "obcache": {
+        "unique_id": "test/number_theory/357.json",
+        "seed": 131,
+        "prompt_tokens": 55,
+        "stop_reason": "eos",
+        "generated_tokens": 5655,
+        "seconds": 392.01652951398864,
+        "peak_allocated_mib": 7812.0595703125,
+        "eviction_rounds": 41.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/number_theory/357.json",
+        "seed": 131,
+        "prompt_tokens": 55,
+        "stop_reason": "eos",
+        "generated_tokens": 4388,
+        "seconds": 317.75564905488864,
+        "peak_allocated_mib": 7956.52197265625,
+        "eviction_rounds": 31.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 7360,
+        "fitted": 8928,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0008076627251985222,
+          "after": 0.0007837373258909229
+        }
+      }
+    },
+    "90": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1761.json",
+        "seed": 132,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 1573,
+        "seconds": 109.57344590406865,
+        "peak_allocated_mib": 7811.6083984375,
+        "eviction_rounds": 9.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1761.json",
+        "seed": 132,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 1383,
+        "seconds": 100.06517107901163,
+        "peak_allocated_mib": 7968.29052734375,
+        "eviction_rounds": 7.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 1614,
+        "fitted": 2016,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.102181998413971e-05,
+          "after": 5.7288257283949134e-05
+        }
+      }
+    },
+    "91": {
+      "obcache": {
+        "unique_id": "test/algebra/2023.json",
+        "seed": 133,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 5343,
+        "seconds": 371.2346481650602,
+        "peak_allocated_mib": 7811.47998046875,
+        "eviction_rounds": 38.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/2023.json",
+        "seed": 133,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 3593,
+        "seconds": 262.9042306470219,
+        "peak_allocated_mib": 7968.29052734375,
+        "eviction_rounds": 25.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 6351,
+        "fitted": 7200,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001939422089274798,
+          "after": 0.00017762322123094206
+        }
+      }
+    },
+    "92": {
+      "obcache": {
+        "unique_id": "test/counting_and_probability/377.json",
+        "seed": 134,
+        "prompt_tokens": 70,
+        "stop_reason": "eos",
+        "generated_tokens": 11451,
+        "seconds": 786.1424442110583,
+        "peak_allocated_mib": 7812.35888671875,
+        "eviction_rounds": 86.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/counting_and_probability/377.json",
+        "seed": 134,
+        "prompt_tokens": 70,
+        "stop_reason": "eos",
+        "generated_tokens": 10356,
+        "seconds": 748.2875764360651,
+        "peak_allocated_mib": 7966.5263671875,
+        "eviction_rounds": 77.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 18408,
+        "fitted": 22176,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001094366175734428,
+          "after": 0.00010724913351315825
+        }
+      }
+    },
+    "93": {
+      "obcache": {
+        "unique_id": "test/algebra/873.json",
+        "seed": 135,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 4341,
+        "seconds": 295.16251034103334,
+        "peak_allocated_mib": 7811.47998046875,
+        "eviction_rounds": 30.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/algebra/873.json",
+        "seed": 135,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 3491,
+        "seconds": 251.5683898080606,
+        "peak_allocated_mib": 7968.29052734375,
+        "eviction_rounds": 24.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 5718,
+        "fitted": 6912,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00014803972387337176,
+          "after": 0.00014767395168430793
+        }
+      }
+    },
+    "94": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1646.json",
+        "seed": 136,
+        "prompt_tokens": 378,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1121.317970996024,
+        "peak_allocated_mib": 7860.439453125,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1646.json",
+        "seed": 136,
+        "prompt_tokens": 378,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1194.3365157889202,
+        "peak_allocated_mib": 8156.52099609375,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 29520,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.0001055833047664146,
+          "after": 0.0001032243109511628
+        }
+      }
+    },
+    "95": {
+      "obcache": {
+        "unique_id": "test/precalculus/34.json",
+        "seed": 137,
+        "prompt_tokens": 109,
+        "stop_reason": "eos",
+        "generated_tokens": 2027,
+        "seconds": 142.05143776512705,
+        "peak_allocated_mib": 7803.91796875,
+        "eviction_rounds": 12.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/34.json",
+        "seed": 137,
+        "prompt_tokens": 109,
+        "stop_reason": "eos",
+        "generated_tokens": 1898,
+        "seconds": 137.1491130408831,
+        "peak_allocated_mib": 7986.525390625,
+        "eviction_rounds": 11.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 2724,
+        "fitted": 3168,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 4.4291024566883216e-05,
+          "after": 4.298059071525223e-05
+        }
+      }
+    },
+    "96": {
+      "obcache": {
+        "unique_id": "test/intermediate_algebra/662.json",
+        "seed": 138,
+        "prompt_tokens": 138,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1142.5724047690164,
+        "peak_allocated_mib": 7808.92529296875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/intermediate_algebra/662.json",
+        "seed": 138,
+        "prompt_tokens": 138,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "seconds": 1194.4486851131078,
+        "peak_allocated_mib": 8033.20654296875,
+        "eviction_rounds": 124.0,
+        "outcome": "truncated_no_answer",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 28958,
+        "fitted": 35712,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00010425674346163545,
+          "after": 0.00010445492969990303
+        }
+      }
+    },
+    "97": {
+      "obcache": {
+        "unique_id": "test/prealgebra/105.json",
+        "seed": 139,
+        "prompt_tokens": 75,
+        "stop_reason": "eos",
+        "generated_tokens": 3324,
+        "seconds": 226.8489889721386,
+        "peak_allocated_mib": 7800.92138671875,
+        "eviction_rounds": 22.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/105.json",
+        "seed": 139,
+        "prompt_tokens": 75,
+        "stop_reason": "eos",
+        "generated_tokens": 2992,
+        "seconds": 219.00667285197414,
+        "peak_allocated_mib": 7968.04248046875,
+        "eviction_rounds": 20.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 5029,
+        "fitted": 5760,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 8.059121829485032e-05,
+          "after": 7.575970356309291e-05
+        }
+      }
+    },
+    "98": {
+      "obcache": {
+        "unique_id": "test/prealgebra/1924.json",
+        "seed": 140,
+        "prompt_tokens": 48,
+        "stop_reason": "eos",
+        "generated_tokens": 1111,
+        "seconds": 78.27268789615482,
+        "peak_allocated_mib": 7799.4794921875,
+        "eviction_rounds": 5.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/prealgebra/1924.json",
+        "seed": 140,
+        "prompt_tokens": 48,
+        "stop_reason": "eos",
+        "generated_tokens": 1006,
+        "seconds": 73.19106246484444,
+        "peak_allocated_mib": 7952.419921875,
+        "eviction_rounds": 4.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 884,
+        "fitted": 1152,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 7.655844201259754e-05,
+          "after": 8.826260955964294e-05
+        }
+      }
+    },
+    "99": {
+      "obcache": {
+        "unique_id": "test/precalculus/1300.json",
+        "seed": 141,
+        "prompt_tokens": 126,
+        "stop_reason": "eos",
+        "generated_tokens": 2697,
+        "seconds": 185.77307886001654,
+        "peak_allocated_mib": 7808.3154296875,
+        "eviction_rounds": 18.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 0,
+        "fitted": 0,
+        "skipped": 0,
+        "next_query_mse": null
+      },
+      "beacon_validated": {
+        "unique_id": "test/precalculus/1300.json",
+        "seed": 141,
+        "prompt_tokens": 126,
+        "stop_reason": "eos",
+        "generated_tokens": 3145,
+        "seconds": 226.7495846771635,
+        "peak_allocated_mib": 7996.0732421875,
+        "eviction_rounds": 21.0,
+        "outcome": "correct",
+        "gpu": "NVIDIA RTX 4000 Ada Generation",
+        "accepted": 4556,
+        "fitted": 6048,
+        "skipped": 0,
+        "next_query_mse": {
+          "before": 0.00011321231383232149,
+          "after": 0.00011113355426332677
+        }
+      }
+    }
+  }
+}
