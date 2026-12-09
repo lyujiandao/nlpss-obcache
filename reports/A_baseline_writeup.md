@@ -1,6 +1,6 @@
 # Baselines: Full KV Cache vs. OBCache Eviction on MATH-500 (draft)
 
-*Draft for the final report, written by A (model, baselines, interface), dated 2026-12-07. Every number below comes from committed records on branch `emily/a-baselines` (commit `390cd79`); the Chinese handoff document `reports/A_baseline_接口说明.md` lists the sources. All results are exploratory: they come from one 30-problem development set and one seed rule.*
+*Draft for the final report, written by A (model, baselines, interface); first written 2026-12-07, extended 2026-12-09. Every number below comes from committed records on `main` / `emily/a-baselines`; the Chinese handoff document `reports/A_baseline_接口说明.md` lists the sources. Sections 1–4 cover the three baselines on the 30-problem development set (rows 0–29). Section 2.1 extends Full and OBCache 1024→768 to rows 0–99. Every result uses one seed rule and is exploratory.*
 
 ## 1. Experimental setup
 
@@ -55,7 +55,24 @@
 
 **Eviction coverage.** Both budgets triggered eviction on every problem, so restricting the analysis to problems with eviction gives the same numbers as the full table.
 
-## 3. Per-problem analysis
+### 2.1 Extension to 100 problems: Full vs. OBCache 1024→768
+
+We extended two of the baselines, Full and OBCache 1024→768, to MATH-500 rows 30–99 with identical code and settings. Rows 30–99 were fixed by index before any result on them was seen and were not used for any design decision, unlike the development rows 0–29. The 100 rows contain 11 Level 1, 25 Level 2, 19 Level 3, 22 Level 4 and 23 Level 5 problems. OBCache 512→384 has not been run on rows 30–99 by A (rows 30–59 are being run by another group member), so it is absent from this table. All 200 records pass the cache checks.
+
+**Table 1b.** Qwen3-4B on MATH-500 rows 0–99, sampled decoding, one seed per problem (42 + row), 16384-token limit.
+
+| Method | Correct | Wrong answer | Truncated, no answer | Pending review | Accuracy within budget (95% Wilson) | Mean generated tokens |
+|---|---|---|---|---|---|---|
+| Full | 89 | 1 | 6 | 4 | 0.890 [0.81, 0.94] | 4460 |
+| OBCache 1024→768 | 84 | 1 | 15 | 0 | 0.840 [0.76, 0.90] | 5434 |
+
+- **Pending records.** Four Full outputs (rows 25, 36, 80, 94) give several distinct boxed answers and are pending D's review; they count as not correct. On rows 25, 36 and 80 one of the candidates matches the reference answer; on row 94 none does. If D accepted the first three, Full would have 92/100.
+- **Per-problem differences.** Full is correct and OBCache 1024→768 is not on 7 problems (rows 17, 21, 43, 60, 71, 82, 88). The reverse holds on 2 problems (rows 7 and 25, where Full is truncated or pending). Counting pending records as not correct, the exact sign test on these 9 discordant problems gives p = 0.18. The direction favours Full, but 100 problems with one seed do not establish a difference.
+- **Failure modes.** 15 of the 16 OBCache 1024→768 failures are truncations without a final answer. One (row 60) is a wrong final answer, `(6, 31, 1)` against the reference `(6,31,-1)`. The observation on rows 0–29 that eviction failures were all truncations therefore does not hold on 100 problems.
+- **Length.** On the 82 problems both methods solve, mean generated length is 2964 tokens for Full and 3324 for 1024→768. 1024→768 is longer on 43 of them, with a median length ratio of 1.01.
+- **Time and memory**, with the same scope as Section 4: total time 300.8 min (Full) and 498.8 min (1024→768); peak allocated memory 10276 MiB and 7939 MiB.
+
+## 3. Per-problem analysis (rows 0–29)
 
 All three methods are correct on 20 of the 30 problems. Table 2 lists the other 10.
 
@@ -131,9 +148,9 @@ All three methods are correct on 20 of the 30 problems. Table 2 lists the other 
 
 ## 5. Limitations
 
-- **Sample size and selection.** There are only 30 problems, and they are the development set used for debugging and design decisions. The diagnostic subset was chosen after inspecting greedy results, although every reported number here covers all 30 rows. Confidence intervals are wide: [0.52, 0.83] for 21/30. None of the differences between methods is statistically significant.
+- **Sample size and selection.** The three-baseline comparison uses only 30 problems, and they are the development set used for debugging and design decisions. The 100-problem extension covers only Full and OBCache 1024→768. The diagnostic subset was chosen after inspecting greedy results, although every reported number here covers all 30 rows. Confidence intervals are wide: [0.52, 0.83] for 21/30. None of the differences between methods is statistically significant.
 - **Randomness.** There is one sampled trajectory per problem and method, with seed 42 + row. We have not measured run-to-run variance, and we have not checked that sampled GPU runs reproduce bit for bit. Greedy GPU runs did reproduce exactly in our regression check.
 - **Generation limit.** The 16384-token cap turns long but possibly eventually correct runs into failures. Results under a different limit could differ, especially for the problems all methods truncate.
 - **Budgets.** The two budgets are fixed token counts, chosen for convenience and not tuned. The final budget for the report is still to be agreed by the group.
 - **Scope of the implementation.** It supports batch size 1, Qwen3-style models, `DynamicCache` and token-by-token decoding only. It has been tested on one model and one benchmark.
-- **Pending review.** Full's row 25 is pending review by D. Until D decides, it counts as not correct, and Full's count may change from 24 to 25.
+- **Pending review.** Full's row 25 is pending review by D. Until D decides, it counts as not correct, and Full's count on rows 0–29 may change from 24 to 25. On rows 0–99, four Full records (rows 25, 36, 80, 94) are pending.

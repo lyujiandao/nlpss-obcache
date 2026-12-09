@@ -1,0 +1,36 @@
+[
+  {
+    "method": "Full/sample",
+    "decoding": "sample",
+    "n": 40,
+    "correct": 37,
+    "wrong_answer": 0,
+    "truncated_no_answer": 1,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 2,
+    "accuracy_within_budget": 0.925,
+    "evicted_tasks": 0,
+    "cache_checks_passed": 40,
+    "mean_tokens": 4436.65,
+    "total_minutes": 116.41447867447181,
+    "tokens_per_second": 25.40720621991899
+  },
+  {
+    "method": "obcache(1024->768)/sample",
+    "decoding": "sample",
+    "n": 40,
+    "correct": 33,
+    "wrong_answer": 1,
+    "truncated_no_answer": 6,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 0,
+    "accuracy_within_budget": 0.825,
+    "evicted_tasks": 40,
+    "cache_checks_passed": 40,
+    "mean_tokens": 5785.825,
+    "total_minutes": 214.32930447771312,
+    "tokens_per_second": 17.996683542953207
+  }
+]

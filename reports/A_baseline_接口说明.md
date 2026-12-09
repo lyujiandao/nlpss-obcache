@@ -22,7 +22,7 @@
 
 | 状态 | 内容 |
 |---|---|
-| 已完成并核实 | Qwen3-4B 在 Skipjack 上跑通；Full 不删除、OBCache 按预算删除（cache 大小和删除轮数逐条检查）；greedy 下 Full 和 OBCache 512→384 跑完开发集 30 题；采样与 greedy 在 10 道 Level 5 题上的配对诊断（Full + OBCache 512→384）；**采样开发集 30 题三组 baseline：Full、OBCache 512→384、OBCache 1024→768，三阶段补跑全部完成**（2026-12-06，job 2583830、2586256、2593800；来源与配置见第 5.1 节，结果见第 5.4 节）；runner 支持采样、`--rows`、续跑、补偿超参数命令行参数 |
+| 已完成并核实 | Qwen3-4B 在 Skipjack 上跑通；Full 不删除、OBCache 按预算删除（cache 大小和删除轮数逐条检查）；greedy 下 Full 和 OBCache 512→384 跑完开发集 30 题；采样与 greedy 在 10 道 Level 5 题上的配对诊断（Full + OBCache 512→384）；**采样开发集 30 题三组 baseline：Full、OBCache 512→384、OBCache 1024→768，三阶段补跑全部完成**（2026-12-06，job 2583830、2586256、2593800；来源与配置见第 5.1 节，结果见第 5.4 节）；**Full 和 OBCache 1024→768 扩展到第 0–99 行（100 题）**（2026-12-07/08，第 30–59 行 job 2627961、2628704，第 60–99 行 job 2635665、2636614；见第 5.1、5.4 节）；runner 支持采样、`--rows`、续跑、补偿超参数命令行参数 |
 | 代码已就绪，但还**没有**在 Qwen3-4B 上跑过 | 三种补偿方法 `recent`、`beacon_always`、`beacon_validated`。只在 CPU 上用 Qwen3-0.6B 做过逻辑检查（第 3.6 节），不能当实验结果 |
 | 未开始（按组内约定暂不启动） | 正式 100 题评测、LongBench、第二个模型、大规模调参 |
 
@@ -366,6 +366,30 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 
 补偿方法加进来时，在命令末尾追加 B/C 的目录即可（预算相同的列放在一起比较）。比较报告要写到新文件名：`results/q4b_dev_r000-029_compare.md` 里有手写的人工检查说明，重新生成会把它覆盖掉。
 
+**扩展到 100 题：Full 和 OBCache 1024→768，第 30–99 行（2026-12-07 至 12-08）**
+
+按 A 的决定，只扩展这两组。第 30–59 行的 OBCache 512→384 交给另一位组员在其账号上跑（目录名建议 `results/q4b_sample_obcache_b512_r030-059`，命令与第 0–29 行设置相同）；第 60–99 行目前没有人跑 512→384。题目按行号取，在看到这些行的任何结果之前就固定，不按答案或难度挑选。
+
+| 目录 | 内容 | job |
+|---|---|---|
+| `results/q4b_sample_full_r030-059/` | 采样，Full，第 30–59 行 | 2627961 |
+| `results/q4b_sample_obcache_b1024_r030-059/` | 采样，OBCache 1024→768，第 30–59 行 | 2628704 |
+| `results/q4b_sample_full_r060-099/` | 采样，Full，第 60–99 行 | 2635665 |
+| `results/q4b_sample_obcache_b1024_r060-099/` | 采样，OBCache 1024→768，第 60–99 行 | 2636614 |
+| `results/q4b_sample_r030-059_compare.md/.json`、`results/q4b_sample_r060-099_compare.md/.json` | 两段各自的 Full 对 1024→768 逐题比较 | — |
+| `results/q4b_sample_r000-099_full_b1024_compare.md/.json` | 第 0–99 行合并后的 Full 对 1024→768 逐题比较 | — |
+
+- 四个目录都通过 `check_run.py`（记录齐全、种子等于 42+行号、cache 检查全部通过），从集群下载后校验和一致。
+- 代码与第 0–29 行完全相同（press `281249ba…`、评分 `b6f706dc…`、runner `64e5e33f…`），设置也逐项相同（Full 目录同样写 512→384）。都在节点 `ga130` 上运行。接力脚本是 `scripts/cluster/chain_r030-059.sh` 和 `chain_r060-099.sh`。
+- 第 0–29 行是调试用的开发集，第 30–99 行在看结果前固定、没有用于调参。100 题合并结果仍是单种子结果。
+- 100 题合并对照的生成命令：
+
+```bash
+python scripts/compare_baselines.py results/q4b_sample_r000-099_full_b1024_compare.md \
+  "results/q4b_diag_level5_sample_full_obcache_b512+results/q4b_dev_sample_full_rest20+results/q4b_sample_full_r030-059+results/q4b_sample_full_r060-099@full" \
+  "results/q4b_dev_sample_obcache_b1024_all30+results/q4b_sample_obcache_b1024_r030-059+results/q4b_sample_obcache_b1024_r060-099"
+```
+
 ### 5.2 验收检查（每个结果目录都要做）
 
 `python scripts/check_run.py results/<目录>`（只读）会检查：
@@ -392,6 +416,7 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 
 - **人工判定只对一条记录生效**：同一个结果目录、同一道题、同一种方法。判定写在 `results/manual_reviews.json`（字段 `source`、`unique_id`、`method`、`decision` 为 `correct` 或 `wrong`、`reviewer`、`rationale`），`compare_baselines.py` 和 `check_run.py` 都会自动应用。评分规则对所有记录统一适用，但别的方法、预算或种子下出现同类情况时，要各自加一条判定。原始 `grading` 字段永远不改。
 - 第 25 行（`test/intermediate_algebra/1388.json`）：采样 Full（种子 67）输出 `\boxed{-2}, \boxed{1}`，标准答案为 `1,-2`，评分器标为“多个不同最终答案”。材料在 `reports/D_评分复核_row25.md`，判定由 D 决定，目前在 `results/manual_reviews.json` 里仍是待定（`decision: null`）。
+- 扩展到 100 题后，Full 又有 3 条同类待复核记录，都是“多个不同最终答案”，判定由 D 决定，A 没有写入 `manual_reviews.json`：第 36 行（`test/intermediate_algebra/428.json`，输出 `\boxed{3}, \boxed{5}, \boxed{7}`，标准答案 `3, 5, 7`）；第 80 行（`test/intermediate_algebra/1849.json`，候选 `k = 8`、`501`，标准答案 `501`）；第 94 行（`test/prealgebra/1646.json`，候选 `130^\circ`、`130`，标准答案 `80`）。
 - **是否触发删除**：每条记录都有 `eviction_rounds`。主结果始终包含全部题目。只统计触发了删除的题目，只能作为补充分析；比较报告里有“触发删除题数”这一列，以及单独一节“补充分析：仅限触发删除的题目”。
 
 ### 5.4 目前的结果（都是开发集上的探索性结果）
@@ -405,6 +430,19 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 | **采样，30 题** | Full | 24 | 1（第 11 行） | 4（第 7、9、18、26 行） | 1（第 25 行） | 0.800 | 5223 |
 | **采样，30 题** | OBCache 512→384 | 21 | 0 | 9（第 9、10、11、15、17、18、21、25、26 行） | 0 | 0.700 | 7433 |
 | **采样，30 题** | OBCache 1024→768 | 24 | 0 | 6（第 9、11、17、18、21、26 行） | 0 | 0.800 | 6141 |
+| 采样，第 30–59 行 | Full | 28 | 0 | 1（第 32 行） | 1（第 36 行） | 0.933 | 3728 |
+| 采样，第 30–59 行 | OBCache 1024→768 | 27 | 0 | 3（第 32、36、43 行） | 0 | 0.900 | 4257 |
+| 采样，第 60–99 行 | Full | 37 | 0 | 1（第 96 行） | 2（第 80、94 行） | 0.925 | 4437 |
+| 采样，第 60–99 行 | OBCache 1024→768 | 33 | 1（第 60 行） | 6（第 71、80、82、88、94、96 行） | 0 | 0.825 | 5786 |
+| **采样，第 0–99 行** | Full | 89 | 1（第 11 行） | 6（第 7、9、18、26、32、96 行） | 4（第 25、36、80、94 行） | 0.890 | 4460 |
+| **采样，第 0–99 行** | OBCache 1024→768 | 84 | 1（第 60 行） | 15 | 0 | 0.840 | 5434 |
+
+100 题（Full 对 OBCache 1024→768，单种子，只是观察）：
+- 预算内正确率 Full 0.890（95% Wilson 区间 0.81–0.94），1024→768 0.840（0.76–0.90）。Full 的 4 条待复核记录判定前都不算正确；如果 D 判第 25、36、80 行正确（第 94 行候选答案 130 与标准答案 80 不符），Full 最多为 92。
+- 逐题：Full 答对而 1024→768 没答对的有 7 题（第 17、21、43、60、71、82、88 行；其中第 60 行是答错，其余是截断），反方向有 2 题（第 7、25 行）。把待复核算作未答对时共有这 9 道不一致的题，配对精确符号检验 p≈0.18，100 题单种子下仍不显著。
+- 1024→768 的 16 个失败中 15 个是写满 16384 token 没有最终答案，1 个是答错（第 60 行，答 `(6, 31, 1)`，标准答案 `(6,31,-1)`）。所以“压缩预算的失败全部是截断”这个说法到 100 题时已不成立。
+- 两者都答对的 82 题上，平均生成 token Full 2964、1024→768 3324；1024→768 在其中 43 题上更长，中位比值 1.01。
+- 总耗时（各题相加）Full 300.8 分钟、1024→768 498.8 分钟，计时范围同上；峰值已分配显存 Full 10276 MiB、1024→768 7939 MiB。
 
 采样 30 题的总耗时（3g.40gb，各题从 prefill 开始到解码结束的时间相加；OBCache 的时间包含不必要的 beacon 池维护，以及每次删除时把保留下标拷到 CPU 算哈希；baseline 不建 shadow cache）：Full 111.7 分钟，OBCache 512→384 208.1 分钟，OBCache 1024→768 167.2 分钟。峰值已分配显存（含约 7.5 GiB 权重）：Full 10276 MiB（出现在写满 16384 token 的题上），512→384 7856 MiB，1024→768 7938 MiB。两种预算下 30 题**全部**触发了删除，所以“仅限触发删除的题目”的补充分析和主结果相同。第 25 行 Full 的判定还在等 D，判定前按“其他待复核”计，不算正确。
 
@@ -441,7 +479,7 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
   - `recent` 对 `beacon_validated`：两者都做验证，probe 总预算相同（都是 32），只比较 probe 来源；
   - `beacon_always` 对 `beacon_validated`：probe 相同，只比较验证开关。
 - **D**：复核第 25 行并写入 `results/manual_reviews.json`（A 不替 D 填写）；对所有结果目录统一评分和复核（同一规则；每条判定只对它对应的那条记录生效）；用 `check_run.py` 验收新目录；汇总统一的结果表。
-- **A**：不重复运行已有 baseline。如果组内决定正式预算不是 512→384 或 1024→768，再补对应的 baseline。支持 B/C 跑通、维护 runner、核对新目录与 baseline 的配置一致；写报告的模型与 baseline 部分（初稿 `reports/A_baseline_writeup.md`）。
+- **A**：Full 和 OBCache 1024→768 已扩展到第 0–99 行（第 5.1 节）。不重复运行已有 baseline。如果组内决定正式预算不是 512→384 或 1024→768，再补对应的 baseline。支持 B/C 跑通、维护 runner、核对新目录与 baseline 的配置一致；写报告的模型与 baseline 部分（初稿 `reports/A_baseline_writeup.md`）。
 
 ### 6.2 四天分工
 
@@ -470,7 +508,7 @@ python scripts/compare_baselines.py results/q4b_dev_sample_compare.md \
 
 1. 正式预算：512→384、1024→768，还是两个都用；要不要加 2048→1536。依据是 Full 和 OBCache 之间是否有可测出的差距，不是“哪个掉分多”。采样 30 题的结果（第 5.4 节）：Full 24（另有 1 题待复核）、512→384 21、1024→768 24（答对题数）；1024→768 的总数与 Full 持平，但失败的题目不同。A 的建议：先用 512→384 做核心补偿比较，1024→768 作为宽松预算参考（第 6.1 节）。
 2. 种子数：维持单种子（42+行号），还是在时间允许时加第二个种子。
-3. 正式评估题集：只用开发集 30 题（结论标为探索性），还是另外预先固定一个没调过参的小题集（选题规则要在看结果之前定）。
+3. 正式评估题集：只用开发集 30 题（结论标为探索性），还是用第 0–99 行（Full 和 1024→768 已跑完；第 30–99 行在看结果前固定、没调过参）。用 100 题的话，512→384 和三种补偿方法也要补跑第 30–99 行，每种方法大约多 2–3 个 4 小时任务。
 4. `max_new_tokens=16384` 是否保持不变。
 5. 第 25 行这类多个 `\boxed` 的判定规则（D）。
 6. B、C 的跑题分工是否按第 6.1 节的建议执行（B：`beacon_validated`；C：`recent`、`beacon_always`）；是否做 ridge / update_states 消融。

@@ -1,0 +1,18 @@
+[
+  {
+    "method": "obcache",
+    "n": 40,
+    "correct": 33,
+    "wrong_answer": 1,
+    "truncated_no_answer": 6,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 0,
+    "accuracy_within_budget": 0.825,
+    "mean_generated_tokens": 5785.825,
+    "cache_checks_passed": 40,
+    "layer_events": 27504,
+    "total_seconds": 12859.758268662787,
+    "peak_allocated_mib": 7938.88427734375
+  }
+]

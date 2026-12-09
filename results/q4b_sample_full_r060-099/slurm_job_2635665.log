@@ -1,0 +1,74 @@
+ga130
+job 2635665
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-63deaaeb-0851-3f28-8f3e-84d8758351ba)
+  MIG 3g.40gb     Device  0: (UUID: MIG-8a1ae081-d9b6-5d18-9a86-37fe73a2c664)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-f6359fbc-a5fa-57a1-56b8-a67654a36ccc)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-b96a14d3-879d-920e-274f-84c29a2565bf)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5afedeaa-7a5c-b949-f5b2-aa9c37fbd107)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-512bad90-f2e7-fd5e-8536-4d3626a4c7e0)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-1b61a1f8-a51d-0d2c-48ae-c67b3bdc96d4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-7b521d21-3596-b589-6c1a-9fefc265c3f7)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-10a0fcce-8f26-fb74-7304-d14e1d3de512)
+torch 2.11.0+cu128 cuda 12.8 NVIDIA A100-SXM4-80GB MIG 3g.40gb 39.2 GiB
+10 math-grading checks passed
+10 checks passed
+model snapshot: /weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:36,  4.12it/s]Loading weights:  15%|█▍        | 59/398 [00:00<00:01, 208.26it/s]Loading weights:  23%|██▎       | 90/398 [00:00<00:01, 183.70it/s]Loading weights:  29%|██▊       | 114/398 [00:00<00:01, 158.87it/s]Loading weights:  34%|███▎      | 134/398 [00:00<00:01, 155.10it/s]Loading weights:  38%|███▊      | 152/398 [00:01<00:01, 143.64it/s]Loading weights:  42%|████▏     | 168/398 [00:01<00:01, 145.59it/s]Loading weights:  46%|████▌     | 184/398 [00:01<00:01, 148.40it/s]Loading weights:  50%|█████     | 200/398 [00:01<00:01, 147.90it/s]Loading weights:  54%|█████▍    | 216/398 [00:01<00:01, 140.81it/s]Loading weights:  59%|█████▉    | 235/398 [00:01<00:01, 144.19it/s]Loading weights:  64%|██████▍   | 256/398 [00:01<00:00, 154.29it/s]Loading weights:  69%|██████▉   | 276/398 [00:01<00:00, 164.75it/s]Loading weights:  74%|███████▎  | 293/398 [00:01<00:00, 157.33it/s]Loading weights:  78%|███████▊  | 309/398 [00:02<00:00, 151.44it/s]Loading weights:  82%|████████▏ | 325/398 [00:02<00:00, 121.38it/s]Loading weights:  86%|████████▋ | 344/398 [00:02<00:00, 129.27it/s]Loading weights:  90%|████████▉ | 358/398 [00:02<00:00, 61.52it/s] Loading weights:  93%|█████████▎| 369/398 [00:03<00:00, 62.89it/s]Loading weights:  97%|█████████▋| 388/398 [00:03<00:00, 75.52it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 120.15it/s]
+60 full tokens 6474 stop eos cache 6553 / 6553 rounds 0.0 cache_ok True graded True 237s
+61 full tokens 3948 stop eos cache 4046 / 4046 rounds 0.0 cache_ok True graded True 140s
+62 full tokens 5646 stop eos cache 5780 / 5780 rounds 0.0 cache_ok True graded True 202s
+63 full tokens 3947 stop eos cache 4065 / 4065 rounds 0.0 cache_ok True graded True 137s
+64 full tokens 4898 stop eos cache 4992 / 4992 rounds 0.0 cache_ok True graded True 173s
+65 full tokens 1495 stop eos cache 1544 / 1544 rounds 0.0 cache_ok True graded True 51s
+66 full tokens 1848 stop eos cache 1915 / 1915 rounds 0.0 cache_ok True graded True 64s
+67 full tokens 3453 stop eos cache 3532 / 3532 rounds 0.0 cache_ok True graded True 122s
+68 full tokens 5399 stop eos cache 5494 / 5494 rounds 0.0 cache_ok True graded True 194s
+69 full tokens 8507 stop eos cache 8592 / 8592 rounds 0.0 cache_ok True graded True 336s
+70 full tokens 2019 stop eos cache 2069 / 2069 rounds 0.0 cache_ok True graded True 72s
+71 full tokens 10380 stop eos cache 10436 / 10436 rounds 0.0 cache_ok True graded True 435s
+72 full tokens 1536 stop eos cache 1599 / 1599 rounds 0.0 cache_ok True graded True 53s
+73 full tokens 1956 stop eos cache 2056 / 2056 rounds 0.0 cache_ok True graded True 67s
+74 full tokens 2374 stop eos cache 2430 / 2430 rounds 0.0 cache_ok True graded True 82s
+75 full tokens 3221 stop eos cache 3288 / 3288 rounds 0.0 cache_ok True graded True 111s
+76 full tokens 2648 stop eos cache 2716 / 2716 rounds 0.0 cache_ok True graded True 91s
+77 full tokens 1027 stop eos cache 1075 / 1075 rounds 0.0 cache_ok True graded True 35s
+78 full tokens 3366 stop eos cache 3464 / 3464 rounds 0.0 cache_ok True graded True 116s
+79 full tokens 1365 stop eos cache 1416 / 1416 rounds 0.0 cache_ok True graded True 47s
+80 full tokens 11876 stop eos cache 11951 / 11951 rounds 0.0 cache_ok True needs_review None 527s
+81 full tokens 2505 stop eos cache 2583 / 2583 rounds 0.0 cache_ok True graded True 86s
+82 full tokens 7683 stop eos cache 7799 / 7799 rounds 0.0 cache_ok True graded True 290s
+83 full tokens 6013 stop eos cache 6065 / 6065 rounds 0.0 cache_ok True graded True 214s
+84 full tokens 2800 stop eos cache 2885 / 2885 rounds 0.0 cache_ok True graded True 96s
+85 full tokens 1466 stop eos cache 1556 / 1556 rounds 0.0 cache_ok True graded True 50s
+86 full tokens 1100 stop eos cache 1167 / 1167 rounds 0.0 cache_ok True graded True 38s
+87 full tokens 2276 stop eos cache 2328 / 2328 rounds 0.0 cache_ok True graded True 78s
+88 full tokens 9216 stop eos cache 9332 / 9332 rounds 0.0 cache_ok True graded True 369s
+89 full tokens 3103 stop eos cache 3157 / 3157 rounds 0.0 cache_ok True graded True 107s
+90 full tokens 1309 stop eos cache 1381 / 1381 rounds 0.0 cache_ok True graded True 45s
+91 full tokens 4858 stop eos cache 4930 / 4930 rounds 0.0 cache_ok True graded True 168s
+92 full tokens 5031 stop eos cache 5100 / 5100 rounds 0.0 cache_ok True graded True 175s
+93 full tokens 2027 stop eos cache 2099 / 2099 rounds 0.0 cache_ok True graded True 69s
+94 full tokens 13928 stop eos cache 14305 / 14305 rounds 0.0 cache_ok True needs_review None 678s
+95 full tokens 2331 stop eos cache 2439 / 2439 rounds 0.0 cache_ok True graded True 83s
+96 full tokens 16384 stop length cache 16521 / 16521 rounds 0.0 cache_ok True needs_review None 863s
+97 full tokens 2045 stop eos cache 2119 / 2119 rounds 0.0 cache_ok True graded True 72s
+98 full tokens 1302 stop eos cache 1349 / 1349 rounds 0.0 cache_ok True graded True 46s
+99 full tokens 4706 stop eos cache 4831 / 4831 rounds 0.0 cache_ok True graded True 167s
+[
+  {
+    "method": "full",
+    "n": 40,
+    "correct": 37,
+    "wrong_answer": 0,
+    "truncated_no_answer": 1,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 2,
+    "accuracy_within_budget": 0.925,
+    "mean_generated_tokens": 4436.65,
+    "cache_checks_passed": 40,
+    "layer_events": 0,
+    "total_seconds": 6984.868720468308,
+    "peak_allocated_mib": 10269.32080078125
+  }
+]

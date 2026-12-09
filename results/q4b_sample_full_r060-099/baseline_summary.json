@@ -1,0 +1,18 @@
+[
+  {
+    "method": "full",
+    "n": 40,
+    "correct": 37,
+    "wrong_answer": 0,
+    "truncated_no_answer": 1,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 2,
+    "accuracy_within_budget": 0.925,
+    "mean_generated_tokens": 4436.65,
+    "cache_checks_passed": 40,
+    "layer_events": 0,
+    "total_seconds": 6984.868720468308,
+    "peak_allocated_mib": 10269.32080078125
+  }
+]
