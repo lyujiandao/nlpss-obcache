@@ -7,7 +7,7 @@
 - **所有人**：按第 1.3 节取 `emily/a-baselines` 分支，在**自己的** Skipjack 账号上按第 3.1 节装环境、下载模型。每人同一时间只能提交 1 个 Slurm 任务。
 - **B、C**：A 的三组 baseline 已全部完成，现在就可以开始。**建议**先在 512→384 预算下完成核心补偿比较（1024→768 作为较宽松预算的参考；正式预算方案待组内确认）。**建议**分工：B 跑 `beacon_validated`，C 跑 `recent` 和 `beacon_always`。先在第 0、3 行上做小检查（第 3.3 节），测清楚补偿方法在 GPU 上的速度和接受率，再跑完整开发集（第 3.4 节）。改代码前先看第 4 节：两人会改同一个文件。
 - **D**：负责第 25 行的评分复核（`reports/D_评分复核_row25.md`）和所有结果的统一评分；用 `scripts/check_run.py` 核对结果目录（第 5.2 节），开始搭报告框架。
-- **A**：三组采样 baseline（Full、OBCache 512→384、OBCache 1024→768）已完成并核实，来源和配置见第 5.1 节，结果见第 5.4 节和 `results/q4b_dev_sample_compare.md`。接下来支持 B/C 跑通、维护 runner、写报告的模型与 baseline 部分。
+- **A**：三组采样 baseline（Full、OBCache 512→384、OBCache 1024→768）已完成并核实，来源和配置见第 5.1 节，结果见第 5.4 节和 `results/q4b_dev_sample_compare.md`。接下来支持 B/C 跑通、维护 runner、写报告的模型与 baseline 部分。针对 proposal 反馈（信息损失和成本）新增了 next-token KL 重放，目前完成 3 题试跑，见第 5.6 节。
 
 ---
 
@@ -465,6 +465,49 @@ python scripts/compare_baselines.py results/q4b_sample_r000-099_full_b1024_compa
 - 只支持 batch=1、Qwen3 类模型、`DynamicCache`、逐 token 解码。
 - 原始记录永远不覆盖。runner 拒绝写已有目录（除非 `--resume`，而续跑只追加）；任务中断时，只删除写了一半的最后一行；汇总表和比较报告都写成新文件。
 
+### 5.6 信息损失：next-token KL 重放（回应 proposal 反馈；目前只有 3 题试跑）
+
+**目的**：proposal 反馈建议量化删减造成的“信息损失”（可用 loss 变化等宽松估计），并报告方法成本。准确率结果全部保留，**不重跑生成**。这里新增一个确定性的附加测量，回答“补偿对 attention 输出的局部恢复（B 的 MSE）有没有传到模型最终的预测分布”。
+
+**做法**（`scripts/run_kl_replay.py`）：
+- 取 A 的采样 Full 输出（第 0–99 行，seed 42+行号），重新 tokenize 后逐 token 喂给 Full 和各压缩方法。每种方法有自己的 cache 和 `BeaconOBCachePress`，代码路径与正式生成相同，所有方法读完全相同的 token 前缀，不采样。
+- 每一步比较整个词表上的预测分布（原始 logits 的 softmax，T=1，在 top-k/top-p 过滤之前）：
+  - **KL(P_Full‖P_方法)**：主指标；
+  - **NLL 增加**：Full 实际生成的下一个 token 在该方法下的 NLL 减去 Full 自己的 NLL，辅助指标；
+  - 与 Full 首选 token 一致的比例。
+- 窗口：每个方法首次删减后的 2048 步，也就是第 [decode_max, decode_max+2048) 步；每题最多重放 3072 步。
+- 默认比较 `obcache` 和 `beacon_validated`，两个预算 512→384 和 1024→768，补偿超参数为组内设置。用 `--variants` 可以加 C 的 `recent`、`beacon_always`。
+
+**内置检查**（每题都做，全部写进记录）：
+- **重放的 token 是否就是原始生成的 token**：重放 Full 时，用原 seed 在每一步重新采样，要求和重新 tokenize 的 token 逐个一致。一致就说明重放序列与原始生成相同，等价于完整重跑，重新 tokenize 没有引入误差。另外核对 token 数和 decode 回原文。
+- 首次删减之前，各方法的 KL 必须为 0。
+- 删减轮数和 cache 长度检查与 runner 相同。
+
+**计时**：每个方法的每次前向单独同步计时，包括 hook 里的打分、删减和拟合。所有方法处理的 token 相同，所以耗时差就是方法本身的开销，不受输出长度影响。shadow 诊断关闭（它不改变 cache）。
+
+**试跑**（job 2736996，2026-12-12，A100 MIG 3g.40gb；行 33、67、89，预先按 Full 长度 > 3072 选出，与 KL 结果无关）：`results/q4b_kl_replay_pilot/`
+- 3 题的检查全部通过：每题 3073 个 token 重新采样全部一致；删减前 KL 都是 0；cache 检查都通过。每题 13.5 分钟，峰值 allocated 约 8.9 GB。
+- 3 题平均如下。**只有 3 题，不能下结论**：
+
+| 方法 | KL | NLL 增加 | 首选 token 一致 | 每步耗时 |
+|---|---:|---:|---:|---:|
+| Full | — | — | — | 35 ms |
+| obcache 512→384 | 0.114 | 0.120 | 93.8% | 56 ms |
+| beacon_validated 512→384 | 0.115 | 0.119 | 93.8% | 59 ms |
+| obcache 1024→768 | 0.063 | 0.070 | 95.6% | 56 ms |
+| beacon_validated 1024→768 | 0.063 | 0.069 | 95.6% | 57 ms |
+
+- OBCache 每步比 Full 慢，是因为 Python hook 实现没有优化（第 5.5 节），不是删减本身的开销。报告时要连同显存节省一起说明。
+
+**全量估算**：第 0–99 行按上面的设置约需 18.5 小时 GPU，相当于 5 个 4 小时任务接力。是否跑全量待组内决定（文末第 9 条）。
+
+```bash
+# 集群仓库根目录；SMOKE=1 会先跑一次小预算冒烟（输出到 ${OUT}_smoke）
+OUT=results/q4b_kl_replay_pilot ROWS=33,67,89 SMOKE=1 sbatch scripts/slurm_kl_replay.sbatch
+# 续跑：同一个 OUT，加 RESUME=1（已完成的行会跳过）
+# 汇总：python scripts/run_kl_replay.py --model <snapshot> --rows <同上> --full-records <同上> --output <OUT> --summarize-only
+```
+
 ---
 
 ## 6. 下一步与四天分工（12-06 算第 1 天）
@@ -514,3 +557,9 @@ python scripts/compare_baselines.py results/q4b_sample_r000-099_full_b1024_compa
 6. B、C 的跑题分工是否按第 6.1 节的建议执行（B：`beacon_validated`；C：`recent`、`beacon_always`）；是否做 ridge / update_states 消融。
 7. B、C 的 PR 什么时候开、由谁审（A 的部分已直接合并进 main）。
 8. 计时用的运行是否关闭 future diagnostics（`RUNNER_ARGS="--no-future-diagnostics"`）。如果关闭，下一个 query 上的误差就没有了，需要另跑一次。
+9. next-token KL 重放（第 5.6 节）：
+   - 要不要在第 0–99 行跑全量（约 18.5 小时 GPU）；
+   - 主指标定为 KL、NLL 增加作为辅助指标，要在看全量结果之前确认；
+   - 要不要加 C 的 `recent`、`beacon_always`；
+   - 要不要另算答案 token 的 NLL（需要重放到结尾，耗时明显增加）；
+   - 要不要再加一个简单的删减 baseline（比如只保留最近 token），用于成本比较。

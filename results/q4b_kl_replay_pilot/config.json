@@ -1,0 +1,49 @@
+{
+  "model": "/weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+  "rows": "33,67,89",
+  "full_records": [
+    "results/q4b_diag_level5_sample_full_obcache_b512/records.jsonl",
+    "results/q4b_dev_sample_full_rest20/records.jsonl",
+    "results/q4b_sample_full_r030-059/records.jsonl",
+    "results/q4b_sample_full_r060-099/records.jsonl"
+  ],
+  "variants": [
+    "obcache:512:384",
+    "beacon_validated:512:384",
+    "obcache:1024:768",
+    "beacon_validated:1024:768"
+  ],
+  "window": 2048,
+  "steps": 3072,
+  "beacon_count": 16,
+  "recent_count": 16,
+  "protected_recent": 16,
+  "ridge": 0.01,
+  "update_states": 8,
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0.0,
+  "seed": 42,
+  "device": "cuda",
+  "dtype": "float16",
+  "output": "results/q4b_kl_replay_pilot",
+  "resume": false,
+  "summarize_only": false,
+  "decoding": "sample",
+  "purpose": "teacher-forced next-token KL/NLL of compressed caches vs Full on Full's own sampled trajectory",
+  "distribution": "softmax of raw logits (T=1), full vocabulary, before top-k/top-p/min-p",
+  "window_definition": "steps [decode_max, decode_max+window) of each variant; step s feeds reference token s",
+  "future_diagnostics": false,
+  "prompt_protected": true,
+  "git_commit": "b6f2b3b54cc227335b0d5b0e6b58a99ecf4f93c6",
+  "hostname": "ga130",
+  "slurm_job_id": "2736996",
+  "gpu": "NVIDIA A100-SXM4-80GB MIG 3g.40gb",
+  "torch": "2.11.0+cu128",
+  "full_record_sources": {
+    "33": "results/q4b_sample_full_r030-059/records.jsonl",
+    "67": "results/q4b_sample_full_r060-099/records.jsonl",
+    "89": "results/q4b_sample_full_r060-099/records.jsonl"
+  }
+}

@@ -1,0 +1,282 @@
+ga130
+job 2736996
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-63deaaeb-0851-3f28-8f3e-84d8758351ba)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-f6359fbc-a5fa-57a1-56b8-a67654a36ccc)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-b96a14d3-879d-920e-274f-84c29a2565bf)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5afedeaa-7a5c-b949-f5b2-aa9c37fbd107)
+  MIG 3g.40gb     Device  0: (UUID: MIG-bc719a9d-7c49-5080-b525-ad4f129163e9)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-512bad90-f2e7-fd5e-8536-4d3626a4c7e0)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-1b61a1f8-a51d-0d2c-48ae-c67b3bdc96d4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-7b521d21-3596-b589-6c1a-9fefc265c3f7)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-10a0fcce-8f26-fb74-7304-d14e1d3de512)
+10 checks passed
+model snapshot: /weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:09,  5.75it/s]Loading weights:  11%|█         | 44/398 [00:00<00:01, 196.09it/s]Loading weights:  18%|█▊        | 70/398 [00:00<00:02, 157.68it/s]Loading weights:  23%|██▎       | 92/398 [00:00<00:01, 165.03it/s]Loading weights:  29%|██▊       | 114/398 [00:00<00:01, 169.67it/s]Loading weights:  34%|███▍      | 135/398 [00:00<00:01, 173.18it/s]Loading weights:  39%|███▊      | 154/398 [00:00<00:01, 176.51it/s]Loading weights:  44%|████▍     | 175/398 [00:01<00:01, 182.45it/s]Loading weights:  49%|████▊     | 194/398 [00:01<00:01, 181.06it/s]Loading weights:  54%|█████▎    | 213/398 [00:01<00:01, 171.20it/s]Loading weights:  58%|█████▊    | 231/398 [00:01<00:01, 151.80it/s]Loading weights:  62%|██████▏   | 247/398 [00:01<00:01, 146.96it/s]Loading weights:  66%|██████▌   | 263/398 [00:01<00:00, 149.08it/s]Loading weights:  70%|███████   | 279/398 [00:01<00:00, 141.10it/s]Loading weights:  74%|███████▍  | 294/398 [00:01<00:00, 135.61it/s]Loading weights:  78%|███████▊  | 312/398 [00:02<00:00, 135.06it/s]Loading weights:  82%|████████▏ | 326/398 [00:02<00:00, 104.54it/s]Loading weights:  85%|████████▍ | 338/398 [00:02<00:00, 103.59it/s]Loading weights:  88%|████████▊ | 350/398 [00:02<00:00, 102.79it/s]Loading weights:  91%|█████████ | 363/398 [00:02<00:00, 101.87it/s]Loading weights:  94%|█████████▍| 374/398 [00:02<00:00, 98.03it/s] Loading weights:  97%|█████████▋| 388/398 [00:02<00:00, 93.64it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 135.86it/s]
+33 steps 128 ref_exact True checks True full=36ms obcache_b64:kl=0.02269,58ms beacon_validated_b64:kl=0.02465,74ms 22s
+{
+  "rows": 1,
+  "reference_exact": 1,
+  "all_checks_passed": 1,
+  "variants": {
+    "obcache_b64": {
+      "rows": 1,
+      "window_steps": 64,
+      "mean_kl": {
+        "mean": 0.022693779319524765,
+        "median": 0.022693779319524765,
+        "ci95": [
+          0.022693779319524765,
+          0.022693779319524765
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.03220072388648987,
+        "median": 0.03220072388648987,
+        "ci95": [
+          0.03220072388648987,
+          0.03220072388648987
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.953125,
+        "median": 0.953125,
+        "ci95": [
+          0.953125,
+          0.953125
+        ]
+      },
+      "ms_per_step": 57.936891310419014
+    },
+    "beacon_validated_b64": {
+      "rows": 1,
+      "window_steps": 64,
+      "mean_kl": {
+        "mean": 0.024652855470776558,
+        "median": 0.024652855470776558,
+        "ci95": [
+          0.024652855470776558,
+          0.024652855470776558
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.0292830727994442,
+        "median": 0.0292830727994442,
+        "ci95": [
+          0.0292830727994442,
+          0.0292830727994442
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.953125,
+        "median": 0.953125,
+        "ci95": [
+          0.953125,
+          0.953125
+        ]
+      },
+      "ms_per_step": 73.81207159778569
+    }
+  },
+  "paired": {
+    "beacon_validated_b64 - obcache_b64": {
+      "mean_kl": {
+        "mean_diff": 0.001959076151251793,
+        "ci95": [
+          0.001959076151251793,
+          0.001959076151251793
+        ],
+        "rows_lower": 0,
+        "rows_higher": 1,
+        "relative_change": 0.08632657098089824
+      },
+      "mean_delta_nll": {
+        "mean_diff": -0.0029176510870456696,
+        "ci95": [
+          -0.0029176510870456696,
+          -0.0029176510870456696
+        ],
+        "rows_lower": 1,
+        "rows_higher": 0,
+        "relative_change": null
+      },
+      "ms_per_step_overhead_vs_obcache": 15.875180287366675
+    }
+  },
+  "full_ms_per_step": 35.65817902381241
+}
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<02:57,  2.24it/s]Loading weights:  14%|█▍        | 55/398 [00:00<00:02, 131.66it/s]Loading weights:  22%|██▏       | 87/398 [00:00<00:02, 148.75it/s]Loading weights:  28%|██▊       | 112/398 [00:00<00:02, 135.97it/s]Loading weights:  33%|███▎      | 132/398 [00:01<00:02, 131.71it/s]Loading weights:  37%|███▋      | 149/398 [00:01<00:01, 131.18it/s]Loading weights:  41%|████▏     | 165/398 [00:01<00:01, 137.37it/s]Loading weights:  45%|████▌     | 181/398 [00:01<00:01, 124.83it/s]Loading weights:  51%|█████     | 202/398 [00:01<00:01, 123.01it/s]Loading weights:  57%|█████▋    | 225/398 [00:01<00:01, 131.63it/s]Loading weights:  62%|██████▏   | 246/398 [00:01<00:01, 144.97it/s]Loading weights:  66%|██████▌   | 262/398 [00:02<00:00, 137.73it/s]Loading weights:  70%|██████▉   | 277/398 [00:02<00:00, 137.07it/s]Loading weights:  73%|███████▎  | 292/398 [00:02<00:00, 131.97it/s]Loading weights:  77%|███████▋  | 308/398 [00:02<00:00, 138.12it/s]Loading weights:  81%|████████  | 323/398 [00:02<00:00, 97.99it/s] Loading weights:  84%|████████▍ | 335/398 [00:02<00:00, 72.67it/s]Loading weights:  87%|████████▋ | 345/398 [00:03<00:00, 76.68it/s]Loading weights:  89%|████████▉ | 356/398 [00:03<00:00, 80.53it/s]Loading weights:  92%|█████████▏| 367/398 [00:03<00:00, 79.77it/s]Loading weights:  95%|█████████▍| 377/398 [00:03<00:00, 81.50it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 112.14it/s]
+33 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.08079,56ms beacon_validated_b512:kl=0.07909,59ms obcache_b1024:kl=0.03831,56ms beacon_validated_b1024:kl=0.03706,57ms 813s
+67 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.1467,56ms beacon_validated_b512:kl=0.1479,59ms obcache_b1024:kl=0.1017,56ms beacon_validated_b1024:kl=0.1011,57ms 810s
+89 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.1136,56ms beacon_validated_b512:kl=0.119,59ms obcache_b1024:kl=0.04922,56ms beacon_validated_b1024:kl=0.05096,57ms 812s
+{
+  "rows": 3,
+  "reference_exact": 3,
+  "all_checks_passed": 3,
+  "variants": {
+    "obcache_b512": {
+      "rows": 3,
+      "window_steps": 6144,
+      "mean_kl": {
+        "mean": 0.11371577034393947,
+        "median": 0.11361052095890045,
+        "ci95": [
+          0.08079390972852707,
+          0.14674288034439087
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.12017652144034703,
+        "median": 0.11773817241191864,
+        "ci95": [
+          0.07819638401269913,
+          0.16459500789642334
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.9383138020833334,
+        "median": 0.951171875,
+        "ci95": [
+          0.912109375,
+          0.95166015625
+        ]
+      },
+      "ms_per_step": 56.17494150130319
+    },
+    "beacon_validated_b512": {
+      "rows": 3,
+      "window_steps": 6144,
+      "mean_kl": {
+        "mean": 0.1153145581483841,
+        "median": 0.11898981779813766,
+        "ci95": [
+          0.07908891886472702,
+          0.1478649377822876
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.11895037939151128,
+        "median": 0.12121657282114029,
+        "ci95": [
+          0.07610559463500977,
+          0.1595289707183838
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.9381510416666666,
+        "median": 0.95166015625,
+        "ci95": [
+          0.91015625,
+          0.95263671875
+        ]
+      },
+      "ms_per_step": 58.78824508549011
+    },
+    "obcache_b1024": {
+      "rows": 3,
+      "window_steps": 6144,
+      "mean_kl": {
+        "mean": 0.06306296214461327,
+        "median": 0.0492175817489624,
+        "ci95": [
+          0.03830939903855324,
+          0.10166190564632416
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.07020861779650052,
+        "median": 0.05211971327662468,
+        "ci95": [
+          0.04409129172563553,
+          0.11441484838724136
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.9563802083333334,
+        "median": 0.96923828125,
+        "ci95": [
+          0.9228515625,
+          0.97705078125
+        ]
+      },
+      "ms_per_step": 55.96038267656746
+    },
+    "beacon_validated_b1024": {
+      "rows": 3,
+      "window_steps": 6144,
+      "mean_kl": {
+        "mean": 0.06303420911232631,
+        "median": 0.05096380412578583,
+        "ci95": [
+          0.037058502435684204,
+          0.10108032077550888
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.06891624629497528,
+        "median": 0.05298726260662079,
+        "ci95": [
+          0.0424451008439064,
+          0.11131637543439865
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.9558919270833334,
+        "median": 0.96728515625,
+        "ci95": [
+          0.92431640625,
+          0.97607421875
+        ]
+      },
+      "ms_per_step": 57.11048878740459
+    }
+  },
+  "paired": {
+    "beacon_validated_b512 - obcache_b512": {
+      "mean_kl": {
+        "mean_diff": 0.0015987878044446309,
+        "ci95": [
+          -0.0017049908638000488,
+          0.005379296839237213
+        ],
+        "rows_lower": 1,
+        "rows_higher": 2,
+        "relative_change": 0.014059508189664616
+      },
+      "mean_delta_nll": {
+        "mean_diff": -0.0012261420488357544,
+        "ci95": [
+          -0.005066037178039551,
+          0.003478400409221649
+        ],
+        "rows_lower": 2,
+        "rows_higher": 1,
+        "relative_change": null
+      },
+      "ms_per_step_overhead_vs_obcache": 2.613303584186925
+    },
+    "beacon_validated_b1024 - obcache_b1024": {
+      "mean_kl": {
+        "mean_diff": -2.8753032286961872e-05,
+        "ci95": [
+          -0.0012508966028690338,
+          0.0017462223768234253
+        ],
+        "rows_lower": 2,
+        "rows_higher": 1,
+        "relative_change": -0.0004559416701839236
+      },
+      "mean_delta_nll": {
+        "mean_diff": -0.001292371501525243,
+        "ci95": [
+          -0.0030984729528427124,
+          0.000867549329996109
+        ],
+        "rows_lower": 2,
+        "rows_higher": 1,
+        "relative_change": null
+      },
+      "ms_per_step_overhead_vs_obcache": 1.150106110837136
+    }
+  },
+  "full_ms_per_step": 34.71875859870327
+}
