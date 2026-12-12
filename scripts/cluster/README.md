@@ -12,6 +12,7 @@
 | `chain_sample.sh` | **记录用**：采样开发集的三阶段补跑（Full 20 题 → OBCache 512 20 题 → OBCache 1024 30 题） |
 | `chain_r030-059.sh` | **记录用**：Full → OBCache 1024 在第 30–59 行（job 2627961、2628704）；512 阶段已取消，第二版接管了已在跑的 Full 任务 |
 | `chain_r060-099.sh` | **记录用**：Full → OBCache 1024 在第 60–99 行（job 2635665、2636614） |
+| `chain_kl_replay.sh OUT ROWS` | next-token KL 重放（`scripts/slurm_kl_replay.sbatch`）的一份题目：提交，4 小时到点后用 `RESUME=1` 续跑，直到每行都有记录。可以直接在 `scripts/cluster/` 下运行（见交接文档第 5.6 节） |
 | `resume_test.sh` / `sampling_test.sh` / `filter_test.sh` | 在登录节点上用 CPU 和 Qwen3-0.6B 做的逻辑检查，分别检查续跑、采样可复现性和 top-k/top-p 过滤 |
 
 后台启动接力脚本：`setsid nohup bash logs/chain_xxx.sh > logs/chain_xxx.log 2>&1 < /dev/null &`

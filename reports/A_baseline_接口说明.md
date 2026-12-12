@@ -499,7 +499,51 @@ python scripts/compare_baselines.py results/q4b_sample_r000-099_full_b1024_compa
 
 - OBCache 每步比 Full 慢，是因为 Python hook 实现没有优化（第 5.5 节），不是删减本身的开销。报告时要连同显存节省一起说明。
 
-**全量估算**：第 0–99 行按上面的设置约需 18.5 小时 GPU，相当于 5 个 4 小时任务接力。是否跑全量待组内决定（文末第 9 条）。
+**全量**：第 0–99 行按上面的设置约需 18.5 小时 GPU。试跑的 3 题沿用，剩下 97 题按每题实际重放步数平均分成三份，每份约 5.9 小时（每份 2 个 4 小时任务）。每个账号同时只能跑 1 个任务，所以三个人用各自的账号并行跑，大约 8 小时完成。
+
+| 份 | 谁跑 | 题数 | 行 |
+|---|---|---:|---|
+| part1 | A（2026-12-12 15:25 已开始，job 2737903 起） | 32 | 1,5,7,11,14,16,19,24,29,30,34,36,38,40,42,43,48,51,54,56,62,65,66,68,70,75,82,85,90,91,95,96 |
+| part2 | 待定 | 33 | 4,8,9,12,13,17,20,21,23,25,27,32,37,44,45,46,47,49,53,57,58,59,60,63,69,73,74,77,78,83,87,92,99 |
+| part3 | 待定 | 32 | 0,2,3,6,10,15,18,22,26,28,31,35,39,41,50,52,55,61,64,71,72,76,79,80,81,84,86,88,93,94,97,98 |
+
+跑 part2 或 part3 的人，在**自己的** Skipjack 账号上：
+1. 环境和模型按第 3.1 节准备好。
+2. 仓库更新到最新的 main。Full 的结果文件和脚本都在 main 里。
+3. 在仓库根目录运行（下面以 part2 为例；part3 把 `part2` 和行号换掉）：
+
+```bash
+cd ~/nlpss-obcache && git pull --ff-only && mkdir -p logs
+setsid nohup bash scripts/cluster/chain_kl_replay.sh results/q4b_kl_replay_part2 \
+  "4,8,9,12,13,17,20,21,23,25,27,32,37,44,45,46,47,49,53,57,58,59,60,63,69,73,74,77,78,83,87,92,99" \
+  > logs/chain_kl_part2.log 2>&1 < /dev/null &
+tail -3 logs/chain_kl_part2.log            # 看进度；出现 CHAIN_DONE 表示这一份跑完
+grep -E "^[0-9]+ steps" logs/kl-replay-*.out | tail   # 每跑完一题打印一行
+```
+
+4. 跑完后，把 `results/q4b_kl_replay_part2/` 整个目录（含 `steps/`）交给 A，由 A 合并。
+
+**注意：**
+- **请在 Skipjack（A100 MIG 3g.40gb）上跑。** 在别的 GPU 上跑，KL 仍然可以用，但那部分题的每步耗时不能和其他题比；浮点差异还可能让“重新采样与原 token 一致”的检查出现个别不一致。合并脚本会列出这些题，但不会删掉。
+- 合并时会核对三份的代码和设置。`run_beacon_math500.py` 在 main 和 A 的集群副本上是两个版本，但 KL 重放用到的部分逐项相同，合并脚本只接受这两个版本。
+
+**合并与分析**（A 做）：
+
+```bash
+python scripts/merge_kl_replay.py --shares results/q4b_kl_replay_pilot results/q4b_kl_replay_part1 \
+  results/q4b_kl_replay_part2 results/q4b_kl_replay_part3 --expect-rows 0-99 --output results/q4b_kl_replay_r000-099
+python scripts/analyze_kl_replay.py results/q4b_kl_replay_r000-099 --accuracy \
+  obcache_b1024=results/q4b_dev_sample_obcache_b1024_all30/records.jsonl,results/q4b_sample_obcache_b1024_r030-059/records.jsonl,results/q4b_sample_obcache_b1024_r060-099/records.jsonl
+  # 其余三组（obcache 512 的第 30–99 行、两种预算的 beacon_validated）的准确率记录在 B 的分支里，合并后再加
+```
+
+合并脚本会检查：代码和设置一致、没有重复或缺题、每题的内置检查都通过。分析脚本只需要 numpy 和 matplotlib，不需要 GPU。它会输出四张图和 `analysis.md` 里对应的数字：
+- KL 随删减轮数的变化；
+- 删减后第几步的 KL；
+- 补偿减去 OBCache 的逐题差值；
+- 每题 KL 和该方法自己答对与否的关系。这是两条不同轨迹之间的逐题关联，不是因果。
+
+所有统计都是先在每题内平均，再在题之间平均。
 
 ```bash
 # 集群仓库根目录；SMOKE=1 会先跑一次小预算冒烟（输出到 ${OUT}_smoke）
@@ -558,7 +602,7 @@ OUT=results/q4b_kl_replay_pilot ROWS=33,67,89 SMOKE=1 sbatch scripts/slurm_kl_re
 7. B、C 的 PR 什么时候开、由谁审（A 的部分已直接合并进 main）。
 8. 计时用的运行是否关闭 future diagnostics（`RUNNER_ARGS="--no-future-diagnostics"`）。如果关闭，下一个 query 上的误差就没有了，需要另跑一次。
 9. next-token KL 重放（第 5.6 节）：
-   - 要不要在第 0–99 行跑全量（约 18.5 小时 GPU）；
+   - 第 0–99 行全量：A 已开始跑 part1；part2、part3 由谁来跑（第 5.6 节）；
    - 主指标定为 KL、NLL 增加作为辅助指标，要在看全量结果之前确认；
    - 要不要加 C 的 `recent`、`beacon_always`；
    - 要不要另算答案 token 的 NLL（需要重放到结尾，耗时明显增加）；
