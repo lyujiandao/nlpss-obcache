@@ -1,0 +1,5192 @@
+{
+  "all": {
+    "n": 100,
+    "obcache": {
+      "correct": 84,
+      "truncated_no_answer": 15,
+      "wrong": 1
+    },
+    "beacon_validated": {
+      "correct": 85,
+      "truncated_no_answer": 13,
+      "review": 2
+    },
+    "changed": [
+      [
+        25,
+        "correct",
+        "review"
+      ],
+      [
+        36,
+        "truncated_no_answer",
+        "review"
+      ],
+      [
+        60,
+        "wrong",
+        "truncated_no_answer"
+      ],
+      [
+        71,
+        "truncated_no_answer",
+        "correct"
+      ],
+      [
+        88,
+        "truncated_no_answer",
+        "correct"
+      ]
+    ],
+    "delta": 0.01,
+    "bootstrap_ci95": [
+      -0.02,
+      0.05
+    ],
+    "fit_count": 500832,
+    "accepted": 408758,
+    "future_mse": {
+      "before": 7.35762674724143e-05,
+      "after": 7.280309106566437e-05
+    },
+    "future_rows": 100,
+    "seconds": 38370.662839040626,
+    "tokens": 536810,
+    "peak_allocated_mib": 8390.57080078125
+  },
+  "rows_0_29": {
+    "n": 30,
+    "obcache": {
+      "correct": 24,
+      "truncated_no_answer": 6
+    },
+    "beacon_validated": {
+      "correct": 23,
+      "truncated_no_answer": 6,
+      "review": 1
+    },
+    "changed": [
+      [
+        25,
+        "correct",
+        "review"
+      ]
+    ],
+    "delta": -0.03333333333333333,
+    "bootstrap_ci95": [
+      -0.1,
+      0.0
+    ],
+    "fit_count": 192672,
+    "accepted": 158391,
+    "future_mse": {
+      "before": 7.826196373293623e-05,
+      "after": 7.656535059527304e-05
+    },
+    "future_rows": 30,
+    "seconds": 14260.531096941093,
+    "tokens": 199063,
+    "peak_allocated_mib": 8386.03515625
+  },
+  "rows_30_99": {
+    "n": 70,
+    "obcache": {
+      "correct": 60,
+      "truncated_no_answer": 9,
+      "wrong": 1
+    },
+    "beacon_validated": {
+      "correct": 62,
+      "truncated_no_answer": 7,
+      "review": 1
+    },
+    "changed": [
+      [
+        36,
+        "truncated_no_answer",
+        "review"
+      ],
+      [
+        60,
+        "wrong",
+        "truncated_no_answer"
+      ],
+      [
+        71,
+        "truncated_no_answer",
+        "correct"
+      ],
+      [
+        88,
+        "truncated_no_answer",
+        "correct"
+      ]
+    ],
+    "delta": 0.02857142857142857,
+    "bootstrap_ci95": [
+      0.0,
+      0.07142857142857142
+    ],
+    "fit_count": 308160,
+    "accepted": 250367,
+    "future_mse": {
+      "before": 7.15681119321906e-05,
+      "after": 7.11906941244035e-05
+    },
+    "future_rows": 70,
+    "seconds": 24110.131742099533,
+    "tokens": 337747,
+    "peak_allocated_mib": 8390.57080078125
+  },
+  "missing_rows": [],
+  "pairs": {
+    "0": {
+      "obcache": {
+        "task": 0,
+        "unique_id": "test/precalculus/807.json",
+        "seed": 42,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 1629,
+        "grading": {
+          "status": "graded",
+          "answer": "(3, \\frac{\\pi}{2})",
+          "source": "boxed",
+          "candidates": [
+            "(3, \\frac{\\pi}{2})"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 0,
+        "unique_id": "test/precalculus/807.json",
+        "seed": 42,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 1575,
+        "grading": {
+          "status": "graded",
+          "answer": "(3, \\frac{\\pi}{2})",
+          "source": "boxed",
+          "candidates": [
+            "(3, \\frac{\\pi}{2})"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 110.21425029681996,
+        "peak_allocated_mib": 8226.79736328125,
+        "eviction_rounds": 3.0,
+        "fit_count": 864,
+        "accepted": 746,
+        "future_mse": {
+          "before": 4.2977034207595204e-05,
+          "after": 3.5821551426879135e-05
+        }
+      }
+    },
+    "1": {
+      "obcache": {
+        "task": 1,
+        "unique_id": "test/intermediate_algebra/1994.json",
+        "seed": 43,
+        "prompt_tokens": 140,
+        "stop_reason": "eos",
+        "generated_tokens": 8371,
+        "grading": {
+          "status": "graded",
+          "answer": "p - q",
+          "source": "boxed",
+          "candidates": [
+            "p - q"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 1,
+        "unique_id": "test/intermediate_algebra/1994.json",
+        "seed": 43,
+        "prompt_tokens": 140,
+        "stop_reason": "eos",
+        "generated_tokens": 4738,
+        "grading": {
+          "status": "graded",
+          "answer": "p - q",
+          "source": "boxed",
+          "candidates": [
+            "p - q"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 336.9629332430195,
+        "peak_allocated_mib": 8268.34033203125,
+        "eviction_rounds": 15.0,
+        "fit_count": 4320,
+        "accepted": 3430,
+        "future_mse": {
+          "before": 6.139566315298674e-05,
+          "after": 6.537647452164103e-05
+        }
+      }
+    },
+    "2": {
+      "obcache": {
+        "task": 2,
+        "unique_id": "test/algebra/2584.json",
+        "seed": 44,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 1686,
+        "grading": {
+          "status": "graded",
+          "answer": "\\frac{14}{3}",
+          "source": "boxed",
+          "candidates": [
+            "\\frac{14}{3}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 2,
+        "unique_id": "test/algebra/2584.json",
+        "seed": 44,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 3876,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{14}{3}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{14}{3}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 274.20750350900926,
+        "peak_allocated_mib": 8232.40283203125,
+        "eviction_rounds": 12.0,
+        "fit_count": 3456,
+        "accepted": 2778,
+        "future_mse": {
+          "before": 0.000148852344583929,
+          "after": 0.00014027742743004544
+        }
+      }
+    },
+    "3": {
+      "obcache": {
+        "task": 3,
+        "unique_id": "test/number_theory/572.json",
+        "seed": 45,
+        "prompt_tokens": 44,
+        "stop_reason": "eos",
+        "generated_tokens": 2257,
+        "grading": {
+          "status": "graded",
+          "answer": "9",
+          "source": "boxed",
+          "candidates": [
+            "9"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 3,
+        "unique_id": "test/number_theory/572.json",
+        "seed": 45,
+        "prompt_tokens": 44,
+        "stop_reason": "eos",
+        "generated_tokens": 2144,
+        "grading": {
+          "status": "graded",
+          "answer": "9",
+          "source": "boxed",
+          "candidates": [
+            "9"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 149.30947734694928,
+        "peak_allocated_mib": 8211.8134765625,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1085,
+        "future_mse": {
+          "before": 0.00011024520141249797,
+          "after": 0.00011121160268388053
+        }
+      }
+    },
+    "4": {
+      "obcache": {
+        "task": 4,
+        "unique_id": "test/algebra/1349.json",
+        "seed": 46,
+        "prompt_tokens": 369,
+        "stop_reason": "eos",
+        "generated_tokens": 4431,
+        "grading": {
+          "status": "graded",
+          "answer": "Evelyn",
+          "source": "boxed",
+          "candidates": [
+            "Evelyn"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 4,
+        "unique_id": "test/algebra/1349.json",
+        "seed": 46,
+        "prompt_tokens": 369,
+        "stop_reason": "eos",
+        "generated_tokens": 6053,
+        "grading": {
+          "status": "graded",
+          "answer": "Evelyn",
+          "source": "boxed",
+          "candidates": [
+            "Evelyn"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 442.0136986600701,
+        "peak_allocated_mib": 8386.03515625,
+        "eviction_rounds": 20.0,
+        "fit_count": 5760,
+        "accepted": 4909,
+        "future_mse": {
+          "before": 5.316044891235568e-05,
+          "after": 5.210244419719463e-05
+        }
+      }
+    },
+    "5": {
+      "obcache": {
+        "task": 5,
+        "unique_id": "test/prealgebra/1622.json",
+        "seed": 47,
+        "prompt_tokens": 71,
+        "stop_reason": "eos",
+        "generated_tokens": 2193,
+        "grading": {
+          "status": "graded",
+          "answer": "42",
+          "source": "boxed",
+          "candidates": [
+            "42"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 5,
+        "unique_id": "test/prealgebra/1622.json",
+        "seed": 47,
+        "prompt_tokens": 71,
+        "stop_reason": "eos",
+        "generated_tokens": 2146,
+        "grading": {
+          "status": "graded",
+          "answer": "42",
+          "source": "boxed",
+          "candidates": [
+            "42"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 149.6770599600859,
+        "peak_allocated_mib": 8227.283203125,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1245,
+        "future_mse": {
+          "before": 0.00012054020610173429,
+          "after": 0.00010773722712467619
+        }
+      }
+    },
+    "6": {
+      "obcache": {
+        "task": 6,
+        "unique_id": "test/number_theory/515.json",
+        "seed": 48,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 3227,
+        "grading": {
+          "status": "graded",
+          "answer": "27",
+          "source": "boxed",
+          "candidates": [
+            "27"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 6,
+        "unique_id": "test/number_theory/515.json",
+        "seed": 48,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 3060,
+        "grading": {
+          "status": "graded",
+          "answer": "27",
+          "source": "boxed",
+          "candidates": [
+            "27"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 214.71857079910114,
+        "peak_allocated_mib": 8214.44287109375,
+        "eviction_rounds": 8.0,
+        "fit_count": 2304,
+        "accepted": 2021,
+        "future_mse": {
+          "before": 5.007737917495092e-05,
+          "after": 4.5484835941615266e-05
+        }
+      }
+    },
+    "7": {
+      "obcache": {
+        "task": 7,
+        "unique_id": "test/precalculus/927.json",
+        "seed": 49,
+        "prompt_tokens": 96,
+        "stop_reason": "eos",
+        "generated_tokens": 5508,
+        "grading": {
+          "status": "graded",
+          "answer": "90",
+          "source": "boxed",
+          "candidates": [
+            "90"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 7,
+        "unique_id": "test/precalculus/927.json",
+        "seed": 49,
+        "prompt_tokens": 96,
+        "stop_reason": "eos",
+        "generated_tokens": 4798,
+        "grading": {
+          "status": "graded",
+          "answer": "90",
+          "source": "boxed",
+          "candidates": [
+            "90"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 339.5748597071506,
+        "peak_allocated_mib": 8242.07373046875,
+        "eviction_rounds": 15.0,
+        "fit_count": 4320,
+        "accepted": 3679,
+        "future_mse": {
+          "before": 0.00012183917633667502,
+          "after": 0.0001225738709726548
+        }
+      }
+    },
+    "8": {
+      "obcache": {
+        "task": 8,
+        "unique_id": "test/algebra/2036.json",
+        "seed": 50,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1507,
+        "grading": {
+          "status": "graded",
+          "answer": "3\\sqrt{13}",
+          "source": "boxed",
+          "candidates": [
+            "3\\sqrt{13}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 8,
+        "unique_id": "test/algebra/2036.json",
+        "seed": 50,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1966,
+        "grading": {
+          "status": "graded",
+          "answer": "3\\sqrt{13}",
+          "source": "boxed",
+          "candidates": [
+            "3\\sqrt{13}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 136.84850649978034,
+        "peak_allocated_mib": 8222.76953125,
+        "eviction_rounds": 4.0,
+        "fit_count": 1152,
+        "accepted": 998,
+        "future_mse": {
+          "before": 5.267253473838373e-05,
+          "after": 5.1345689179132454e-05
+        }
+      }
+    },
+    "9": {
+      "obcache": {
+        "task": 9,
+        "unique_id": "test/prealgebra/1139.json",
+        "seed": 51,
+        "prompt_tokens": 179,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 9,
+        "unique_id": "test/prealgebra/1139.json",
+        "seed": 51,
+        "prompt_tokens": 179,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1182.5505899721757,
+        "peak_allocated_mib": 8283.73974609375,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14112,
+        "future_mse": {
+          "before": 0.00021614850078527164,
+          "after": 0.00020732285865996815
+        }
+      }
+    },
+    "10": {
+      "obcache": {
+        "task": 10,
+        "unique_id": "test/number_theory/1032.json",
+        "seed": 52,
+        "prompt_tokens": 55,
+        "stop_reason": "eos",
+        "generated_tokens": 7444,
+        "grading": {
+          "status": "graded",
+          "answer": "2220",
+          "source": "boxed",
+          "candidates": [
+            "2220"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 10,
+        "unique_id": "test/number_theory/1032.json",
+        "seed": 52,
+        "prompt_tokens": 55,
+        "stop_reason": "eos",
+        "generated_tokens": 10585,
+        "grading": {
+          "status": "graded",
+          "answer": "2220",
+          "source": "boxed",
+          "candidates": [
+            "2220"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 758.9431828770321,
+        "peak_allocated_mib": 8216.63818359375,
+        "eviction_rounds": 38.0,
+        "fit_count": 10944,
+        "accepted": 9481,
+        "future_mse": {
+          "before": 6.612237665415994e-05,
+          "after": 5.9253664483833954e-05
+        }
+      }
+    },
+    "11": {
+      "obcache": {
+        "task": 11,
+        "unique_id": "test/intermediate_algebra/1197.json",
+        "seed": 53,
+        "prompt_tokens": 89,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 11,
+        "unique_id": "test/intermediate_algebra/1197.json",
+        "seed": 53,
+        "prompt_tokens": 89,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1178.8248210640159,
+        "peak_allocated_mib": 8241.50927734375,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 13829,
+        "future_mse": {
+          "before": 0.00011311707757727262,
+          "after": 0.00011139215773987247
+        }
+      }
+    },
+    "12": {
+      "obcache": {
+        "task": 12,
+        "unique_id": "test/number_theory/737.json",
+        "seed": 54,
+        "prompt_tokens": 101,
+        "stop_reason": "eos",
+        "generated_tokens": 5069,
+        "grading": {
+          "status": "graded",
+          "answer": "284",
+          "source": "boxed",
+          "candidates": [
+            "284"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 12,
+        "unique_id": "test/number_theory/737.json",
+        "seed": 54,
+        "prompt_tokens": 101,
+        "stop_reason": "eos",
+        "generated_tokens": 5873,
+        "grading": {
+          "status": "graded",
+          "answer": "284",
+          "source": "boxed",
+          "candidates": [
+            "284"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 420.47170172212645,
+        "peak_allocated_mib": 8248.70751953125,
+        "eviction_rounds": 19.0,
+        "fit_count": 5472,
+        "accepted": 4483,
+        "future_mse": {
+          "before": 9.315937088008353e-05,
+          "after": 9.436608473451705e-05
+        }
+      }
+    },
+    "13": {
+      "obcache": {
+        "task": 13,
+        "unique_id": "test/geometry/248.json",
+        "seed": 55,
+        "prompt_tokens": 205,
+        "stop_reason": "eos",
+        "generated_tokens": 1032,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 13,
+        "unique_id": "test/geometry/248.json",
+        "seed": 55,
+        "prompt_tokens": 205,
+        "stop_reason": "eos",
+        "generated_tokens": 1239,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 86.67942724796012,
+        "peak_allocated_mib": 8293.55712890625,
+        "eviction_rounds": 1.0,
+        "fit_count": 288,
+        "accepted": 239,
+        "future_mse": {
+          "before": 1.271454946502912e-05,
+          "after": 1.680586888852531e-05
+        }
+      }
+    },
+    "14": {
+      "obcache": {
+        "task": 14,
+        "unique_id": "test/precalculus/1303.json",
+        "seed": 56,
+        "prompt_tokens": 143,
+        "stop_reason": "eos",
+        "generated_tokens": 1914,
+        "grading": {
+          "status": "graded",
+          "answer": "\\sqrt{51}",
+          "source": "boxed",
+          "candidates": [
+            "\\sqrt{51}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 14,
+        "unique_id": "test/precalculus/1303.json",
+        "seed": 56,
+        "prompt_tokens": 143,
+        "stop_reason": "eos",
+        "generated_tokens": 3355,
+        "grading": {
+          "status": "graded",
+          "answer": "\\sqrt{51}",
+          "source": "boxed",
+          "candidates": [
+            "\\sqrt{51}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 239.89819175121374,
+        "peak_allocated_mib": 8274.91064453125,
+        "eviction_rounds": 10.0,
+        "fit_count": 2880,
+        "accepted": 2502,
+        "future_mse": {
+          "before": 0.0001224201436877021,
+          "after": 0.0001204839445822022
+        }
+      }
+    },
+    "15": {
+      "obcache": {
+        "task": 15,
+        "unique_id": "test/precalculus/990.json",
+        "seed": 57,
+        "prompt_tokens": 208,
+        "stop_reason": "eos",
+        "generated_tokens": 4764,
+        "grading": {
+          "status": "graded",
+          "answer": "6 - 5i",
+          "source": "boxed",
+          "candidates": [
+            "6 - 5i"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 15,
+        "unique_id": "test/precalculus/990.json",
+        "seed": 57,
+        "prompt_tokens": 208,
+        "stop_reason": "eos",
+        "generated_tokens": 9827,
+        "grading": {
+          "status": "graded",
+          "answer": "6 - 5i",
+          "source": "boxed",
+          "candidates": [
+            "6 - 5i"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 710.3137993700802,
+        "peak_allocated_mib": 8299.04541015625,
+        "eviction_rounds": 35.0,
+        "fit_count": 10080,
+        "accepted": 7913,
+        "future_mse": {
+          "before": 0.00010038112309615373,
+          "after": 9.60005671395545e-05
+        }
+      }
+    },
+    "16": {
+      "obcache": {
+        "task": 16,
+        "unique_id": "test/intermediate_algebra/134.json",
+        "seed": 58,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 3730,
+        "grading": {
+          "status": "graded",
+          "answer": "-50",
+          "source": "boxed",
+          "candidates": [
+            "-50"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 16,
+        "unique_id": "test/intermediate_algebra/134.json",
+        "seed": 58,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 2920,
+        "grading": {
+          "status": "graded",
+          "answer": "-50",
+          "source": "boxed",
+          "candidates": [
+            "-50"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 206.5430089640431,
+        "peak_allocated_mib": 8218.71240234375,
+        "eviction_rounds": 8.0,
+        "fit_count": 2304,
+        "accepted": 1670,
+        "future_mse": {
+          "before": 4.404004244879584e-05,
+          "after": 4.225873639100245e-05
+        }
+      }
+    },
+    "17": {
+      "obcache": {
+        "task": 17,
+        "unique_id": "test/precalculus/1199.json",
+        "seed": 59,
+        "prompt_tokens": 241,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 17,
+        "unique_id": "test/precalculus/1199.json",
+        "seed": 59,
+        "prompt_tokens": 241,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1192.276252117008,
+        "peak_allocated_mib": 8319.75537109375,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14516,
+        "future_mse": {
+          "before": 6.0888558448628585e-05,
+          "after": 6.077750699616185e-05
+        }
+      }
+    },
+    "18": {
+      "obcache": {
+        "task": 18,
+        "unique_id": "test/geometry/434.json",
+        "seed": 60,
+        "prompt_tokens": 180,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 18,
+        "unique_id": "test/geometry/434.json",
+        "seed": 60,
+        "prompt_tokens": 180,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1183.1159425231162,
+        "peak_allocated_mib": 8282.93310546875,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14714,
+        "future_mse": {
+          "before": 0.00012414066053866344,
+          "after": 0.00012008745460256382
+        }
+      }
+    },
+    "19": {
+      "obcache": {
+        "task": 19,
+        "unique_id": "test/intermediate_algebra/1000.json",
+        "seed": 61,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 7024,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3",
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 19,
+        "unique_id": "test/intermediate_algebra/1000.json",
+        "seed": 61,
+        "prompt_tokens": 77,
+        "stop_reason": "eos",
+        "generated_tokens": 6198,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3",
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 441.3893763241358,
+        "peak_allocated_mib": 8228.57080078125,
+        "eviction_rounds": 21.0,
+        "fit_count": 6048,
+        "accepted": 4562,
+        "future_mse": {
+          "before": 3.946466179707239e-05,
+          "after": 4.453768906906077e-05
+        }
+      }
+    },
+    "20": {
+      "obcache": {
+        "task": 20,
+        "unique_id": "test/algebra/1098.json",
+        "seed": 62,
+        "prompt_tokens": 42,
+        "stop_reason": "eos",
+        "generated_tokens": 1257,
+        "grading": {
+          "status": "graded",
+          "answer": "6+9i",
+          "source": "boxed",
+          "candidates": [
+            "6+9i"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 20,
+        "unique_id": "test/algebra/1098.json",
+        "seed": 62,
+        "prompt_tokens": 42,
+        "stop_reason": "eos",
+        "generated_tokens": 2081,
+        "grading": {
+          "status": "graded",
+          "answer": "6 + 9i",
+          "source": "boxed",
+          "candidates": [
+            "6 + 9i"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 146.71330902096815,
+        "peak_allocated_mib": 8212.4814453125,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1269,
+        "future_mse": {
+          "before": 5.4016033027595415e-05,
+          "after": 5.914970280854624e-05
+        }
+      }
+    },
+    "21": {
+      "obcache": {
+        "task": 21,
+        "unique_id": "test/intermediate_algebra/607.json",
+        "seed": 63,
+        "prompt_tokens": 59,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 21,
+        "unique_id": "test/intermediate_algebra/607.json",
+        "seed": 63,
+        "prompt_tokens": 59,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1173.5641844880302,
+        "peak_allocated_mib": 8221.201171875,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14036,
+        "future_mse": {
+          "before": 6.62269669164359e-05,
+          "after": 6.735128641087348e-05
+        }
+      }
+    },
+    "22": {
+      "obcache": {
+        "task": 22,
+        "unique_id": "test/algebra/1837.json",
+        "seed": 64,
+        "prompt_tokens": 157,
+        "stop_reason": "eos",
+        "generated_tokens": 3844,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5",
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 22,
+        "unique_id": "test/algebra/1837.json",
+        "seed": 64,
+        "prompt_tokens": 157,
+        "stop_reason": "eos",
+        "generated_tokens": 4804,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5",
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 343.2023770599626,
+        "peak_allocated_mib": 8273.04833984375,
+        "eviction_rounds": 15.0,
+        "fit_count": 4320,
+        "accepted": 3677,
+        "future_mse": {
+          "before": 4.636966021938823e-05,
+          "after": 4.324634150442687e-05
+        }
+      }
+    },
+    "23": {
+      "obcache": {
+        "task": 23,
+        "unique_id": "test/algebra/2193.json",
+        "seed": 65,
+        "prompt_tokens": 58,
+        "stop_reason": "eos",
+        "generated_tokens": 2007,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 23,
+        "unique_id": "test/algebra/2193.json",
+        "seed": 65,
+        "prompt_tokens": 58,
+        "stop_reason": "eos",
+        "generated_tokens": 4080,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 288.23421743302606,
+        "peak_allocated_mib": 8221.17578125,
+        "eviction_rounds": 12.0,
+        "fit_count": 3456,
+        "accepted": 2872,
+        "future_mse": {
+          "before": 0.00014301419044840906,
+          "after": 0.0001384823145941362
+        }
+      }
+    },
+    "24": {
+      "obcache": {
+        "task": 24,
+        "unique_id": "test/algebra/2427.json",
+        "seed": 66,
+        "prompt_tokens": 133,
+        "stop_reason": "eos",
+        "generated_tokens": 3800,
+        "grading": {
+          "status": "graded",
+          "answer": "10",
+          "source": "boxed",
+          "candidates": [
+            "10"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 24,
+        "unique_id": "test/algebra/2427.json",
+        "seed": 66,
+        "prompt_tokens": 133,
+        "stop_reason": "eos",
+        "generated_tokens": 3488,
+        "grading": {
+          "status": "graded",
+          "answer": "10",
+          "source": "boxed",
+          "candidates": [
+            "10"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 247.74829784408212,
+        "peak_allocated_mib": 8267.33984375,
+        "eviction_rounds": 10.0,
+        "fit_count": 2880,
+        "accepted": 2207,
+        "future_mse": {
+          "before": 3.489647726239535e-05,
+          "after": 3.593398790802856e-05
+        }
+      }
+    },
+    "25": {
+      "obcache": {
+        "task": 25,
+        "unique_id": "test/intermediate_algebra/1388.json",
+        "seed": 67,
+        "prompt_tokens": 109,
+        "stop_reason": "eos",
+        "generated_tokens": 7983,
+        "grading": {
+          "status": "graded",
+          "answer": "-2, 1",
+          "source": "boxed",
+          "candidates": [
+            "-2, 1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 25,
+        "unique_id": "test/intermediate_algebra/1388.json",
+        "seed": 67,
+        "prompt_tokens": 109,
+        "stop_reason": "eos",
+        "generated_tokens": 10604,
+        "grading": {
+          "status": "needs_review",
+          "answer": "-2, 1",
+          "source": "boxed",
+          "candidates": [
+            "-2, -1, 1",
+            "-2, 1",
+            "-2, 1"
+          ],
+          "correct": null,
+          "reasons": [
+            "multiple_distinct_final_answers"
+          ]
+        },
+        "truncated": false,
+        "seconds": 759.4957791671623,
+        "peak_allocated_mib": 8252.7607421875,
+        "eviction_rounds": 38.0,
+        "fit_count": 10944,
+        "accepted": 9163,
+        "future_mse": {
+          "before": 4.316784411718151e-05,
+          "after": 4.519422442075442e-05
+        }
+      }
+    },
+    "26": {
+      "obcache": {
+        "task": 26,
+        "unique_id": "test/counting_and_probability/525.json",
+        "seed": 68,
+        "prompt_tokens": 82,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 26,
+        "unique_id": "test/counting_and_probability/525.json",
+        "seed": 68,
+        "prompt_tokens": 82,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1172.8392069120891,
+        "peak_allocated_mib": 8229.4521484375,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14108,
+        "future_mse": {
+          "before": 5.759271358851599e-05,
+          "after": 5.963386788154943e-05
+        }
+      }
+    },
+    "27": {
+      "obcache": {
+        "task": 27,
+        "unique_id": "test/prealgebra/1840.json",
+        "seed": 69,
+        "prompt_tokens": 111,
+        "stop_reason": "eos",
+        "generated_tokens": 1574,
+        "grading": {
+          "status": "graded",
+          "answer": "78",
+          "source": "boxed",
+          "candidates": [
+            "78"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 27,
+        "unique_id": "test/prealgebra/1840.json",
+        "seed": 69,
+        "prompt_tokens": 111,
+        "stop_reason": "eos",
+        "generated_tokens": 1411,
+        "grading": {
+          "status": "graded",
+          "answer": "78",
+          "source": "boxed",
+          "candidates": [
+            "78"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 98.01388535508886,
+        "peak_allocated_mib": 8245.1982421875,
+        "eviction_rounds": 2.0,
+        "fit_count": 576,
+        "accepted": 427,
+        "future_mse": {
+          "before": 2.4052939573909133e-05,
+          "after": 2.260123006653853e-05
+        }
+      }
+    },
+    "28": {
+      "obcache": {
+        "task": 28,
+        "unique_id": "test/precalculus/779.json",
+        "seed": 70,
+        "prompt_tokens": 65,
+        "stop_reason": "eos",
+        "generated_tokens": 1785,
+        "grading": {
+          "status": "graded",
+          "answer": "-2 + 7i",
+          "source": "boxed",
+          "candidates": [
+            "-2 + 7i"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 28,
+        "unique_id": "test/precalculus/779.json",
+        "seed": 70,
+        "prompt_tokens": 65,
+        "stop_reason": "eos",
+        "generated_tokens": 2155,
+        "grading": {
+          "status": "graded",
+          "answer": "-2 + 7i",
+          "source": "boxed",
+          "candidates": [
+            "-2 + 7i"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 151.61673922487535,
+        "peak_allocated_mib": 8222.78125,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1088,
+        "future_mse": {
+          "before": 4.138600522161084e-05,
+          "after": 3.672650401678684e-05
+        }
+      }
+    },
+    "29": {
+      "obcache": {
+        "task": 29,
+        "unique_id": "test/counting_and_probability/666.json",
+        "seed": 71,
+        "prompt_tokens": 108,
+        "stop_reason": "eos",
+        "generated_tokens": 1879,
+        "grading": {
+          "status": "graded",
+          "answer": "225",
+          "source": "boxed",
+          "candidates": [
+            "225"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 29,
+        "unique_id": "test/counting_and_probability/666.json",
+        "seed": 71,
+        "prompt_tokens": 108,
+        "stop_reason": "eos",
+        "generated_tokens": 1783,
+        "grading": {
+          "status": "graded",
+          "answer": "225",
+          "source": "boxed",
+          "candidates": [
+            "225"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 124.56994648091495,
+        "peak_allocated_mib": 8248.8701171875,
+        "eviction_rounds": 3.0,
+        "fit_count": 864,
+        "accepted": 632,
+        "future_mse": {
+          "before": 8.277902761270421e-05,
+          "after": 8.342340148156832e-05
+        }
+      }
+    },
+    "30": {
+      "obcache": {
+        "task": 30,
+        "unique_id": "test/number_theory/864.json",
+        "seed": 72,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 4204,
+        "grading": {
+          "status": "graded",
+          "answer": "52",
+          "source": "boxed",
+          "candidates": [
+            "52"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 30,
+        "unique_id": "test/number_theory/864.json",
+        "seed": 72,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 4975,
+        "grading": {
+          "status": "graded",
+          "answer": "52",
+          "source": "boxed",
+          "candidates": [
+            "52"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 352.99889268609695,
+        "peak_allocated_mib": 8217.18701171875,
+        "eviction_rounds": 16.0,
+        "fit_count": 4608,
+        "accepted": 3898,
+        "future_mse": {
+          "before": 0.00012614048832400768,
+          "after": 0.00012190004363937184
+        }
+      }
+    },
+    "31": {
+      "obcache": {
+        "task": 31,
+        "unique_id": "test/prealgebra/1302.json",
+        "seed": 73,
+        "prompt_tokens": 40,
+        "stop_reason": "eos",
+        "generated_tokens": 1740,
+        "grading": {
+          "status": "graded",
+          "answer": "11\\sqrt{2}",
+          "source": "boxed",
+          "candidates": [
+            "11\\sqrt{2}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 31,
+        "unique_id": "test/prealgebra/1302.json",
+        "seed": 73,
+        "prompt_tokens": 40,
+        "stop_reason": "eos",
+        "generated_tokens": 1931,
+        "grading": {
+          "status": "graded",
+          "answer": "11\\sqrt{2}",
+          "source": "boxed",
+          "candidates": [
+            "11\\sqrt{2}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 134.24827927700244,
+        "peak_allocated_mib": 8210.82666015625,
+        "eviction_rounds": 4.0,
+        "fit_count": 1152,
+        "accepted": 872,
+        "future_mse": {
+          "before": 5.1588718591430746e-05,
+          "after": 5.536690458413713e-05
+        }
+      }
+    },
+    "32": {
+      "obcache": {
+        "task": 32,
+        "unique_id": "test/counting_and_probability/134.json",
+        "seed": 74,
+        "prompt_tokens": 81,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 32,
+        "unique_id": "test/counting_and_probability/134.json",
+        "seed": 74,
+        "prompt_tokens": 81,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1173.7121382050682,
+        "peak_allocated_mib": 8230.5283203125,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14489,
+        "future_mse": {
+          "before": 8.678841219933617e-05,
+          "after": 8.303129533578389e-05
+        }
+      }
+    },
+    "33": {
+      "obcache": {
+        "task": 33,
+        "unique_id": "test/algebra/1072.json",
+        "seed": 75,
+        "prompt_tokens": 78,
+        "stop_reason": "eos",
+        "generated_tokens": 3267,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{243}{625}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{243}{625}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 33,
+        "unique_id": "test/algebra/1072.json",
+        "seed": 75,
+        "prompt_tokens": 78,
+        "stop_reason": "eos",
+        "generated_tokens": 2528,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{243}{625}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{243}{625}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 177.70372085785493,
+        "peak_allocated_mib": 8228.24267578125,
+        "eviction_rounds": 6.0,
+        "fit_count": 1728,
+        "accepted": 1453,
+        "future_mse": {
+          "before": 3.9166317621756e-05,
+          "after": 3.891534323677796e-05
+        }
+      }
+    },
+    "34": {
+      "obcache": {
+        "task": 34,
+        "unique_id": "test/counting_and_probability/119.json",
+        "seed": 76,
+        "prompt_tokens": 63,
+        "stop_reason": "eos",
+        "generated_tokens": 5410,
+        "grading": {
+          "status": "graded",
+          "answer": "-125",
+          "source": "boxed",
+          "candidates": [
+            "-125"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 34,
+        "unique_id": "test/counting_and_probability/119.json",
+        "seed": 76,
+        "prompt_tokens": 63,
+        "stop_reason": "eos",
+        "generated_tokens": 2307,
+        "grading": {
+          "status": "graded",
+          "answer": "-125",
+          "source": "boxed",
+          "candidates": [
+            "-125"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 162.06713422504254,
+        "peak_allocated_mib": 8220.896484375,
+        "eviction_rounds": 6.0,
+        "fit_count": 1728,
+        "accepted": 1510,
+        "future_mse": {
+          "before": 4.4277650849767056e-05,
+          "after": 6.258487039946783e-05
+        }
+      }
+    },
+    "35": {
+      "obcache": {
+        "task": 35,
+        "unique_id": "test/number_theory/627.json",
+        "seed": 77,
+        "prompt_tokens": 71,
+        "stop_reason": "eos",
+        "generated_tokens": 5212,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 35,
+        "unique_id": "test/number_theory/627.json",
+        "seed": 77,
+        "prompt_tokens": 71,
+        "stop_reason": "eos",
+        "generated_tokens": 2541,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 179.10917784483172,
+        "peak_allocated_mib": 8224.01953125,
+        "eviction_rounds": 6.0,
+        "fit_count": 1728,
+        "accepted": 1371,
+        "future_mse": {
+          "before": 0.00011826578890783424,
+          "after": 0.00011086945589452075
+        }
+      }
+    },
+    "36": {
+      "obcache": {
+        "task": 36,
+        "unique_id": "test/intermediate_algebra/428.json",
+        "seed": 78,
+        "prompt_tokens": 59,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 36,
+        "unique_id": "test/intermediate_algebra/428.json",
+        "seed": 78,
+        "prompt_tokens": 59,
+        "stop_reason": "eos",
+        "generated_tokens": 12923,
+        "grading": {
+          "status": "needs_review",
+          "answer": "7",
+          "source": "boxed",
+          "candidates": [
+            "3",
+            "5",
+            "7"
+          ],
+          "correct": null,
+          "reasons": [
+            "multiple_distinct_final_answers"
+          ]
+        },
+        "truncated": false,
+        "seconds": 924.8646606579423,
+        "peak_allocated_mib": 8222.064453125,
+        "eviction_rounds": 47.0,
+        "fit_count": 13536,
+        "accepted": 11279,
+        "future_mse": {
+          "before": 0.0001644885440649358,
+          "after": 0.00016486948691697573
+        }
+      }
+    },
+    "37": {
+      "obcache": {
+        "task": 37,
+        "unique_id": "test/geometry/967.json",
+        "seed": 79,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1955,
+        "grading": {
+          "status": "graded",
+          "answer": "72",
+          "source": "boxed",
+          "candidates": [
+            "72"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 37,
+        "unique_id": "test/geometry/967.json",
+        "seed": 79,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 2096,
+        "grading": {
+          "status": "graded",
+          "answer": "72",
+          "source": "boxed",
+          "candidates": [
+            "72"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 146.75911642191932,
+        "peak_allocated_mib": 8223.548828125,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1059,
+        "future_mse": {
+          "before": 4.1112717347660225e-05,
+          "after": 4.072536485415255e-05
+        }
+      }
+    },
+    "38": {
+      "obcache": {
+        "task": 38,
+        "unique_id": "test/algebra/24.json",
+        "seed": 80,
+        "prompt_tokens": 72,
+        "stop_reason": "eos",
+        "generated_tokens": 1320,
+        "grading": {
+          "status": "graded",
+          "answer": "2000",
+          "source": "boxed",
+          "candidates": [
+            "2000"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 38,
+        "unique_id": "test/algebra/24.json",
+        "seed": 80,
+        "prompt_tokens": 72,
+        "stop_reason": "eos",
+        "generated_tokens": 1187,
+        "grading": {
+          "status": "graded",
+          "answer": "2000",
+          "source": "boxed",
+          "candidates": [
+            "2000"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 81.53729550214484,
+        "peak_allocated_mib": 8223.203125,
+        "eviction_rounds": 1.0,
+        "fit_count": 288,
+        "accepted": 245,
+        "future_mse": {
+          "before": 1.450715405108364e-05,
+          "after": 3.693584425690233e-05
+        }
+      }
+    },
+    "39": {
+      "obcache": {
+        "task": 39,
+        "unique_id": "test/number_theory/45.json",
+        "seed": 81,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 1925,
+        "grading": {
+          "status": "graded",
+          "answer": "23",
+          "source": "boxed",
+          "candidates": [
+            "23"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 39,
+        "unique_id": "test/number_theory/45.json",
+        "seed": 81,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 3531,
+        "grading": {
+          "status": "graded",
+          "answer": "23",
+          "source": "boxed",
+          "candidates": [
+            "23"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 249.56827732385136,
+        "peak_allocated_mib": 8222.908203125,
+        "eviction_rounds": 10.0,
+        "fit_count": 2880,
+        "accepted": 2190,
+        "future_mse": {
+          "before": 5.8946416072676774e-05,
+          "after": 5.763297676553394e-05
+        }
+      }
+    },
+    "40": {
+      "obcache": {
+        "task": 40,
+        "unique_id": "test/prealgebra/930.json",
+        "seed": 82,
+        "prompt_tokens": 141,
+        "stop_reason": "eos",
+        "generated_tokens": 3099,
+        "grading": {
+          "status": "graded",
+          "answer": "12",
+          "source": "boxed",
+          "candidates": [
+            "12"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 40,
+        "unique_id": "test/prealgebra/930.json",
+        "seed": 82,
+        "prompt_tokens": 141,
+        "stop_reason": "eos",
+        "generated_tokens": 4306,
+        "grading": {
+          "status": "graded",
+          "answer": "12",
+          "source": "boxed",
+          "candidates": [
+            "12"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 306.6257417721208,
+        "peak_allocated_mib": 8265.68798828125,
+        "eviction_rounds": 13.0,
+        "fit_count": 3744,
+        "accepted": 3136,
+        "future_mse": {
+          "before": 7.299150245558183e-05,
+          "after": 7.634496735688242e-05
+        }
+      }
+    },
+    "41": {
+      "obcache": {
+        "task": 41,
+        "unique_id": "test/geometry/627.json",
+        "seed": 83,
+        "prompt_tokens": 80,
+        "stop_reason": "eos",
+        "generated_tokens": 7564,
+        "grading": {
+          "status": "graded",
+          "answer": "17",
+          "source": "boxed",
+          "candidates": [
+            "17",
+            "17"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 41,
+        "unique_id": "test/geometry/627.json",
+        "seed": 83,
+        "prompt_tokens": 80,
+        "stop_reason": "eos",
+        "generated_tokens": 10927,
+        "grading": {
+          "status": "graded",
+          "answer": "17",
+          "source": "boxed",
+          "candidates": [
+            "17",
+            "17"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 778.2952656161506,
+        "peak_allocated_mib": 8237.72314453125,
+        "eviction_rounds": 39.0,
+        "fit_count": 11232,
+        "accepted": 9034,
+        "future_mse": {
+          "before": 6.483503280914464e-05,
+          "after": 6.607697356761168e-05
+        }
+      }
+    },
+    "42": {
+      "obcache": {
+        "task": 42,
+        "unique_id": "test/algebra/2214.json",
+        "seed": 84,
+        "prompt_tokens": 69,
+        "stop_reason": "eos",
+        "generated_tokens": 1817,
+        "grading": {
+          "status": "graded",
+          "answer": "4",
+          "source": "boxed",
+          "candidates": [
+            "4"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 42,
+        "unique_id": "test/algebra/2214.json",
+        "seed": 84,
+        "prompt_tokens": 69,
+        "stop_reason": "eos",
+        "generated_tokens": 1582,
+        "grading": {
+          "status": "graded",
+          "answer": "4",
+          "source": "boxed",
+          "candidates": [
+            "4"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 109.64616867201403,
+        "peak_allocated_mib": 8220.984375,
+        "eviction_rounds": 3.0,
+        "fit_count": 864,
+        "accepted": 619,
+        "future_mse": {
+          "before": 4.162783746784903e-05,
+          "after": 3.6689989824715234e-05
+        }
+      }
+    },
+    "43": {
+      "obcache": {
+        "task": 43,
+        "unique_id": "test/intermediate_algebra/1454.json",
+        "seed": 85,
+        "prompt_tokens": 115,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 43,
+        "unique_id": "test/intermediate_algebra/1454.json",
+        "seed": 85,
+        "prompt_tokens": 115,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1174.3562208639923,
+        "peak_allocated_mib": 8262.49365234375,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14071,
+        "future_mse": {
+          "before": 7.387874305310471e-05,
+          "after": 7.250267722053459e-05
+        }
+      }
+    },
+    "44": {
+      "obcache": {
+        "task": 44,
+        "unique_id": "test/prealgebra/1558.json",
+        "seed": 86,
+        "prompt_tokens": 94,
+        "stop_reason": "eos",
+        "generated_tokens": 2364,
+        "grading": {
+          "status": "graded",
+          "answer": "1.25",
+          "source": "boxed",
+          "candidates": [
+            "1.25"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 44,
+        "unique_id": "test/prealgebra/1558.json",
+        "seed": 86,
+        "prompt_tokens": 94,
+        "stop_reason": "eos",
+        "generated_tokens": 2405,
+        "grading": {
+          "status": "graded",
+          "answer": "1.25",
+          "source": "boxed",
+          "candidates": [
+            "1.25"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 169.32891839486547,
+        "peak_allocated_mib": 8244.59716796875,
+        "eviction_rounds": 6.0,
+        "fit_count": 1728,
+        "accepted": 1312,
+        "future_mse": {
+          "before": 5.179969087555071e-05,
+          "after": 5.001389697227936e-05
+        }
+      }
+    },
+    "45": {
+      "obcache": {
+        "task": 45,
+        "unique_id": "test/geometry/178.json",
+        "seed": 87,
+        "prompt_tokens": 67,
+        "stop_reason": "eos",
+        "generated_tokens": 1822,
+        "grading": {
+          "status": "graded",
+          "answer": "2",
+          "source": "boxed",
+          "candidates": [
+            "2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 45,
+        "unique_id": "test/geometry/178.json",
+        "seed": 87,
+        "prompt_tokens": 67,
+        "stop_reason": "eos",
+        "generated_tokens": 2218,
+        "grading": {
+          "status": "graded",
+          "answer": "2",
+          "source": "boxed",
+          "candidates": [
+            "2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 155.495385739021,
+        "peak_allocated_mib": 8222.46875,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1081,
+        "future_mse": {
+          "before": 7.874294270821104e-05,
+          "after": 8.118005702526275e-05
+        }
+      }
+    },
+    "46": {
+      "obcache": {
+        "task": 46,
+        "unique_id": "test/precalculus/285.json",
+        "seed": 88,
+        "prompt_tokens": 74,
+        "stop_reason": "eos",
+        "generated_tokens": 6016,
+        "grading": {
+          "status": "graded",
+          "answer": "6",
+          "source": "boxed",
+          "candidates": [
+            "6"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 46,
+        "unique_id": "test/precalculus/285.json",
+        "seed": 88,
+        "prompt_tokens": 74,
+        "stop_reason": "eos",
+        "generated_tokens": 5785,
+        "grading": {
+          "status": "graded",
+          "answer": "6",
+          "source": "boxed",
+          "candidates": [
+            "6"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 411.2910203970969,
+        "peak_allocated_mib": 8231.42236328125,
+        "eviction_rounds": 19.0,
+        "fit_count": 5472,
+        "accepted": 4271,
+        "future_mse": {
+          "before": 6.974195441743627e-05,
+          "after": 6.531983110378294e-05
+        }
+      }
+    },
+    "47": {
+      "obcache": {
+        "task": 47,
+        "unique_id": "test/algebra/305.json",
+        "seed": 89,
+        "prompt_tokens": 81,
+        "stop_reason": "eos",
+        "generated_tokens": 2001,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 47,
+        "unique_id": "test/algebra/305.json",
+        "seed": 89,
+        "prompt_tokens": 81,
+        "stop_reason": "eos",
+        "generated_tokens": 2146,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 150.62816089205444,
+        "peak_allocated_mib": 8233.3330078125,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1261,
+        "future_mse": {
+          "before": 2.942074952964428e-05,
+          "after": 3.369234695911574e-05
+        }
+      }
+    },
+    "48": {
+      "obcache": {
+        "task": 48,
+        "unique_id": "test/algebra/1265.json",
+        "seed": 90,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 1895,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{3}{2}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{3}{2}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 48,
+        "unique_id": "test/algebra/1265.json",
+        "seed": 90,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 1305,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{3}{2}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{3}{2}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 90.25276750000194,
+        "peak_allocated_mib": 8211.06787109375,
+        "eviction_rounds": 2.0,
+        "fit_count": 576,
+        "accepted": 496,
+        "future_mse": {
+          "before": 3.35461216375658e-05,
+          "after": 3.405209596745667e-05
+        }
+      }
+    },
+    "49": {
+      "obcache": {
+        "task": 49,
+        "unique_id": "test/prealgebra/1388.json",
+        "seed": 91,
+        "prompt_tokens": 56,
+        "stop_reason": "eos",
+        "generated_tokens": 1855,
+        "grading": {
+          "status": "graded",
+          "answer": "83",
+          "source": "boxed",
+          "candidates": [
+            "83"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 49,
+        "unique_id": "test/prealgebra/1388.json",
+        "seed": 91,
+        "prompt_tokens": 56,
+        "stop_reason": "eos",
+        "generated_tokens": 1556,
+        "grading": {
+          "status": "graded",
+          "answer": "83",
+          "source": "boxed",
+          "candidates": [
+            "83"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 108.42637039697729,
+        "peak_allocated_mib": 8219.75146484375,
+        "eviction_rounds": 3.0,
+        "fit_count": 864,
+        "accepted": 647,
+        "future_mse": {
+          "before": 2.3908886165431626e-05,
+          "after": 2.4265499099313997e-05
+        }
+      }
+    },
+    "50": {
+      "obcache": {
+        "task": 50,
+        "unique_id": "test/number_theory/1055.json",
+        "seed": 92,
+        "prompt_tokens": 130,
+        "stop_reason": "eos",
+        "generated_tokens": 4609,
+        "grading": {
+          "status": "graded",
+          "answer": "203",
+          "source": "boxed",
+          "candidates": [
+            "203"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 50,
+        "unique_id": "test/number_theory/1055.json",
+        "seed": 92,
+        "prompt_tokens": 130,
+        "stop_reason": "eos",
+        "generated_tokens": 5647,
+        "grading": {
+          "status": "graded",
+          "answer": "203",
+          "source": "boxed",
+          "candidates": [
+            "203"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 404.77282170183025,
+        "peak_allocated_mib": 8263.916015625,
+        "eviction_rounds": 19.0,
+        "fit_count": 5472,
+        "accepted": 4121,
+        "future_mse": {
+          "before": 5.7054823490033325e-05,
+          "after": 5.481257219977579e-05
+        }
+      }
+    },
+    "51": {
+      "obcache": {
+        "task": 51,
+        "unique_id": "test/intermediate_algebra/1217.json",
+        "seed": 93,
+        "prompt_tokens": 51,
+        "stop_reason": "eos",
+        "generated_tokens": 3448,
+        "grading": {
+          "status": "graded",
+          "answer": "x^5 - x^4 + x^3 - x^2 + x - 1",
+          "source": "boxed",
+          "candidates": [
+            "x^5 - x^4 + x^3 - x^2 + x - 1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 51,
+        "unique_id": "test/intermediate_algebra/1217.json",
+        "seed": 93,
+        "prompt_tokens": 51,
+        "stop_reason": "eos",
+        "generated_tokens": 2878,
+        "grading": {
+          "status": "graded",
+          "answer": "x^5 - x^4 + x^3 - x^2 + x - 1",
+          "source": "boxed",
+          "candidates": [
+            "x^5 - x^4 + x^3 - x^2 + x - 1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 202.66717633605003,
+        "peak_allocated_mib": 8215.70263671875,
+        "eviction_rounds": 8.0,
+        "fit_count": 2304,
+        "accepted": 1895,
+        "future_mse": {
+          "before": 6.756933454823668e-05,
+          "after": 6.689839013832947e-05
+        }
+      }
+    },
+    "52": {
+      "obcache": {
+        "task": 52,
+        "unique_id": "test/prealgebra/951.json",
+        "seed": 94,
+        "prompt_tokens": 60,
+        "stop_reason": "eos",
+        "generated_tokens": 3149,
+        "grading": {
+          "status": "graded",
+          "answer": "12",
+          "source": "boxed",
+          "candidates": [
+            "12"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 52,
+        "unique_id": "test/prealgebra/951.json",
+        "seed": 94,
+        "prompt_tokens": 60,
+        "stop_reason": "eos",
+        "generated_tokens": 4820,
+        "grading": {
+          "status": "graded",
+          "answer": "12",
+          "source": "boxed",
+          "candidates": [
+            "12"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 341.5984324661549,
+        "peak_allocated_mib": 8226.73046875,
+        "eviction_rounds": 15.0,
+        "fit_count": 4320,
+        "accepted": 3540,
+        "future_mse": {
+          "before": 7.399401380103425e-05,
+          "after": 7.512415987553593e-05
+        }
+      }
+    },
+    "53": {
+      "obcache": {
+        "task": 53,
+        "unique_id": "test/precalculus/1105.json",
+        "seed": 95,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 1500,
+        "grading": {
+          "status": "graded",
+          "answer": "-\\dfrac{\\pi}{6}",
+          "source": "boxed",
+          "candidates": [
+            "-\\dfrac{\\pi}{6}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 53,
+        "unique_id": "test/precalculus/1105.json",
+        "seed": 95,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 1449,
+        "grading": {
+          "status": "graded",
+          "answer": "-\\frac{\\pi}{6}",
+          "source": "boxed",
+          "candidates": [
+            "-\\frac{\\pi}{6}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 100.25332543579862,
+        "peak_allocated_mib": 8216.90234375,
+        "eviction_rounds": 2.0,
+        "fit_count": 576,
+        "accepted": 496,
+        "future_mse": {
+          "before": 2.1557489591551694e-05,
+          "after": 2.9114041848959322e-05
+        }
+      }
+    },
+    "54": {
+      "obcache": {
+        "task": 54,
+        "unique_id": "test/prealgebra/572.json",
+        "seed": 96,
+        "prompt_tokens": 43,
+        "stop_reason": "eos",
+        "generated_tokens": 1271,
+        "grading": {
+          "status": "graded",
+          "answer": "0.15",
+          "source": "boxed",
+          "candidates": [
+            "0.15"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 54,
+        "unique_id": "test/prealgebra/572.json",
+        "seed": 96,
+        "prompt_tokens": 43,
+        "stop_reason": "eos",
+        "generated_tokens": 1651,
+        "grading": {
+          "status": "graded",
+          "answer": "0.15",
+          "source": "boxed",
+          "candidates": [
+            "0.15"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 114.79137362120673,
+        "peak_allocated_mib": 8211.3974609375,
+        "eviction_rounds": 3.0,
+        "fit_count": 864,
+        "accepted": 738,
+        "future_mse": {
+          "before": 9.952073709688873e-05,
+          "after": 9.129663421360958e-05
+        }
+      }
+    },
+    "55": {
+      "obcache": {
+        "task": 55,
+        "unique_id": "test/algebra/187.json",
+        "seed": 97,
+        "prompt_tokens": 83,
+        "stop_reason": "eos",
+        "generated_tokens": 2852,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 55,
+        "unique_id": "test/algebra/187.json",
+        "seed": 97,
+        "prompt_tokens": 83,
+        "stop_reason": "eos",
+        "generated_tokens": 2283,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 160.33236019685864,
+        "peak_allocated_mib": 8228.7177734375,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1239,
+        "future_mse": {
+          "before": 9.488202572841924e-05,
+          "after": 8.826423970356403e-05
+        }
+      }
+    },
+    "56": {
+      "obcache": {
+        "task": 56,
+        "unique_id": "test/algebra/769.json",
+        "seed": 98,
+        "prompt_tokens": 56,
+        "stop_reason": "eos",
+        "generated_tokens": 2301,
+        "grading": {
+          "status": "graded",
+          "answer": "11",
+          "source": "boxed",
+          "candidates": [
+            "11"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 56,
+        "unique_id": "test/algebra/769.json",
+        "seed": 98,
+        "prompt_tokens": 56,
+        "stop_reason": "eos",
+        "generated_tokens": 1157,
+        "grading": {
+          "status": "graded",
+          "answer": "11",
+          "source": "boxed",
+          "candidates": [
+            "11"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 79.43200913001783,
+        "peak_allocated_mib": 8217.91943359375,
+        "eviction_rounds": 1.0,
+        "fit_count": 288,
+        "accepted": 242,
+        "future_mse": {
+          "before": 2.270673406614934e-05,
+          "after": 2.2638021294183216e-05
+        }
+      }
+    },
+    "57": {
+      "obcache": {
+        "task": 57,
+        "unique_id": "test/intermediate_algebra/1168.json",
+        "seed": 99,
+        "prompt_tokens": 84,
+        "stop_reason": "eos",
+        "generated_tokens": 1534,
+        "grading": {
+          "status": "graded",
+          "answer": "16",
+          "source": "boxed",
+          "candidates": [
+            "16"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 57,
+        "unique_id": "test/intermediate_algebra/1168.json",
+        "seed": 99,
+        "prompt_tokens": 84,
+        "stop_reason": "eos",
+        "generated_tokens": 2174,
+        "grading": {
+          "status": "graded",
+          "answer": "16",
+          "source": "boxed",
+          "candidates": [
+            "16"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 152.82687737396918,
+        "peak_allocated_mib": 8229.8955078125,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1040,
+        "future_mse": {
+          "before": 4.678237979610521e-05,
+          "after": 4.863173729674486e-05
+        }
+      }
+    },
+    "58": {
+      "obcache": {
+        "task": 58,
+        "unique_id": "test/algebra/722.json",
+        "seed": 100,
+        "prompt_tokens": 46,
+        "stop_reason": "eos",
+        "generated_tokens": 2684,
+        "grading": {
+          "status": "graded",
+          "answer": "9901",
+          "source": "boxed",
+          "candidates": [
+            "9901"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 58,
+        "unique_id": "test/algebra/722.json",
+        "seed": 100,
+        "prompt_tokens": 46,
+        "stop_reason": "eos",
+        "generated_tokens": 3737,
+        "grading": {
+          "status": "graded",
+          "answer": "9901",
+          "source": "boxed",
+          "candidates": [
+            "9901"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 264.1229191010352,
+        "peak_allocated_mib": 8213.3173828125,
+        "eviction_rounds": 11.0,
+        "fit_count": 3168,
+        "accepted": 2730,
+        "future_mse": {
+          "before": 6.999575007292411e-05,
+          "after": 6.854768179959731e-05
+        }
+      }
+    },
+    "59": {
+      "obcache": {
+        "task": 59,
+        "unique_id": "test/prealgebra/1247.json",
+        "seed": 101,
+        "prompt_tokens": 79,
+        "stop_reason": "eos",
+        "generated_tokens": 1734,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 59,
+        "unique_id": "test/prealgebra/1247.json",
+        "seed": 101,
+        "prompt_tokens": 79,
+        "stop_reason": "eos",
+        "generated_tokens": 1877,
+        "grading": {
+          "status": "graded",
+          "answer": "5",
+          "source": "boxed",
+          "candidates": [
+            "5"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 131.6413487959653,
+        "peak_allocated_mib": 8227.04150390625,
+        "eviction_rounds": 4.0,
+        "fit_count": 1152,
+        "accepted": 1019,
+        "future_mse": {
+          "before": 4.3953781654288486e-05,
+          "after": 4.179577414308177e-05
+        }
+      }
+    },
+    "60": {
+      "obcache": {
+        "task": 60,
+        "unique_id": "test/intermediate_algebra/956.json",
+        "seed": 102,
+        "prompt_tokens": 80,
+        "stop_reason": "eos",
+        "generated_tokens": 11502,
+        "grading": {
+          "status": "graded",
+          "answer": "(6, 31, 1)",
+          "source": "boxed",
+          "candidates": [
+            "(6, 31, 1)"
+          ],
+          "correct": false,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 60,
+        "unique_id": "test/intermediate_algebra/956.json",
+        "seed": 102,
+        "prompt_tokens": 80,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1173.421833707951,
+        "peak_allocated_mib": 8234.38134765625,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14234,
+        "future_mse": {
+          "before": 6.274509068305474e-05,
+          "after": 6.473148607640523e-05
+        }
+      }
+    },
+    "61": {
+      "obcache": {
+        "task": 61,
+        "unique_id": "test/intermediate_algebra/1247.json",
+        "seed": 103,
+        "prompt_tokens": 99,
+        "stop_reason": "eos",
+        "generated_tokens": 6672,
+        "grading": {
+          "status": "graded",
+          "answer": "-256",
+          "source": "boxed",
+          "candidates": [
+            "-256"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 61,
+        "unique_id": "test/intermediate_algebra/1247.json",
+        "seed": 103,
+        "prompt_tokens": 99,
+        "stop_reason": "eos",
+        "generated_tokens": 5586,
+        "grading": {
+          "status": "graded",
+          "answer": "-256",
+          "source": "boxed",
+          "candidates": [
+            "-256"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 398.42182788508944,
+        "peak_allocated_mib": 8250.19384765625,
+        "eviction_rounds": 18.0,
+        "fit_count": 5184,
+        "accepted": 4457,
+        "future_mse": {
+          "before": 9.054589318330733e-05,
+          "after": 9.034793939986265e-05
+        }
+      }
+    },
+    "62": {
+      "obcache": {
+        "task": 62,
+        "unique_id": "test/precalculus/675.json",
+        "seed": 104,
+        "prompt_tokens": 135,
+        "stop_reason": "eos",
+        "generated_tokens": 8634,
+        "grading": {
+          "status": "graded",
+          "answer": "4",
+          "source": "boxed",
+          "candidates": [
+            "4"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 62,
+        "unique_id": "test/precalculus/675.json",
+        "seed": 104,
+        "prompt_tokens": 135,
+        "stop_reason": "eos",
+        "generated_tokens": 7577,
+        "grading": {
+          "status": "graded",
+          "answer": "4",
+          "source": "boxed",
+          "candidates": [
+            "4"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 543.1187313019764,
+        "peak_allocated_mib": 8268.951171875,
+        "eviction_rounds": 26.0,
+        "fit_count": 7488,
+        "accepted": 5929,
+        "future_mse": {
+          "before": 4.625395977253912e-05,
+          "after": 5.224099071319304e-05
+        }
+      }
+    },
+    "63": {
+      "obcache": {
+        "task": 63,
+        "unique_id": "test/intermediate_algebra/279.json",
+        "seed": 105,
+        "prompt_tokens": 119,
+        "stop_reason": "eos",
+        "generated_tokens": 10532,
+        "grading": {
+          "status": "graded",
+          "answer": "10",
+          "source": "boxed",
+          "candidates": [
+            "10",
+            "10"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 63,
+        "unique_id": "test/intermediate_algebra/279.json",
+        "seed": 105,
+        "prompt_tokens": 119,
+        "stop_reason": "eos",
+        "generated_tokens": 5098,
+        "grading": {
+          "status": "graded",
+          "answer": "10",
+          "source": "boxed",
+          "candidates": [
+            "10",
+            "10"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 364.33753373404033,
+        "peak_allocated_mib": 8261.17333984375,
+        "eviction_rounds": 16.0,
+        "fit_count": 4608,
+        "accepted": 3925,
+        "future_mse": {
+          "before": 0.00012373161778246445,
+          "after": 0.00012889444548120417
+        }
+      }
+    },
+    "64": {
+      "obcache": {
+        "task": 64,
+        "unique_id": "test/precalculus/1146.json",
+        "seed": 106,
+        "prompt_tokens": 95,
+        "stop_reason": "eos",
+        "generated_tokens": 10248,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{35}{64}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{35}{64}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 64,
+        "unique_id": "test/precalculus/1146.json",
+        "seed": 106,
+        "prompt_tokens": 95,
+        "stop_reason": "eos",
+        "generated_tokens": 13028,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{35}{64}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{35}{64}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 936.3412687638775,
+        "peak_allocated_mib": 8243.75341796875,
+        "eviction_rounds": 47.0,
+        "fit_count": 13536,
+        "accepted": 10680,
+        "future_mse": {
+          "before": 4.994645744517415e-05,
+          "after": 4.9849996369774735e-05
+        }
+      }
+    },
+    "65": {
+      "obcache": {
+        "task": 65,
+        "unique_id": "test/prealgebra/1747.json",
+        "seed": 107,
+        "prompt_tokens": 50,
+        "stop_reason": "eos",
+        "generated_tokens": 1438,
+        "grading": {
+          "status": "graded",
+          "answer": "1",
+          "source": "boxed",
+          "candidates": [
+            "1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 65,
+        "unique_id": "test/prealgebra/1747.json",
+        "seed": 107,
+        "prompt_tokens": 50,
+        "stop_reason": "eos",
+        "generated_tokens": 1115,
+        "grading": {
+          "status": "graded",
+          "answer": "1",
+          "source": "boxed",
+          "candidates": [
+            "1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 76.44732666108757,
+        "peak_allocated_mib": 8210.58349609375,
+        "eviction_rounds": 1.0,
+        "fit_count": 288,
+        "accepted": 206,
+        "future_mse": {
+          "before": 3.335885859417292e-05,
+          "after": 2.9994828100793962e-05
+        }
+      }
+    },
+    "66": {
+      "obcache": {
+        "task": 66,
+        "unique_id": "test/algebra/2046.json",
+        "seed": 108,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 1819,
+        "grading": {
+          "status": "graded",
+          "answer": "x^3 + 3x - 6",
+          "source": "boxed",
+          "candidates": [
+            "x^3 + 3x - 6"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 66,
+        "unique_id": "test/algebra/2046.json",
+        "seed": 108,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 1813,
+        "grading": {
+          "status": "graded",
+          "answer": "x^3 + 3x - 6",
+          "source": "boxed",
+          "candidates": [
+            "x^3 + 3x - 6"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 126.90568057983182,
+        "peak_allocated_mib": 8224.3984375,
+        "eviction_rounds": 4.0,
+        "fit_count": 1152,
+        "accepted": 849,
+        "future_mse": {
+          "before": 3.968255596401941e-05,
+          "after": 3.783493544664809e-05
+        }
+      }
+    },
+    "67": {
+      "obcache": {
+        "task": 67,
+        "unique_id": "test/prealgebra/1233.json",
+        "seed": 109,
+        "prompt_tokens": 80,
+        "stop_reason": "eos",
+        "generated_tokens": 3273,
+        "grading": {
+          "status": "graded",
+          "answer": "10",
+          "source": "boxed",
+          "candidates": [
+            "10"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 67,
+        "unique_id": "test/prealgebra/1233.json",
+        "seed": 109,
+        "prompt_tokens": 80,
+        "stop_reason": "eos",
+        "generated_tokens": 3563,
+        "grading": {
+          "status": "graded",
+          "answer": "10",
+          "source": "boxed",
+          "candidates": [
+            "10"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 252.07200274709612,
+        "peak_allocated_mib": 8234.90673828125,
+        "eviction_rounds": 10.0,
+        "fit_count": 2880,
+        "accepted": 2461,
+        "future_mse": {
+          "before": 6.391639137521092e-05,
+          "after": 6.452816637264726e-05
+        }
+      }
+    },
+    "68": {
+      "obcache": {
+        "task": 68,
+        "unique_id": "test/precalculus/1313.json",
+        "seed": 110,
+        "prompt_tokens": 96,
+        "stop_reason": "eos",
+        "generated_tokens": 5138,
+        "grading": {
+          "status": "graded",
+          "answer": "46",
+          "source": "boxed",
+          "candidates": [
+            "46"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 68,
+        "unique_id": "test/precalculus/1313.json",
+        "seed": 110,
+        "prompt_tokens": 96,
+        "stop_reason": "eos",
+        "generated_tokens": 7008,
+        "grading": {
+          "status": "graded",
+          "answer": "46",
+          "source": "boxed",
+          "candidates": [
+            "46"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 500.735214460874,
+        "peak_allocated_mib": 8243.99169921875,
+        "eviction_rounds": 24.0,
+        "fit_count": 6912,
+        "accepted": 5645,
+        "future_mse": {
+          "before": 5.3123120439068786e-05,
+          "after": 5.111720064958718e-05
+        }
+      }
+    },
+    "69": {
+      "obcache": {
+        "task": 69,
+        "unique_id": "test/intermediate_algebra/207.json",
+        "seed": 111,
+        "prompt_tokens": 86,
+        "stop_reason": "eos",
+        "generated_tokens": 4174,
+        "grading": {
+          "status": "graded",
+          "answer": "-1",
+          "source": "boxed",
+          "candidates": [
+            "-1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 69,
+        "unique_id": "test/intermediate_algebra/207.json",
+        "seed": 111,
+        "prompt_tokens": 86,
+        "stop_reason": "eos",
+        "generated_tokens": 2479,
+        "grading": {
+          "status": "graded",
+          "answer": "-1",
+          "source": "boxed",
+          "candidates": [
+            "-1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 174.67363568604924,
+        "peak_allocated_mib": 8240.1748046875,
+        "eviction_rounds": 6.0,
+        "fit_count": 1728,
+        "accepted": 1450,
+        "future_mse": {
+          "before": 0.0004416370086769469,
+          "after": 0.0004394822916703168
+        }
+      }
+    },
+    "70": {
+      "obcache": {
+        "task": 70,
+        "unique_id": "test/number_theory/46.json",
+        "seed": 112,
+        "prompt_tokens": 51,
+        "stop_reason": "eos",
+        "generated_tokens": 2497,
+        "grading": {
+          "status": "graded",
+          "answer": "40_9",
+          "source": "boxed",
+          "candidates": [
+            "40_9"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 70,
+        "unique_id": "test/number_theory/46.json",
+        "seed": 112,
+        "prompt_tokens": 51,
+        "stop_reason": "eos",
+        "generated_tokens": 2231,
+        "grading": {
+          "status": "graded",
+          "answer": "40_9",
+          "source": "boxed",
+          "candidates": [
+            "40_9"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 157.43098710803315,
+        "peak_allocated_mib": 8212.67724609375,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1282,
+        "future_mse": {
+          "before": 8.954666277555627e-05,
+          "after": 9.395363209539672e-05
+        }
+      }
+    },
+    "71": {
+      "obcache": {
+        "task": 71,
+        "unique_id": "test/number_theory/516.json",
+        "seed": 113,
+        "prompt_tokens": 57,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 71,
+        "unique_id": "test/number_theory/516.json",
+        "seed": 113,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 6029,
+        "grading": {
+          "status": "graded",
+          "answer": "2516",
+          "source": "boxed",
+          "candidates": [
+            "2516"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 429.4557430848945,
+        "peak_allocated_mib": 8217.25,
+        "eviction_rounds": 20.0,
+        "fit_count": 5760,
+        "accepted": 4440,
+        "future_mse": {
+          "before": 0.0001181248919061733,
+          "after": 0.00012204166611593022
+        }
+      }
+    },
+    "72": {
+      "obcache": {
+        "task": 72,
+        "unique_id": "test/geometry/456.json",
+        "seed": 114,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1550,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 72,
+        "unique_id": "test/geometry/456.json",
+        "seed": 114,
+        "prompt_tokens": 64,
+        "stop_reason": "eos",
+        "generated_tokens": 1488,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 103.23552245413885,
+        "peak_allocated_mib": 8214.583984375,
+        "eviction_rounds": 2.0,
+        "fit_count": 576,
+        "accepted": 417,
+        "future_mse": {
+          "before": 1.602076225528906e-05,
+          "after": 1.9439231938712788e-05
+        }
+      }
+    },
+    "73": {
+      "obcache": {
+        "task": 73,
+        "unique_id": "test/algebra/2253.json",
+        "seed": 115,
+        "prompt_tokens": 101,
+        "stop_reason": "eos",
+        "generated_tokens": 1663,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{3\\sqrt{3}}{4}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{3\\sqrt{3}}{4}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 73,
+        "unique_id": "test/algebra/2253.json",
+        "seed": 115,
+        "prompt_tokens": 101,
+        "stop_reason": "eos",
+        "generated_tokens": 2278,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{3\\sqrt{3}}{4}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{3\\sqrt{3}}{4}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 160.4507757590618,
+        "peak_allocated_mib": 8243.80322265625,
+        "eviction_rounds": 5.0,
+        "fit_count": 1440,
+        "accepted": 1264,
+        "future_mse": {
+          "before": 0.00011152022591747684,
+          "after": 0.00010760018753356428
+        }
+      }
+    },
+    "74": {
+      "obcache": {
+        "task": 74,
+        "unique_id": "test/precalculus/24313.json",
+        "seed": 116,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 1757,
+        "grading": {
+          "status": "graded",
+          "answer": "\\cot x",
+          "source": "boxed",
+          "candidates": [
+            "\\cot x"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 74,
+        "unique_id": "test/precalculus/24313.json",
+        "seed": 116,
+        "prompt_tokens": 57,
+        "stop_reason": "eos",
+        "generated_tokens": 2341,
+        "grading": {
+          "status": "graded",
+          "answer": "\\cot x",
+          "source": "boxed",
+          "candidates": [
+            "\\cot x"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 164.73096887697466,
+        "peak_allocated_mib": 8216.435546875,
+        "eviction_rounds": 6.0,
+        "fit_count": 1728,
+        "accepted": 1472,
+        "future_mse": {
+          "before": 3.486985978336295e-05,
+          "after": 3.2551539177357086e-05
+        }
+      }
+    },
+    "75": {
+      "obcache": {
+        "task": 75,
+        "unique_id": "test/counting_and_probability/1114.json",
+        "seed": 117,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 5678,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{11}{36}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{11}{36}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 75,
+        "unique_id": "test/counting_and_probability/1114.json",
+        "seed": 117,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 3402,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{11}{36}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{11}{36}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 241.33244616701268,
+        "peak_allocated_mib": 8222.3203125,
+        "eviction_rounds": 10.0,
+        "fit_count": 2880,
+        "accepted": 2130,
+        "future_mse": {
+          "before": 5.7740186338822105e-05,
+          "after": 5.313993506004995e-05
+        }
+      }
+    },
+    "76": {
+      "obcache": {
+        "task": 76,
+        "unique_id": "test/intermediate_algebra/623.json",
+        "seed": 118,
+        "prompt_tokens": 69,
+        "stop_reason": "eos",
+        "generated_tokens": 3738,
+        "grading": {
+          "status": "graded",
+          "answer": "0",
+          "source": "boxed",
+          "candidates": [
+            "0",
+            "0"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 76,
+        "unique_id": "test/intermediate_algebra/623.json",
+        "seed": 118,
+        "prompt_tokens": 69,
+        "stop_reason": "eos",
+        "generated_tokens": 3950,
+        "grading": {
+          "status": "graded",
+          "answer": "0",
+          "source": "boxed",
+          "candidates": [
+            "0"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 280.99807339091785,
+        "peak_allocated_mib": 8222.462890625,
+        "eviction_rounds": 12.0,
+        "fit_count": 3456,
+        "accepted": 2600,
+        "future_mse": {
+          "before": 9.1169741101312e-05,
+          "after": 8.114853850085504e-05
+        }
+      }
+    },
+    "77": {
+      "obcache": {
+        "task": 77,
+        "unique_id": "test/algebra/1004.json",
+        "seed": 119,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 1027,
+        "grading": {
+          "status": "graded",
+          "answer": "4",
+          "source": "boxed",
+          "candidates": [
+            "4"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 77,
+        "unique_id": "test/algebra/1004.json",
+        "seed": 119,
+        "prompt_tokens": 49,
+        "stop_reason": "eos",
+        "generated_tokens": 1059,
+        "grading": {
+          "status": "graded",
+          "answer": "4",
+          "source": "boxed",
+          "candidates": [
+            "4"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 72.78583824192174,
+        "peak_allocated_mib": 8209.11083984375,
+        "eviction_rounds": 1.0,
+        "fit_count": 288,
+        "accepted": 247,
+        "future_mse": {
+          "before": 5.175148609776809e-05,
+          "after": 5.8438956224667514e-05
+        }
+      }
+    },
+    "78": {
+      "obcache": {
+        "task": 78,
+        "unique_id": "test/intermediate_algebra/47.json",
+        "seed": 120,
+        "prompt_tokens": 99,
+        "stop_reason": "eos",
+        "generated_tokens": 4236,
+        "grading": {
+          "status": "graded",
+          "answer": "(-2, 1)",
+          "source": "boxed",
+          "candidates": [
+            "(-2, 1)"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 78,
+        "unique_id": "test/intermediate_algebra/47.json",
+        "seed": 120,
+        "prompt_tokens": 99,
+        "stop_reason": "eos",
+        "generated_tokens": 3101,
+        "grading": {
+          "status": "graded",
+          "answer": "(-2, 1)",
+          "source": "boxed",
+          "candidates": [
+            "(-2, 1)"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 220.61998156504706,
+        "peak_allocated_mib": 8243.29541015625,
+        "eviction_rounds": 9.0,
+        "fit_count": 2592,
+        "accepted": 2225,
+        "future_mse": {
+          "before": 9.26417230164625e-05,
+          "after": 8.528468223097982e-05
+        }
+      }
+    },
+    "79": {
+      "obcache": {
+        "task": 79,
+        "unique_id": "test/prealgebra/192.json",
+        "seed": 121,
+        "prompt_tokens": 52,
+        "stop_reason": "eos",
+        "generated_tokens": 1355,
+        "grading": {
+          "status": "graded",
+          "answer": "2",
+          "source": "boxed",
+          "candidates": [
+            "2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 79,
+        "unique_id": "test/prealgebra/192.json",
+        "seed": 121,
+        "prompt_tokens": 52,
+        "stop_reason": "eos",
+        "generated_tokens": 1691,
+        "grading": {
+          "status": "graded",
+          "answer": "2",
+          "source": "boxed",
+          "candidates": [
+            "2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 117.86565122706816,
+        "peak_allocated_mib": 8213.82373046875,
+        "eviction_rounds": 3.0,
+        "fit_count": 864,
+        "accepted": 629,
+        "future_mse": {
+          "before": 0.00010809276067370711,
+          "after": 9.535123070623672e-05
+        }
+      }
+    },
+    "80": {
+      "obcache": {
+        "task": 80,
+        "unique_id": "test/intermediate_algebra/1849.json",
+        "seed": 122,
+        "prompt_tokens": 76,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 80,
+        "unique_id": "test/intermediate_algebra/1849.json",
+        "seed": 122,
+        "prompt_tokens": 76,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1176.4693163949996,
+        "peak_allocated_mib": 8233.16455078125,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 13953,
+        "future_mse": {
+          "before": 8.413946259958328e-05,
+          "after": 8.057569862204583e-05
+        }
+      }
+    },
+    "81": {
+      "obcache": {
+        "task": 81,
+        "unique_id": "test/algebra/1035.json",
+        "seed": 123,
+        "prompt_tokens": 79,
+        "stop_reason": "eos",
+        "generated_tokens": 2431,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3",
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 81,
+        "unique_id": "test/algebra/1035.json",
+        "seed": 123,
+        "prompt_tokens": 79,
+        "stop_reason": "eos",
+        "generated_tokens": 1571,
+        "grading": {
+          "status": "graded",
+          "answer": "3",
+          "source": "boxed",
+          "candidates": [
+            "3"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 109.86828579101712,
+        "peak_allocated_mib": 8229.44970703125,
+        "eviction_rounds": 3.0,
+        "fit_count": 864,
+        "accepted": 616,
+        "future_mse": {
+          "before": 6.239508364689914e-05,
+          "after": 5.371939150854309e-05
+        }
+      }
+    },
+    "82": {
+      "obcache": {
+        "task": 82,
+        "unique_id": "test/algebra/2700.json",
+        "seed": 124,
+        "prompt_tokens": 117,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 82,
+        "unique_id": "test/algebra/2700.json",
+        "seed": 124,
+        "prompt_tokens": 117,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1181.8500896731857,
+        "peak_allocated_mib": 8265.17919921875,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14607,
+        "future_mse": {
+          "before": 6.492045633867631e-05,
+          "after": 6.35851622850551e-05
+        }
+      }
+    },
+    "83": {
+      "obcache": {
+        "task": 83,
+        "unique_id": "test/intermediate_algebra/2046.json",
+        "seed": 125,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 6110,
+        "grading": {
+          "status": "graded",
+          "answer": "2",
+          "source": "boxed",
+          "candidates": [
+            "2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 83,
+        "unique_id": "test/intermediate_algebra/2046.json",
+        "seed": 125,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 5518,
+        "grading": {
+          "status": "graded",
+          "answer": "2",
+          "source": "boxed",
+          "candidates": [
+            "2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 392.28222245303914,
+        "peak_allocated_mib": 8217.41943359375,
+        "eviction_rounds": 18.0,
+        "fit_count": 5184,
+        "accepted": 4235,
+        "future_mse": {
+          "before": 9.129946990809813e-05,
+          "after": 8.979338833452559e-05
+        }
+      }
+    },
+    "84": {
+      "obcache": {
+        "task": 84,
+        "unique_id": "test/algebra/893.json",
+        "seed": 126,
+        "prompt_tokens": 86,
+        "stop_reason": "eos",
+        "generated_tokens": 3382,
+        "grading": {
+          "status": "graded",
+          "answer": "-1",
+          "source": "boxed",
+          "candidates": [
+            "-1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 84,
+        "unique_id": "test/algebra/893.json",
+        "seed": 126,
+        "prompt_tokens": 86,
+        "stop_reason": "eos",
+        "generated_tokens": 3948,
+        "grading": {
+          "status": "graded",
+          "answer": "-1",
+          "source": "boxed",
+          "candidates": [
+            "-1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 281.43342090700753,
+        "peak_allocated_mib": 8241.8427734375,
+        "eviction_rounds": 12.0,
+        "fit_count": 3456,
+        "accepted": 2744,
+        "future_mse": {
+          "before": 6.164778635513128e-05,
+          "after": 6.248424625117839e-05
+        }
+      }
+    },
+    "85": {
+      "obcache": {
+        "task": 85,
+        "unique_id": "test/geometry/353.json",
+        "seed": 127,
+        "prompt_tokens": 91,
+        "stop_reason": "eos",
+        "generated_tokens": 1568,
+        "grading": {
+          "status": "graded",
+          "answer": "\\sqrt{5}",
+          "source": "boxed",
+          "candidates": [
+            "\\sqrt{5}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 85,
+        "unique_id": "test/geometry/353.json",
+        "seed": 127,
+        "prompt_tokens": 91,
+        "stop_reason": "eos",
+        "generated_tokens": 1304,
+        "grading": {
+          "status": "graded",
+          "answer": "\\sqrt{5}",
+          "source": "boxed",
+          "candidates": [
+            "\\sqrt{5}",
+            "\\sqrt{5}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 90.83039583382197,
+        "peak_allocated_mib": 8239.31396484375,
+        "eviction_rounds": 2.0,
+        "fit_count": 576,
+        "accepted": 496,
+        "future_mse": {
+          "before": 1.0880699053256788e-05,
+          "after": 1.2449882630013084e-05
+        }
+      }
+    },
+    "86": {
+      "obcache": {
+        "task": 86,
+        "unique_id": "test/prealgebra/307.json",
+        "seed": 128,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 1100,
+        "grading": {
+          "status": "graded",
+          "answer": "240",
+          "source": "boxed",
+          "candidates": [
+            "240"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 86,
+        "unique_id": "test/prealgebra/307.json",
+        "seed": 128,
+        "prompt_tokens": 68,
+        "stop_reason": "eos",
+        "generated_tokens": 1335,
+        "grading": {
+          "status": "graded",
+          "answer": "240",
+          "source": "boxed",
+          "candidates": [
+            "240"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 92.5493818889372,
+        "peak_allocated_mib": 8227.939453125,
+        "eviction_rounds": 2.0,
+        "fit_count": 576,
+        "accepted": 438,
+        "future_mse": {
+          "before": 2.2686138862878142e-05,
+          "after": 2.1101183718465046e-05
+        }
+      }
+    },
+    "87": {
+      "obcache": {
+        "task": 87,
+        "unique_id": "test/algebra/567.json",
+        "seed": 129,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 2590,
+        "grading": {
+          "status": "graded",
+          "answer": "1",
+          "source": "boxed",
+          "candidates": [
+            "1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 87,
+        "unique_id": "test/algebra/567.json",
+        "seed": 129,
+        "prompt_tokens": 53,
+        "stop_reason": "eos",
+        "generated_tokens": 2506,
+        "grading": {
+          "status": "graded",
+          "answer": "1",
+          "source": "boxed",
+          "candidates": [
+            "1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 177.00310543598607,
+        "peak_allocated_mib": 8217.41943359375,
+        "eviction_rounds": 6.0,
+        "fit_count": 1728,
+        "accepted": 1290,
+        "future_mse": {
+          "before": 5.418730727966034e-05,
+          "after": 5.887541552553312e-05
+        }
+      }
+    },
+    "88": {
+      "obcache": {
+        "task": 88,
+        "unique_id": "test/algebra/892.json",
+        "seed": 130,
+        "prompt_tokens": 117,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 88,
+        "unique_id": "test/algebra/892.json",
+        "seed": 130,
+        "prompt_tokens": 117,
+        "stop_reason": "eos",
+        "generated_tokens": 11489,
+        "grading": {
+          "status": "graded",
+          "answer": "2",
+          "source": "boxed",
+          "candidates": [
+            "2",
+            "2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 824.4963602309581,
+        "peak_allocated_mib": 8263.73583984375,
+        "eviction_rounds": 41.0,
+        "fit_count": 11808,
+        "accepted": 9755,
+        "future_mse": {
+          "before": 0.00015220919707311794,
+          "after": 0.00014875505890408377
+        }
+      }
+    },
+    "89": {
+      "obcache": {
+        "task": 89,
+        "unique_id": "test/number_theory/357.json",
+        "seed": 131,
+        "prompt_tokens": 55,
+        "stop_reason": "eos",
+        "generated_tokens": 4722,
+        "grading": {
+          "status": "graded",
+          "answer": "21",
+          "source": "boxed",
+          "candidates": [
+            "21"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 89,
+        "unique_id": "test/number_theory/357.json",
+        "seed": 131,
+        "prompt_tokens": 55,
+        "stop_reason": "eos",
+        "generated_tokens": 3186,
+        "grading": {
+          "status": "graded",
+          "answer": "21",
+          "source": "boxed",
+          "candidates": [
+            "21"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 226.25714398687705,
+        "peak_allocated_mib": 8218.00537109375,
+        "eviction_rounds": 9.0,
+        "fit_count": 2592,
+        "accepted": 1975,
+        "future_mse": {
+          "before": 3.428048518516198e-05,
+          "after": 3.596053585362296e-05
+        }
+      }
+    },
+    "90": {
+      "obcache": {
+        "task": 90,
+        "unique_id": "test/prealgebra/1761.json",
+        "seed": 132,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 1309,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{3}{2}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{3}{2}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 90,
+        "unique_id": "test/prealgebra/1761.json",
+        "seed": 132,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 1746,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{3}{2}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{3}{2}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 122.14529819297604,
+        "peak_allocated_mib": 8225.65283203125,
+        "eviction_rounds": 3.0,
+        "fit_count": 864,
+        "accepted": 647,
+        "future_mse": {
+          "before": 6.60195841076506e-05,
+          "after": 6.270867281693777e-05
+        }
+      }
+    },
+    "91": {
+      "obcache": {
+        "task": 91,
+        "unique_id": "test/algebra/2023.json",
+        "seed": 133,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 3493,
+        "grading": {
+          "status": "graded",
+          "answer": "1",
+          "source": "boxed",
+          "candidates": [
+            "1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 91,
+        "unique_id": "test/algebra/2023.json",
+        "seed": 133,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 4840,
+        "grading": {
+          "status": "graded",
+          "answer": "1",
+          "source": "boxed",
+          "candidates": [
+            "1"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 342.78150364686735,
+        "peak_allocated_mib": 8227.84423828125,
+        "eviction_rounds": 15.0,
+        "fit_count": 4320,
+        "accepted": 3845,
+        "future_mse": {
+          "before": 9.680487923354783e-05,
+          "after": 8.977270539218736e-05
+        }
+      }
+    },
+    "92": {
+      "obcache": {
+        "task": 92,
+        "unique_id": "test/counting_and_probability/377.json",
+        "seed": 134,
+        "prompt_tokens": 70,
+        "stop_reason": "eos",
+        "generated_tokens": 3978,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{448}{15625}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{448}{15625}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 92,
+        "unique_id": "test/counting_and_probability/377.json",
+        "seed": 134,
+        "prompt_tokens": 70,
+        "stop_reason": "eos",
+        "generated_tokens": 5781,
+        "grading": {
+          "status": "graded",
+          "answer": "\\dfrac{448}{15625}",
+          "source": "boxed",
+          "candidates": [
+            "\\dfrac{448}{15625}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 411.2597764101811,
+        "peak_allocated_mib": 8225.681640625,
+        "eviction_rounds": 19.0,
+        "fit_count": 5472,
+        "accepted": 4275,
+        "future_mse": {
+          "before": 5.476157350884469e-05,
+          "after": 6.198793374274868e-05
+        }
+      }
+    },
+    "93": {
+      "obcache": {
+        "task": 93,
+        "unique_id": "test/algebra/873.json",
+        "seed": 135,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 1956,
+        "grading": {
+          "status": "graded",
+          "answer": "33",
+          "source": "boxed",
+          "candidates": [
+            "33"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 93,
+        "unique_id": "test/algebra/873.json",
+        "seed": 135,
+        "prompt_tokens": 73,
+        "stop_reason": "eos",
+        "generated_tokens": 1504,
+        "grading": {
+          "status": "graded",
+          "answer": "33",
+          "source": "boxed",
+          "candidates": [
+            "33"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 104.57362903398462,
+        "peak_allocated_mib": 8221.29736328125,
+        "eviction_rounds": 2.0,
+        "fit_count": 576,
+        "accepted": 430,
+        "future_mse": {
+          "before": 5.573239493244447e-05,
+          "after": 5.492045681096711e-05
+        }
+      }
+    },
+    "94": {
+      "obcache": {
+        "task": 94,
+        "unique_id": "test/prealgebra/1646.json",
+        "seed": 136,
+        "prompt_tokens": 378,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 94,
+        "unique_id": "test/prealgebra/1646.json",
+        "seed": 136,
+        "prompt_tokens": 378,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1206.5553063820116,
+        "peak_allocated_mib": 8390.57080078125,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 13684,
+        "future_mse": {
+          "before": 6.654437251130706e-05,
+          "after": 7.029408312465857e-05
+        }
+      }
+    },
+    "95": {
+      "obcache": {
+        "task": 95,
+        "unique_id": "test/precalculus/34.json",
+        "seed": 137,
+        "prompt_tokens": 109,
+        "stop_reason": "eos",
+        "generated_tokens": 2046,
+        "grading": {
+          "status": "graded",
+          "answer": "-4",
+          "source": "boxed",
+          "candidates": [
+            "-4"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 95,
+        "unique_id": "test/precalculus/34.json",
+        "seed": 137,
+        "prompt_tokens": 109,
+        "stop_reason": "eos",
+        "generated_tokens": 1805,
+        "grading": {
+          "status": "graded",
+          "answer": "-4",
+          "source": "boxed",
+          "candidates": [
+            "-4"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 126.23283494194038,
+        "peak_allocated_mib": 8248.1396484375,
+        "eviction_rounds": 4.0,
+        "fit_count": 1152,
+        "accepted": 1010,
+        "future_mse": {
+          "before": 4.473494604203173e-05,
+          "after": 3.987276321500607e-05
+        }
+      }
+    },
+    "96": {
+      "obcache": {
+        "task": 96,
+        "unique_id": "test/intermediate_algebra/662.json",
+        "seed": 138,
+        "prompt_tokens": 138,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 96,
+        "unique_id": "test/intermediate_algebra/662.json",
+        "seed": 138,
+        "prompt_tokens": 138,
+        "stop_reason": "length",
+        "generated_tokens": 16384,
+        "grading": {
+          "status": "needs_review",
+          "answer": null,
+          "source": "final_line",
+          "candidates": [],
+          "correct": null,
+          "reasons": [
+            "no_explicit_final_answer",
+            "generation_limit_reached"
+          ]
+        },
+        "truncated": true,
+        "seconds": 1189.900219081901,
+        "peak_allocated_mib": 8269.35595703125,
+        "eviction_rounds": 60.0,
+        "fit_count": 17280,
+        "accepted": 14099,
+        "future_mse": {
+          "before": 4.6605140304741876e-05,
+          "after": 4.7820389434319014e-05
+        }
+      }
+    },
+    "97": {
+      "obcache": {
+        "task": 97,
+        "unique_id": "test/prealgebra/105.json",
+        "seed": 139,
+        "prompt_tokens": 75,
+        "stop_reason": "eos",
+        "generated_tokens": 1880,
+        "grading": {
+          "status": "graded",
+          "answer": "East",
+          "source": "boxed",
+          "candidates": [
+            "East"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 97,
+        "unique_id": "test/prealgebra/105.json",
+        "seed": 139,
+        "prompt_tokens": 75,
+        "stop_reason": "eos",
+        "generated_tokens": 3202,
+        "grading": {
+          "status": "graded",
+          "answer": "east",
+          "source": "boxed",
+          "candidates": [
+            "east"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 237.56075368705206,
+        "peak_allocated_mib": 8222.86181640625,
+        "eviction_rounds": 9.0,
+        "fit_count": 2592,
+        "accepted": 1935,
+        "future_mse": {
+          "before": 7.814025088475283e-05,
+          "after": 7.53640895053547e-05
+        }
+      }
+    },
+    "98": {
+      "obcache": {
+        "task": 98,
+        "unique_id": "test/prealgebra/1924.json",
+        "seed": 140,
+        "prompt_tokens": 48,
+        "stop_reason": "eos",
+        "generated_tokens": 1302,
+        "grading": {
+          "status": "graded",
+          "answer": "2k + 2",
+          "source": "boxed",
+          "candidates": [
+            "2k + 2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 98,
+        "unique_id": "test/prealgebra/1924.json",
+        "seed": 140,
+        "prompt_tokens": 48,
+        "stop_reason": "eos",
+        "generated_tokens": 1221,
+        "grading": {
+          "status": "graded",
+          "answer": "2k + 2",
+          "source": "boxed",
+          "candidates": [
+            "2k + 2"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 87.5722527669277,
+        "peak_allocated_mib": 8209.1787109375,
+        "eviction_rounds": 1.0,
+        "fit_count": 288,
+        "accepted": 246,
+        "future_mse": {
+          "before": 0.0001517552094212091,
+          "after": 0.0001431737170539312
+        }
+      }
+    },
+    "99": {
+      "obcache": {
+        "task": 99,
+        "unique_id": "test/precalculus/1300.json",
+        "seed": 141,
+        "prompt_tokens": 126,
+        "stop_reason": "eos",
+        "generated_tokens": 8331,
+        "grading": {
+          "status": "graded",
+          "answer": "\\begin{pmatrix} -\\dfrac{1}{3} \\\\ \\dfrac{2}{3} \\\\ \\dfrac{5}{3} \\end{pmatrix}",
+          "source": "boxed",
+          "candidates": [
+            "\\begin{pmatrix} -\\dfrac{1}{3} \\\\ \\dfrac{2}{3} \\\\ \\dfrac{5}{3} \\end{pmatrix}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "cache_check_passed": true
+      },
+      "beacon_validated": {
+        "task": 99,
+        "unique_id": "test/precalculus/1300.json",
+        "seed": 141,
+        "prompt_tokens": 126,
+        "stop_reason": "eos",
+        "generated_tokens": 3344,
+        "grading": {
+          "status": "graded",
+          "answer": "\\begin{pmatrix} -\\dfrac{1}{3} \\\\ \\dfrac{2}{3} \\\\ \\dfrac{5}{3} \\end{pmatrix}",
+          "source": "boxed",
+          "candidates": [
+            "\\begin{pmatrix} -\\dfrac{1}{3} \\\\ \\dfrac{2}{3} \\\\ \\dfrac{5}{3} \\end{pmatrix}"
+          ],
+          "correct": true,
+          "reasons": []
+        },
+        "truncated": false,
+        "seconds": 243.7760445519816,
+        "peak_allocated_mib": 8257.26171875,
+        "eviction_rounds": 10.0,
+        "fit_count": 2880,
+        "accepted": 2191,
+        "future_mse": {
+          "before": 4.9811405226820837e-05,
+          "after": 5.206876062092568e-05
+        }
+      }
+    }
+  }
+}
