@@ -19,6 +19,7 @@ comes from the method's own sampled run. It is a per-problem association, not a 
 """
 import argparse
 import json
+import sys
 from pathlib import Path
 
 import matplotlib
@@ -26,6 +27,13 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts.compare_baselines import outcome as team_outcome  # noqa: E402  (stdlib-only module)
+
+# Team outcomes (compare_baselines.OUTCOMES, incl. D's manual decisions) -> analysis groups.
+GROUP = {"correct": "correct", "wrong_answer": "wrong", "truncated_no_answer": "truncated",
+         "truncated_other": "truncated", "no_answer": "other", "other_review": "other"}
 
 # Reference categorical palette (dataviz skill), fixed order: slot 1 obcache, slot 2 compensation, then C's methods.
 COLORS = {"obcache": "#257de0", "beacon_validated": "#f47230", "recent": "#00b894", "beacon_always": "#6a4ce2"}
@@ -69,25 +77,27 @@ def auc(high, low):
 
 
 def load_accuracy(specs):
-    """name=path[,path...] -> {name: {row: outcome}}; outcome in correct / wrong / truncated / pending."""
+    """name=path[,path...] -> {name: {row: group}}; group in correct / wrong / truncated / other.
+
+    Outcomes use the team rule (scripts/compare_baselines.outcome), so D's manual decisions in
+    results/manual_reviews.json apply; they are matched by result directory name, so pass records.jsonl
+    inside its original result directory. Only records whose method matches the variant
+    (obcache_b512 -> obcache) are used, so files holding several methods can be passed as they are.
+    """
     out = {}
     for spec in specs or []:
         name, paths = spec.split("=", 1)
+        method = name.rsplit("_b", 1)[0]
         rows = {}
         for p in paths.split(","):
             for line in Path(p).read_text(encoding="utf-8").splitlines():
                 if not line.strip():
                     continue
                 r = json.loads(line)
-                g = r["grading"]
-                if g.get("status") != "graded":
-                    o = "pending"
-                elif g.get("correct"):
-                    o = "correct"
-                elif r.get("truncated"):
-                    o = "truncated"
-                else:
-                    o = "wrong"
+                if r["method"] != method:
+                    continue
+                r["_source"] = Path(p).parent.name
+                o = GROUP[team_outcome(r)]
                 if r["task"] in rows:
                     raise ValueError(f"{name}: row {r['task']} appears twice")
                 rows[r["task"]] = o
@@ -133,8 +143,11 @@ def main():
             if full_rounds:
                 per_row_phase.append(win[:full_rounds * period].reshape(full_rounds, period).mean(0))
         a = np.array(per_row_round)
+        complete = a[~np.isnan(a).any(1)]  # rows long enough to cover every round: same rows in every round
         result["by_round"][name] = dict(period=period, mean=np.nanmean(a, 0).tolist(),
-                                        rows=np.sum(~np.isnan(a), 0).tolist())
+                                        rows=np.sum(~np.isnan(a), 0).tolist(),
+                                        mean_complete_rows=complete.mean(0).tolist() if len(complete) else None,
+                                        complete_rows=int(len(complete)))
         result["within_round"][name] = dict(period=period, mean=np.mean(per_row_phase, 0).tolist(), rows=len(per_row_phase))
 
     fig, axes = plt.subplots(1, len(budgets), figsize=(5.2 * len(budgets), 3.6), squeeze=False)
@@ -143,17 +156,21 @@ def main():
             m = meta[name]
             if m["decode_max"] != b:
                 continue
-            y = result["by_round"][name]["mean"]
+            br = result["by_round"][name]
+            # Plot only rows covering every round, so each point averages the same problems.
+            y = br["mean_complete_rows"] if br["complete_rows"] >= 5 else br["mean"]
             ax.plot(range(1, len(y) + 1), y, color=COLORS.get(m["method"], TEXT2), linewidth=2, marker="o", markersize=4,
                     label=LABELS.get(m["method"], m["method"]))
         period = periods[b]
-        ax.set_title(f"budget {b}→{b - period} (evicts every {period} steps)", fontsize=10)
+        n_complete = min(result["by_round"][n]["complete_rows"] for n in names if meta[n]["decode_max"] == b)
+        ax.set_title(f"budget {b}→{b - period}, evicts every {period} steps\n"
+                     f"({n_complete if n_complete >= 5 else 'all'} problems that cover every round)", fontsize=10)
         ax.set_xlabel("eviction round after the first eviction")
         ax.set_ylabel("mean KL(Full ‖ method), nats")
         ax.set_ylim(bottom=0)
         style(ax)
     axes[0][0].legend(frameon=False, fontsize=8, labelcolor=TEXT)
-    fig.suptitle(f"Next-token KL by eviction round ({len(records)} problems, problem-weighted)", fontsize=11, color=TEXT)
+    fig.suptitle("Next-token KL by eviction round (problem-weighted)", fontsize=11, color=TEXT)
     fig.tight_layout()
     fig.savefig(out / "fig_kl_by_round.png", dpi=200)
     plt.close(fig)
@@ -225,8 +242,8 @@ def main():
         acc = accuracy[n]
         rows = [r for r in records if r["task"] in acc and r["variants"][n]["window_steps"] > 0]
         groups = {o: [r["variants"][n]["mean_kl"] for r in rows if acc[r["task"]] == o]
-                  for o in ["correct", "wrong", "truncated", "pending"]}
-        not_correct = groups["wrong"] + groups["truncated"] + groups["pending"]
+                  for o in ["correct", "wrong", "truncated", "other"]}
+        not_correct = groups["wrong"] + groups["truncated"] + groups["other"]
         a = auc(not_correct, groups["correct"])
         ci = None
         if a is not None:
@@ -254,7 +271,7 @@ def main():
                 x = i + (j - 0.5) * 0.36 + rng.uniform(-0.08, 0.08, len(y))
                 color = COLORS.get(meta[n]["method"], TEXT2)
                 ax.scatter(x, y, s=22, facecolor=color if ok else "white", edgecolor=color, linewidth=1.2, alpha=0.8,
-                           label=("correct" if ok else "not correct (wrong / truncated / pending)") if i == 0 else None)
+                           label=("correct" if ok else "not correct (wrong / truncated / under review)") if i == 0 else None)
                 if y:
                     ax.plot([i + (j - 0.5) * 0.36 - 0.12, i + (j - 0.5) * 0.36 + 0.12], [np.mean(y)] * 2, color=TEXT, linewidth=2)
             o = result["outcome"][n]
@@ -291,21 +308,28 @@ def main():
             kl, nl = e["mean_kl"], e["mean_delta_nll"]
             lines.append(f"| {k} | {kl['mean_diff']:+.5f} | {fmt_ci(kl['ci95'])} | {kl['relative']:+.1%} | {kl['lower']} / {kl['higher']} | "
                          f"{nl['mean_diff']:+.5f} | {fmt_ci(nl['ci95'])} |")
-    lines += ["", "## KL per eviction round", "", "Mean KL in round k (k = 1 is the first eviction period).", ""]
+    lines += ["", "## KL per eviction round", "",
+              "Mean KL in round k (k = 1 is the first eviction period). 'complete' uses only problems long enough to "
+              "cover every round (the figure); 'all' uses every problem that reaches round k, so later rounds average "
+              "fewer, longer problems.", ""]
     for n in names:
         b = result["by_round"][n]
-        lines.append(f"- {n} (period {b['period']}): " + ", ".join(f"{x:.4f}" for x in b["mean"]))
+        if b["mean_complete_rows"]:
+            lines.append(f"- {n} (period {b['period']}), complete ({b['complete_rows']} problems): "
+                         + ", ".join(f"{x:.4f}" for x in b["mean_complete_rows"]))
+        lines.append(f"- {n} (period {b['period']}), all (problems per round {b['rows']}): "
+                     + ", ".join(f"{x:.4f}" for x in b["mean"]))
     if result["outcome"]:
         lines += ["", "## KL vs the method's own outcome", "",
                   "Association only: KL is measured on Full's trajectory, the outcome comes from the method's own sampled run.", "",
-                  "| variant | rows | correct: n, mean KL | wrong | truncated | pending | AUC (not correct has higher KL) | 95% CI |",
+                  "| variant | rows | correct: n, mean KL | wrong | truncated | under review | AUC (not correct has higher KL) | 95% CI |",
                   "|---|---:|---|---|---|---|---:|---|"]
         for n, o in result["outcome"].items():
             g = o["groups"]
             fmt = lambda x: f"{x['n']}, {x['mean_kl']:.4f}" if x["n"] else "0"  # noqa: E731
             a = o["auc_not_correct_higher_kl"]
             lines.append(f"| {n} | {o['rows']} | {fmt(g['correct'])} | {fmt(g['wrong'])} | {fmt(g['truncated'])} | "
-                         f"{fmt(g['pending'])} | {'' if a is None else f'{a:.2f}'} | {fmt_ci(o['auc_ci95'], 2)} |")
+                         f"{fmt(g['other'])} | {'' if a is None else f'{a:.2f}'} | {fmt_ci(o['auc_ci95'], 2)} |")
     (out / "analysis.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
     print("figures:", sorted(p.name for p in out.glob("*.png")))

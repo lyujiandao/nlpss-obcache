@@ -1,0 +1,199 @@
+ga130
+job 2740675
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-63deaaeb-0851-3f28-8f3e-84d8758351ba)
+  MIG 3g.40gb     Device  0: (UUID: MIG-1ee387bd-c67f-57b2-9d4f-54c755183222)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-f6359fbc-a5fa-57a1-56b8-a67654a36ccc)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-b96a14d3-879d-920e-274f-84c29a2565bf)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5afedeaa-7a5c-b949-f5b2-aa9c37fbd107)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-512bad90-f2e7-fd5e-8536-4d3626a4c7e0)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-1b61a1f8-a51d-0d2c-48ae-c67b3bdc96d4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-7b521d21-3596-b589-6c1a-9fefc265c3f7)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-10a0fcce-8f26-fb74-7304-d14e1d3de512)
+10 checks passed
+model snapshot: /weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+resuming: 20 rows already present
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:30,  4.37it/s]Loading weights:  12%|█▏        | 48/398 [00:00<00:01, 181.69it/s]Loading weights:  19%|█▉        | 76/398 [00:00<00:01, 187.71it/s]Loading weights:  25%|██▌       | 100/398 [00:00<00:01, 186.90it/s]Loading weights:  31%|███       | 122/398 [00:00<00:01, 178.22it/s]Loading weights:  36%|███▌      | 143/398 [00:00<00:01, 183.59it/s]Loading weights:  41%|████      | 163/398 [00:00<00:01, 187.05it/s]Loading weights:  46%|████▌     | 183/398 [00:01<00:01, 184.64it/s]Loading weights:  51%|█████     | 203/398 [00:01<00:01, 175.20it/s]Loading weights:  56%|█████▋    | 224/398 [00:01<00:01, 173.64it/s]Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 181.46it/s]Loading weights:  66%|██████▋   | 264/398 [00:01<00:00, 179.18it/s]Loading weights:  71%|███████   | 283/398 [00:01<00:00, 174.71it/s]Loading weights:  76%|███████▌  | 301/398 [00:01<00:00, 146.72it/s]Loading weights:  80%|███████▉  | 317/398 [00:01<00:00, 140.73it/s]Loading weights:  83%|████████▎ | 332/398 [00:02<00:00, 137.22it/s]Loading weights:  87%|████████▋ | 347/398 [00:02<00:00, 83.91it/s] Loading weights:  91%|█████████ | 363/398 [00:02<00:00, 94.12it/s]Loading weights:  95%|█████████▍| 378/398 [00:02<00:00, 97.41it/s]Loading weights:  98%|█████████▊| 390/398 [00:02<00:00, 99.84it/s]Loading weights: 100%|██████████| 398/398 [00:02<00:00, 142.30it/s]
+62 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.08487,57ms beacon_validated_b512:kl=0.08647,59ms obcache_b1024:kl=0.07946,57ms beacon_validated_b1024:kl=0.08051,58ms 822s
+65 steps 1493 ref_exact True checks True full=35ms obcache_b512:kl=0.04665,57ms beacon_validated_b512:kl=0.04908,59ms obcache_b1024:kl=0.005756,56ms beacon_validated_b1024:kl=0.005766,57ms 396s
+66 steps 1846 ref_exact True checks True full=35ms obcache_b512:kl=0.05292,57ms beacon_validated_b512:kl=0.05455,59ms obcache_b1024:kl=0.01076,56ms beacon_validated_b1024:kl=0.01064,57ms 491s
+68 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.09561,57ms beacon_validated_b512:kl=0.09512,59ms obcache_b1024:kl=0.04717,57ms beacon_validated_b1024:kl=0.04478,58ms 819s
+70 steps 2017 ref_exact True checks True full=35ms obcache_b512:kl=0.07986,57ms beacon_validated_b512:kl=0.08113,59ms obcache_b1024:kl=0.01245,57ms beacon_validated_b1024:kl=0.01221,58ms 540s
+75 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.1449,57ms beacon_validated_b512:kl=0.1512,59ms obcache_b1024:kl=0.05734,56ms beacon_validated_b1024:kl=0.05769,58ms 819s
+82 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.05624,56ms beacon_validated_b512:kl=0.0526,58ms obcache_b1024:kl=0.01173,56ms beacon_validated_b1024:kl=0.01093,57ms 808s
+85 steps 1464 ref_exact True checks True full=34ms obcache_b512:kl=0.06147,55ms beacon_validated_b512:kl=0.06162,57ms obcache_b1024:kl=0.009888,55ms beacon_validated_b1024:kl=0.009485,56ms 380s
+90 steps 1307 ref_exact True checks True full=35ms obcache_b512:kl=0.02355,56ms beacon_validated_b512:kl=0.02366,58ms obcache_b1024:kl=0.0004623,56ms beacon_validated_b1024:kl=0.0005126,57ms 344s
+91 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.1855,56ms beacon_validated_b512:kl=0.1853,59ms obcache_b1024:kl=0.1006,56ms beacon_validated_b1024:kl=0.1007,57ms 810s
+95 steps 2329 ref_exact True checks True full=35ms obcache_b512:kl=0.06677,56ms beacon_validated_b512:kl=0.06934,58ms obcache_b1024:kl=0.01146,56ms beacon_validated_b1024:kl=0.01211,57ms 612s
+96 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.08818,56ms beacon_validated_b512:kl=0.08906,59ms obcache_b1024:kl=0.01199,56ms beacon_validated_b1024:kl=0.01188,57ms 810s
+{
+  "rows": 32,
+  "reference_exact": 32,
+  "all_checks_passed": 32,
+  "variants": {
+    "obcache_b512": {
+      "rows": 32,
+      "window_steps": 55145,
+      "mean_kl": {
+        "mean": 0.08864767639897764,
+        "median": 0.08236641064286232,
+        "ci95": [
+          0.07359553763672011,
+          0.10462170717364642
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.08929578255629167,
+        "median": 0.07627501711249352,
+        "ci95": [
+          0.07375844705966302,
+          0.1061308661533985
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.9449236644072304,
+        "median": 0.9495149349738023,
+        "ci95": [
+          0.9373015338522485,
+          0.951709161252034
+        ]
+      },
+      "ms_per_step": 56.80702037953718
+    },
+    "beacon_validated_b512": {
+      "rows": 32,
+      "window_steps": 55145,
+      "mean_kl": {
+        "mean": 0.08999089885037392,
+        "median": 0.08379964530467987,
+        "ci95": [
+          0.07476510599954053,
+          0.10620897481276188
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.0886469726683572,
+        "median": 0.07619677856564522,
+        "ci95": [
+          0.07305090514710173,
+          0.10550784046354238
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.9448221587346293,
+        "median": 0.947509765625,
+        "ci95": [
+          0.9373517932417067,
+          0.9515224270866659
+        ]
+      },
+      "ms_per_step": 59.171802850200294
+    },
+    "obcache_b1024": {
+      "rows": 32,
+      "window_steps": 47159,
+      "mean_kl": {
+        "mean": 0.029216938146419125,
+        "median": 0.019750949926674366,
+        "ci95": [
+          0.021136548135564225,
+          0.03808221454437444
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.027921835117695082,
+        "median": 0.021572204306721687,
+        "ci95": [
+          0.020148039838989006,
+          0.03626233712719226
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.9695289390030675,
+        "median": 0.9741151815372855,
+        "ci95": [
+          0.9628447350855289,
+          0.9754745098042952
+        ]
+      },
+      "ms_per_step": 56.632356821569815
+    },
+    "beacon_validated_b1024": {
+      "rows": 32,
+      "window_steps": 47159,
+      "mean_kl": {
+        "mean": 0.029334990200368338,
+        "median": 0.019194592721760273,
+        "ci95": [
+          0.02112254593580474,
+          0.03838552967931718
+        ]
+      },
+      "mean_delta_nll": {
+        "mean": 0.02669809016288127,
+        "median": 0.01837162673473358,
+        "ci95": [
+          0.01900957757385413,
+          0.035057630841583885
+        ]
+      },
+      "top1_agree": {
+        "mean": 0.969775861788009,
+        "median": 0.9740536608765302,
+        "ci95": [
+          0.9633076958850659,
+          0.9756748050289057
+        ]
+      },
+      "ms_per_step": 57.60079929108391
+    }
+  },
+  "paired": {
+    "beacon_validated_b512 - obcache_b512": {
+      "mean_kl": {
+        "mean_diff": 0.0013432224513962865,
+        "ci95": [
+          0.0005385745302191935,
+          0.0021403827078756875
+        ],
+        "rows_lower": 7,
+        "rows_higher": 25,
+        "relative_change": 0.015152370665090231
+      },
+      "mean_delta_nll": {
+        "mean_diff": -0.0006488098879344761,
+        "ci95": [
+          -0.001596110823447816,
+          0.00030351903260452664
+        ],
+        "rows_lower": 15,
+        "rows_higher": 17,
+        "relative_change": null
+      },
+      "ms_per_step_overhead_vs_obcache": 2.3647824706631217
+    },
+    "beacon_validated_b1024 - obcache_b1024": {
+      "mean_kl": {
+        "mean_diff": 0.00011805205394921359,
+        "ci95": [
+          -0.00036422807684175493,
+          0.0006435204838908247
+        ],
+        "rows_lower": 14,
+        "rows_higher": 18,
+        "relative_change": 0.004040534752738356
+      },
+      "mean_delta_nll": {
+        "mean_diff": -0.0012237449548138102,
+        "ci95": [
+          -0.001770604536159226,
+          -0.0006311146227290011
+        ],
+        "rows_lower": 27,
+        "rows_higher": 5,
+        "relative_change": null
+      },
+      "ms_per_step_overhead_vs_obcache": 0.9684424695140919
+    }
+  },
+  "full_ms_per_step": 35.269816149361546
+}

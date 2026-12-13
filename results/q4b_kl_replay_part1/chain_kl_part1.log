@@ -1,0 +1,11 @@
+2026-12-12 15:25:35 chain started: results/q4b_kl_replay_part1, 32 rows
+2026-12-12 15:25:35 sbatch: [BILLING] loaded!
+[BILLING] Re-emitting cost at job start!
+Submitted batch job 2737903
+2026-12-12 19:31:12 job 2737903 ended: TIMEOUT; records 20/32, checks_passed 20
+2026-12-12 19:31:12 resuming
+2026-12-12 19:31:12 sbatch: [BILLING] loaded!
+[BILLING] Re-emitting cost at job start!
+Submitted batch job 2740675
+2026-12-12 21:41:47 job 2740675 ended: COMPLETED; records 32/32, checks_passed 32
+2026-12-12 21:41:47 CHAIN_DONE

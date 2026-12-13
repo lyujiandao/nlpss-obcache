@@ -1,6 +1,6 @@
 # Baselines: Full KV Cache vs. OBCache Eviction on MATH-500 (draft)
 
-*Draft for the final report, written by A (model, baselines, interface); first written 2026-12-07, extended 2026-12-09. Every number below comes from committed records on `main` / `emily/a-baselines`; the Chinese handoff document `reports/A_baseline_接口说明.md` lists the sources. Sections 1–4 cover the three baselines on the 30-problem development set (rows 0–29). Section 2.1 extends Full and OBCache 1024→768 to rows 0–99. Every result uses one seed rule and is exploratory.*
+*Draft for the final report, written by A (model, baselines, interface); first written 2026-12-07, extended 2026-12-09 and 2026-12-13 (Section 6). Every number below comes from committed records on `main` / `emily/a-baselines`; the Chinese handoff document `reports/A_baseline_接口说明.md` lists the sources. Sections 1–4 cover the three baselines on the 30-problem development set (rows 0–29). Section 2.1 extends Full and OBCache 1024→768 to rows 0–99. Every result uses one seed rule and is exploratory.*
 
 ## 1. Experimental setup
 
@@ -154,3 +154,58 @@ All three methods are correct on 20 of the 30 problems. Table 2 lists the other 
 - **Budgets.** The two budgets are fixed token counts, chosen for convenience and not tuned. The final budget for the report is still to be agreed by the group.
 - **Scope of the implementation.** It supports batch size 1, Qwen3-style models, `DynamicCache` and token-by-token decoding only. It has been tested on one model and one benchmark.
 - **Pending review.** Full's row 25 is pending review by D. Until D decides, it counts as not correct, and Full's count on rows 0–29 may change from 24 to 25. On rows 0–99, four Full records (rows 25, 36, 80, 94) are pending.
+
+## 6. Information loss and cost: next-token KL under teacher forcing
+
+*Added 2026-12-13 in response to the proposal feedback, which asked for (i) an estimate of the information lost by eviction, for which a loss-based estimate is acceptable, and (ii) the cost of the method compared with eviction alone. The measurement is complete for 35 of 100 problems; the numbers in 6.3 are **interim** and will be replaced by the 100-problem results.*
+
+### 6.1 Method
+
+**Why a new measurement.** Accuracy within budget is a coarse, single-seed outcome: on 100 problems the paired accuracy differences between compensation and OBCache have intervals that include zero at both budgets. B's attention-output MSE is local: it says whether compensation restores one layer's attention output, not whether the model's prediction is restored. We therefore measure the effect of eviction on the model's **output distribution**.
+
+**Teacher forcing on Full's own trajectory.** For each problem we take the text Full generated in its sampled run (seed 42 + row), re-tokenize it, and feed it one token at a time to Full and to each compressed variant. Each variant has its own cache and its own `BeaconOBCachePress`, so eviction and compensation run through exactly the code used for generation. All variants therefore condition on the **same token prefix**, nothing is sampled, and the measurement is deterministic.
+
+**Metrics.** At every decoding step we compare full-vocabulary next-token distributions, that is, the softmax of the raw logits at T = 1, before top-k / top-p / min-p filtering:
+- **KL(P_Full ‖ P_method)** (primary, fixed before the full run). It is the expected extra log-loss, in nats per token, of predicting Full's next token from the compressed cache instead of the full cache. It is the information about the next token that the compressed cache no longer supplies, measured against the model's own full-cache prediction.
+- **NLL increase** (secondary). The negative log-likelihood of the token Full actually generated, under the method, minus the same quantity under Full. This is the "loss increase" estimate the feedback mentions. It uses one sampled token per step, so it is noisier than KL.
+- **Top-1 agreement** with Full's most likely next token.
+
+**Window and averaging.** A variant's cache equals Full's cache until its first eviction, which happens after step `decode_max`. We evaluate the 2048 steps after that point, which covers 16 eviction rounds at 512→384 and 8 at 1024→768. Each problem is replayed for at most 3072 steps, and shorter problems contribute the steps they have. Every statistic is averaged within a problem first, then across problems. Paired differences between methods use a bootstrap over problems (10,000 resamples).
+
+**Checks, per problem.**
+- **The replayed tokens are the generated tokens.** During the Full pass the original sampler is re-run with the original seed at every step. On the original hardware every re-sampled token must equal the re-tokenized reference token. On the 35 problems so far, all 3073 checked tokens per problem match, so the replay is equivalent to a full re-run and re-tokenization introduced no error. A group member who replayed one problem on different hardware found 3 of 3073 tokens differ, starting at step 567, which is expected from floating-point differences between GPUs. The fed tokens are still the reference tokens, so KL remains well defined. Only timings from different hardware are not comparable.
+- **KL is exactly zero before the first eviction** for every variant.
+- **Eviction rounds and cache lengths** pass the same checks as the generation runs.
+
+**Variants.** Full, `obcache` and `beacon_validated` (B's compensation with held-out validation; team settings: 16 beacon + 16 recent queries, ridge 0.01, at most 8 values updated per KV head), each at 512→384 and 1024→768.
+
+### 6.2 What the timing measures
+
+Each forward pass, including the press hook (scoring, eviction, value fitting), is timed separately with CUDA synchronization. All variants process **the same tokens**, so differences in time per step are the overhead of the method itself and are not caused by different output lengths, unlike the end-to-end times in Section 4. Shadow-cache diagnostics are off, since they never change the cache. The same implementation caveats as Section 4 apply: OBCache's cost over Full here comes from the unoptimized Python hook (query recomputation, beacon-pool maintenance, hashing), not from eviction as such. Memory cannot be separated per method in this replay, because all five caches share one process. Per-method memory comes from the end-to-end runs: Section 4 for OBCache, and B's report gives +296 MiB peak allocated for compensation over OBCache on the same GPU.
+
+### 6.3 Interim results (35 of 100 problems: rows 33, 67, 89 and the 32-row share `part1`)
+
+**Table 3 (interim).** Window means over problems, with 95% bootstrap intervals over problems.
+
+| Variant | KL (nats/token) | NLL increase | Top-1 agreement | ms per step |
+|---|---|---|---|---|
+| Full | 0 | 0 | 1 | 35.2 |
+| OBCache 512→384 | 0.091 [0.077, 0.106] | 0.092 [0.077, 0.108] | 0.944 | 56.8 |
+| + compensation 512→384 | 0.092 [0.078, 0.107] | 0.091 [0.076, 0.107] | 0.944 | 59.1 |
+| OBCache 1024→768 | 0.032 [0.024, 0.041] | 0.032 [0.023, 0.041] | 0.968 | 56.6 |
+| + compensation 1024→768 | 0.032 [0.024, 0.042] | 0.030 [0.022, 0.040] | 0.969 | 57.6 |
+
+Interim observations, to be checked on 100 problems:
+- **Information loss accumulates.** On the problems long enough to cover every round (21 at 512→384, 19 at 1024→768), OBCache's mean KL rises from about 0.008 nats in the first eviction round to about 0.17 at 512→384 and 0.06–0.08 at 1024→768. The larger budget loses roughly a third as much.
+- **Compensation does not move the output distribution closer to Full.**
+  - At 512→384, KL is slightly *higher* with compensation: +0.0014 nats (+1.5%), 95% interval [+0.0006, +0.0022], higher on 27 of 35 problems.
+  - At 1024→768 the difference is +0.0001 [−0.0003, +0.0006].
+  - The NLL of Full's actual tokens moves slightly the other way: −0.0007 [−0.0017, +0.0003] at 512→384 and −0.0012 [−0.0018, −0.0007] at 1024→768.
+  - All these changes are below 4% of the loss caused by eviction itself (0.3–3.9% of the corresponding OBCache value).
+  - This matches B's end-to-end picture: local attention MSE falls by 1–4%, while accuracy and the model's predictions barely change.
+- **Cost.** Compensation adds 2.3 ms per step (+4%) over OBCache at 512→384 and 1.0 ms (+2%) at 1024→768. That is a small cost for a small, mixed effect.
+- **KL vs end-to-end outcome.**
+  - The problems a method failed in its own run do *not* have higher KL on Full's trajectory: AUC 0.35–0.39, with intervals that include 0.5 and only 5–6 failures per variant.
+  - KL and outcome come from different trajectories, and both depend on problem difficulty and length, so we do not interpret this association yet.
+
+**Reproducing.** Scripts: `scripts/run_kl_replay.py` (replay), `scripts/merge_kl_replay.py` (checks and merging of row shares), `scripts/analyze_kl_replay.py` (figures and tables). Commands are in Section 5.6 of the handoff document. Raw shares: `results/q4b_kl_replay_pilot/` and `results/q4b_kl_replay_part1/`.

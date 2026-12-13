@@ -7,7 +7,7 @@
 - **所有人**：按第 1.3 节取 `emily/a-baselines` 分支，在**自己的** Skipjack 账号上按第 3.1 节装环境、下载模型。每人同一时间只能提交 1 个 Slurm 任务。
 - **B、C**：A 的三组 baseline 已全部完成，现在就可以开始。**建议**先在 512→384 预算下完成核心补偿比较（1024→768 作为较宽松预算的参考；正式预算方案待组内确认）。**建议**分工：B 跑 `beacon_validated`，C 跑 `recent` 和 `beacon_always`。先在第 0、3 行上做小检查（第 3.3 节），测清楚补偿方法在 GPU 上的速度和接受率，再跑完整开发集（第 3.4 节）。改代码前先看第 4 节：两人会改同一个文件。
 - **D**：负责第 25 行的评分复核（`reports/D_评分复核_row25.md`）和所有结果的统一评分；用 `scripts/check_run.py` 核对结果目录（第 5.2 节），开始搭报告框架。
-- **A**：三组采样 baseline（Full、OBCache 512→384、OBCache 1024→768）已完成并核实，来源和配置见第 5.1 节，结果见第 5.4 节和 `results/q4b_dev_sample_compare.md`。接下来支持 B/C 跑通、维护 runner、写报告的模型与 baseline 部分。针对 proposal 反馈（信息损失和成本）新增了 next-token KL 重放，目前完成 3 题试跑，见第 5.6 节。
+- **A**：三组采样 baseline（Full、OBCache 512→384、OBCache 1024→768）已完成并核实，来源和配置见第 5.1 节，结果见第 5.4 节和 `results/q4b_dev_sample_compare.md`。接下来支持 B/C 跑通、维护 runner、写报告的模型与 baseline 部分。针对 proposal 反馈（信息损失和成本）新增了 next-token KL 重放：试跑 3 题和 part1 共 32 题已完成，part2、part3 由其他组员在跑，见第 5.6 节。英文初稿第 6 节写了方法、计时口径和 35 题的中期结果。
 
 ---
 
@@ -499,13 +499,18 @@ python scripts/compare_baselines.py results/q4b_sample_r000-099_full_b1024_compa
 
 - OBCache 每步比 Full 慢，是因为 Python hook 实现没有优化（第 5.5 节），不是删减本身的开销。报告时要连同显存节省一起说明。
 
+**中期结果（35 题 = 试跑 3 题 + part1 32 题，2026-12-13）**：数字和解释见英文初稿第 6.3 节，100 题跑完后会替换。要点：
+- 删减造成的 KL 随删减轮数累积，1024 档约为 512 档的三分之一。
+- 补偿没有让预测分布更接近 Full：512 档 KL 反而略高（+1.5%，区间不含 0），1024 档几乎不变。Full 实际 token 的 NLL 略降。所有变化都不到删减本身损失的 4%。
+- 补偿每步多花 2–4% 时间。
+
 **全量**：第 0–99 行按上面的设置约需 18.5 小时 GPU。试跑的 3 题沿用，剩下 97 题按每题实际重放步数平均分成三份，每份约 5.9 小时（每份 2 个 4 小时任务）。每个账号同时只能跑 1 个任务，所以三个人用各自的账号并行跑，大约 8 小时完成。
 
 | 份 | 谁跑 | 题数 | 行 |
 |---|---|---:|---|
-| part1 | A（2026-12-12 15:25 已开始，job 2737903 起） | 32 | 1,5,7,11,14,16,19,24,29,30,34,36,38,40,42,43,48,51,54,56,62,65,66,68,70,75,82,85,90,91,95,96 |
-| part2 | 待定 | 33 | 4,8,9,12,13,17,20,21,23,25,27,32,37,44,45,46,47,49,53,57,58,59,60,63,69,73,74,77,78,83,87,92,99 |
-| part3 | 待定 | 32 | 0,2,3,6,10,15,18,22,26,28,31,35,39,41,50,52,55,61,64,71,72,76,79,80,81,84,86,88,93,94,97,98 |
+| part1 | A，**已完成**（job 2737903 超时后由 2740675 续跑，12-12 21:41 结束；32 题检查全部通过，重放与原 token 全部一致） | 32 | 1,5,7,11,14,16,19,24,29,30,34,36,38,40,42,43,48,51,54,56,62,65,66,68,70,75,82,85,90,91,95,96 |
+| part2 | 其他组员，在跑（12-13） | 33 | 4,8,9,12,13,17,20,21,23,25,27,32,37,44,45,46,47,49,53,57,58,59,60,63,69,73,74,77,78,83,87,92,99 |
+| part3 | 其他组员，在跑（12-13） | 32 | 0,2,3,6,10,15,18,22,26,28,31,35,39,41,50,52,55,61,64,71,72,76,79,80,81,84,86,88,93,94,97,98 |
 
 跑 part2 或 part3 的人，在**自己的** Skipjack 账号上：
 1. 环境和模型按第 3.1 节准备好。
@@ -532,9 +537,17 @@ grep -E "^[0-9]+ steps" logs/kl-replay-*.out | tail   # 每跑完一题打印一
 ```bash
 python scripts/merge_kl_replay.py --shares results/q4b_kl_replay_pilot results/q4b_kl_replay_part1 \
   results/q4b_kl_replay_part2 results/q4b_kl_replay_part3 --expect-rows 0-99 --output results/q4b_kl_replay_r000-099
+# B 的准确率记录还在 B 的分支上；B 合并进 main 之前，先按原目录名取出（只读，不改 B 的文件）：
+for d in q4b_dev_sample_beacon_validated_b512_all30 q4b_sample_b512_extension_r030-099 q4b_sample_beacon_validated_b1024_all100; do
+  mkdir -p /tmp/bacc/$d && git show origin/b/value-compensation-results:results/$d/records.jsonl > /tmp/bacc/$d/records.jsonl; done
+B=/tmp/bacc   # B 合并进 main 后改成 B=results
 python scripts/analyze_kl_replay.py results/q4b_kl_replay_r000-099 --accuracy \
-  obcache_b1024=results/q4b_dev_sample_obcache_b1024_all30/records.jsonl,results/q4b_sample_obcache_b1024_r030-059/records.jsonl,results/q4b_sample_obcache_b1024_r060-099/records.jsonl
-  # 其余三组（obcache 512 的第 30–99 行、两种预算的 beacon_validated）的准确率记录在 B 的分支里，合并后再加
+  obcache_b1024=results/q4b_dev_sample_obcache_b1024_all30/records.jsonl,results/q4b_sample_obcache_b1024_r030-059/records.jsonl,results/q4b_sample_obcache_b1024_r060-099/records.jsonl \
+  obcache_b512=results/q4b_diag_level5_sample_full_obcache_b512/records.jsonl,results/q4b_dev_sample_obcache_b512_rest20/records.jsonl,$B/q4b_sample_b512_extension_r030-099/records.jsonl \
+  beacon_validated_b512=$B/q4b_dev_sample_beacon_validated_b512_all30/records.jsonl,$B/q4b_sample_b512_extension_r030-099/records.jsonl \
+  beacon_validated_b1024=$B/q4b_sample_beacon_validated_b1024_all100/records.jsonl
+# 答对与否按团队口径（scripts/compare_baselines.outcome，包括 D 在 results/manual_reviews.json 里的人工判定）；
+# 文件里混有多种方法时只取与该组同名的方法。人工判定按结果目录名匹配，所以要保留原目录名。
 ```
 
 合并脚本会检查：代码和设置一致、没有重复或缺题、每题的内置检查都通过。分析脚本只需要 numpy 和 matplotlib，不需要 GPU。它会输出四张图和 `analysis.md` 里对应的数字：
@@ -602,7 +615,7 @@ OUT=results/q4b_kl_replay_pilot ROWS=33,67,89 SMOKE=1 sbatch scripts/slurm_kl_re
 7. B、C 的 PR 什么时候开、由谁审（A 的部分已直接合并进 main）。
 8. 计时用的运行是否关闭 future diagnostics（`RUNNER_ARGS="--no-future-diagnostics"`）。如果关闭，下一个 query 上的误差就没有了，需要另跑一次。
 9. next-token KL 重放（第 5.6 节）：
-   - 第 0–99 行全量：A 已开始跑 part1；part2、part3 由谁来跑（第 5.6 节）；
+   - 第 0–99 行全量：part1 已完成（A），part2、part3 由其他组员在跑（第 5.6 节）；
    - 主指标定为 KL、NLL 增加作为辅助指标，要在看全量结果之前确认；
    - 要不要加 C 的 `recent`、`beacon_always`；
    - 要不要另算答案 token 的 NLL（需要重放到结尾，耗时明显增加）；

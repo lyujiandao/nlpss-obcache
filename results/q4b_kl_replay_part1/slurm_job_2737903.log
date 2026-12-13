@@ -1,0 +1,35 @@
+ga130
+job 2737903
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-63deaaeb-0851-3f28-8f3e-84d8758351ba)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-f6359fbc-a5fa-57a1-56b8-a67654a36ccc)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-b96a14d3-879d-920e-274f-84c29a2565bf)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-5afedeaa-7a5c-b949-f5b2-aa9c37fbd107)
+  MIG 3g.40gb     Device  0: (UUID: MIG-bc719a9d-7c49-5080-b525-ad4f129163e9)
+GPU 4: NVIDIA A100-SXM4-80GB (UUID: GPU-512bad90-f2e7-fd5e-8536-4d3626a4c7e0)
+GPU 5: NVIDIA A100-SXM4-80GB (UUID: GPU-1b61a1f8-a51d-0d2c-48ae-c67b3bdc96d4)
+GPU 6: NVIDIA A100-SXM4-80GB (UUID: GPU-7b521d21-3596-b589-6c1a-9fefc265c3f7)
+GPU 7: NVIDIA A100-SXM4-80GB (UUID: GPU-10a0fcce-8f26-fb74-7304-d14e1d3de512)
+10 checks passed
+model snapshot: /weka/home/jhu/ean6/.cache/huggingface/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<02:32,  2.61it/s]Loading weights:  15%|█▍        | 59/398 [00:00<00:02, 151.77it/s]Loading weights:  22%|██▏       | 88/398 [00:00<00:01, 171.54it/s]Loading weights:  29%|██▊       | 114/398 [00:00<00:01, 158.98it/s]Loading weights:  34%|███▍      | 135/398 [00:00<00:01, 164.14it/s]Loading weights:  39%|███▉      | 155/398 [00:01<00:01, 157.84it/s]Loading weights:  43%|████▎     | 173/398 [00:01<00:01, 159.78it/s]Loading weights:  48%|████▊     | 191/398 [00:01<00:01, 154.68it/s]Loading weights:  52%|█████▏    | 208/398 [00:01<00:01, 153.18it/s]Loading weights:  56%|█████▋    | 224/398 [00:01<00:01, 154.73it/s]Loading weights:  60%|██████    | 240/398 [00:01<00:01, 151.03it/s]Loading weights:  66%|██████▋   | 264/398 [00:01<00:00, 168.97it/s]Loading weights:  71%|███████   | 282/398 [00:01<00:00, 162.14it/s]Loading weights:  75%|███████▌  | 300/398 [00:01<00:00, 165.73it/s]Loading weights:  80%|███████▉  | 317/398 [00:02<00:00, 140.41it/s]Loading weights:  83%|████████▎ | 332/398 [00:02<00:00, 133.82it/s]Loading weights:  87%|████████▋ | 346/398 [00:02<00:00, 79.85it/s] Loading weights:  90%|████████▉ | 357/398 [00:02<00:00, 71.33it/s]Loading weights:  95%|█████████▍| 378/398 [00:03<00:00, 84.83it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 127.24it/s]
+1 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.135,57ms beacon_validated_b512:kl=0.1357,60ms obcache_b1024:kl=0.07912,57ms beacon_validated_b1024:kl=0.08239,58ms 825s
+5 steps 2608 ref_exact True checks True full=36ms obcache_b512:kl=0.1625,59ms beacon_validated_b512:kl=0.159,61ms obcache_b1024:kl=0.03842,58ms beacon_validated_b1024:kl=0.03944,59ms 719s
+7 steps 3072 ref_exact True checks True full=36ms obcache_b512:kl=0.1289,58ms beacon_validated_b512:kl=0.1304,60ms obcache_b1024:kl=0.04658,57ms beacon_validated_b1024:kl=0.04671,59ms 834s
+11 steps 3072 ref_exact True checks True full=36ms obcache_b512:kl=0.04383,57ms beacon_validated_b512:kl=0.0476,60ms obcache_b1024:kl=0.02701,57ms beacon_validated_b1024:kl=0.02359,58ms 830s
+14 steps 2182 ref_exact True checks True full=36ms obcache_b512:kl=0.05621,57ms beacon_validated_b512:kl=0.05656,60ms obcache_b1024:kl=0.017,57ms beacon_validated_b1024:kl=0.01653,58ms 589s
+16 steps 3072 ref_exact True checks True full=36ms obcache_b512:kl=0.1746,58ms beacon_validated_b512:kl=0.1803,61ms obcache_b1024:kl=0.05858,58ms beacon_validated_b1024:kl=0.06161,59ms 838s
+19 steps 3072 ref_exact True checks True full=36ms obcache_b512:kl=0.1278,57ms beacon_validated_b512:kl=0.1298,60ms obcache_b1024:kl=0.03051,57ms beacon_validated_b1024:kl=0.03057,58ms 829s
+24 steps 3072 ref_exact True checks True full=36ms obcache_b512:kl=0.08628,58ms beacon_validated_b512:kl=0.08784,60ms obcache_b1024:kl=0.03371,58ms beacon_validated_b1024:kl=0.0331,59ms 834s
+29 steps 2331 ref_exact True checks True full=35ms obcache_b512:kl=0.1052,57ms beacon_validated_b512:kl=0.1072,60ms obcache_b1024:kl=0.01589,57ms beacon_validated_b1024:kl=0.01687,58ms 627s
+30 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.09774,57ms beacon_validated_b512:kl=0.09778,59ms obcache_b1024:kl=0.0455,56ms beacon_validated_b1024:kl=0.04553,58ms 819s
+34 steps 2718 ref_exact True checks True full=35ms obcache_b512:kl=0.1675,57ms beacon_validated_b512:kl=0.1723,59ms obcache_b1024:kl=0.03348,57ms beacon_validated_b1024:kl=0.03338,58ms 726s
+36 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.1192,57ms beacon_validated_b512:kl=0.1177,59ms obcache_b1024:kl=0.0168,57ms beacon_validated_b1024:kl=0.0151,58ms 820s
+38 steps 1318 ref_exact True checks True full=35ms obcache_b512:kl=0.0314,57ms beacon_validated_b512:kl=0.03273,59ms obcache_b1024:kl=0.004434,57ms beacon_validated_b1024:kl=0.004425,57ms 351s
+40 steps 2555 ref_exact True checks True full=35ms obcache_b512:kl=0.1158,56ms beacon_validated_b512:kl=0.1224,59ms obcache_b1024:kl=0.04671,56ms beacon_validated_b1024:kl=0.04682,57ms 676s
+42 steps 1536 ref_exact True checks True full=36ms obcache_b512:kl=0.04991,57ms beacon_validated_b512:kl=0.04892,59ms obcache_b1024:kl=0.003561,57ms beacon_validated_b1024:kl=0.003584,58ms 413s
+43 steps 3072 ref_exact True checks True full=36ms obcache_b512:kl=0.05591,57ms beacon_validated_b512:kl=0.05717,59ms obcache_b1024:kl=0.0225,57ms beacon_validated_b1024:kl=0.02151,58ms 824s
+48 steps 1855 ref_exact True checks True full=35ms obcache_b512:kl=0.06389,57ms beacon_validated_b512:kl=0.06561,59ms obcache_b1024:kl=0.01353,57ms beacon_validated_b1024:kl=0.01372,58ms 496s
+51 steps 3072 ref_exact True checks True full=35ms obcache_b512:kl=0.04352,56ms beacon_validated_b512:kl=0.04616,59ms obcache_b1024:kl=0.03177,56ms beacon_validated_b1024:kl=0.0363,57ms 816s
+54 steps 1260 ref_exact True checks True full=35ms obcache_b512:kl=0.02994,56ms beacon_validated_b512:kl=0.03164,58ms obcache_b1024:kl=0.002012,56ms beacon_validated_b1024:kl=0.002018,56ms 332s
+56 steps 1956 ref_exact True checks True full=35ms obcache_b512:kl=0.05493,56ms beacon_validated_b512:kl=0.05365,59ms obcache_b1024:kl=0.008747,56ms beacon_validated_b1024:kl=0.008322,57ms 517s
+[2026-12-12T19:26:02.016] error: *** JOB 2737903 ON ga130 CANCELLED AT 2026-12-12T19:26:02 DUE TO TIME LIMIT ***
