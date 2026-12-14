@@ -1,0 +1,41 @@
+{
+  "rows": 32,
+  "checks_passed": true,
+  "source_hashes_unchanged": true,
+  "reference_not_exact_rows": [
+    0,
+    2,
+    3,
+    6,
+    10,
+    15,
+    18,
+    22,
+    26,
+    28,
+    31,
+    35,
+    39,
+    41,
+    50,
+    52,
+    55,
+    61,
+    64,
+    71,
+    72,
+    76,
+    79,
+    80,
+    81,
+    84,
+    88,
+    93,
+    94,
+    97,
+    98
+  ],
+  "reference_length_mismatch_rows": [
+    94
+  ]
+}
