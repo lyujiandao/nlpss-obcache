@@ -1,0 +1,6 @@
+results/*/records.jsonl
+results/*/screening.json
+results/*/launch_*.json
+results/smoke/
+results/.runner.lock
+provenance/existing/

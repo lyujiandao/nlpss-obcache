@@ -1,0 +1,34 @@
+[
+  {
+    "method": "recent",
+    "n": 70,
+    "correct": 55,
+    "wrong_answer": 1,
+    "truncated_no_answer": 13,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 1,
+    "accuracy_within_budget": 0.7857142857142857,
+    "mean_generated_tokens": 5913.7,
+    "cache_checks_passed": 70,
+    "layer_events": 107352,
+    "total_seconds": 8389.493799010525,
+    "peak_allocated_mib": 8166.01318359375
+  },
+  {
+    "method": "beacon_always",
+    "n": 70,
+    "correct": 51,
+    "wrong_answer": 2,
+    "truncated_no_answer": 17,
+    "no_answer": 0,
+    "truncated_other": 0,
+    "other_review": 0,
+    "accuracy_within_budget": 0.7285714285714285,
+    "mean_generated_tokens": 6333.471428571429,
+    "cache_checks_passed": 70,
+    "layer_events": 115560,
+    "total_seconds": 9224.50773907965,
+    "peak_allocated_mib": 8157.36865234375
+  }
+]

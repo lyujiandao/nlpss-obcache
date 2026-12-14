@@ -1,0 +1,227 @@
+{
+  "status": "complete_C_main",
+  "methods": {
+    "beacon_validated": {
+      "n": 30,
+      "outcomes": {
+        "correct": 22,
+        "truncated_no_answer": 8
+      },
+      "accuracy": 0.7333333333333333,
+      "generated_tokens": 224156,
+      "total_seconds": 14817.212453614222,
+      "peak_mib": 8153.6357421875,
+      "fitted": 473472,
+      "accepted": 389157,
+      "rejected": 84315,
+      "skipped": 0,
+      "acceptance": 0.8219218876723439,
+      "nonfinite_candidates": 0,
+      "next_events": 59184,
+      "validation_before_question_mean": 0.0016017072722182516,
+      "validation_final_question_mean": 0.0015751384300267317,
+      "validation_before_head_event_mean": 0.0014698658404944187,
+      "validation_final_head_event_mean": 0.001447626840933649,
+      "next_before_question_mean": 0.00011700760570505733,
+      "next_after_question_mean": 0.00011089107545167775,
+      "next_before_event_mean": 0.00013156579757227368,
+      "next_after_event_mean": 0.00012611504620620682,
+      "within_method_next_delta": {
+        "n": 30,
+        "mean": -6.116530253379579e-06,
+        "ci95": [
+          -8.316062324171504e-06,
+          -4.245704321905586e-06
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      }
+    },
+    "recent": {
+      "n": 30,
+      "outcomes": {
+        "correct": 22,
+        "truncated_no_answer": 8
+      },
+      "accuracy": 0.7333333333333333,
+      "generated_tokens": 207912,
+      "total_seconds": 4155.151768439449,
+      "peak_mib": 8162.9013671875,
+      "fitted": 436320,
+      "accepted": 411565,
+      "rejected": 24755,
+      "skipped": 0,
+      "acceptance": 0.9432641180784745,
+      "nonfinite_candidates": 0,
+      "next_events": 54540,
+      "validation_before_question_mean": 0.0003675575963048995,
+      "validation_final_question_mean": 0.00033097817293449843,
+      "validation_before_head_event_mean": 0.00043667675052393634,
+      "validation_final_head_event_mean": 0.0004032086089456688,
+      "next_before_question_mean": 0.00012889955748172048,
+      "next_after_question_mean": 0.0001193394652463824,
+      "next_before_event_mean": 0.00014251040764686057,
+      "next_after_event_mean": 0.00013644936944981579,
+      "within_method_next_delta": {
+        "n": 30,
+        "mean": -9.560092235338072e-06,
+        "ci95": [
+          -1.1929311517912456e-05,
+          -7.242888267554071e-06
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      }
+    },
+    "beacon_always": {
+      "n": 30,
+      "outcomes": {
+        "correct": 21,
+        "truncated_no_answer": 9
+      },
+      "accuracy": 0.7,
+      "generated_tokens": 217867,
+      "total_seconds": 4480.184304766357,
+      "peak_mib": 8155.5908203125,
+      "fitted": 458208,
+      "accepted": 458208,
+      "rejected": 0,
+      "skipped": 0,
+      "acceptance": 1.0,
+      "nonfinite_candidates": 0,
+      "next_events": 57276,
+      "validation_before_question_mean": 0.0016205040822083925,
+      "validation_final_question_mean": 0.0016174907281883675,
+      "validation_before_head_event_mean": 0.0014793620454259812,
+      "validation_final_head_event_mean": 0.0014757602496542075,
+      "next_before_question_mean": 0.00016424879121170784,
+      "next_after_question_mean": 0.00017554282858148377,
+      "next_before_event_mean": 0.00012077019684177125,
+      "next_after_event_mean": 0.00013161991917712444,
+      "within_method_next_delta": {
+        "n": 30,
+        "mean": 1.1294037369775948e-05,
+        "ci95": [
+          5.3256770947456344e-06,
+          1.7629533744713747e-05
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      }
+    }
+  },
+  "comparisons": {
+    "recent_minus_beacon_validated": {
+      "accuracy_delta": {
+        "n": 30,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      },
+      "next_error_delta": {
+        "n": 30,
+        "mean": 8.448389794704656e-06,
+        "ci95": [
+          -1.4785591773593092e-05,
+          3.424103655488701e-05
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      },
+      "next_compensation_gain_delta": {
+        "n": 30,
+        "mean": -3.443561981958492e-06,
+        "ci95": [
+          -5.546485799802662e-06,
+          -1.1929034186343861e-06
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      }
+    },
+    "beacon_always_minus_beacon_validated": {
+      "accuracy_delta": {
+        "n": 30,
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.16666666666666666,
+          0.06666666666666667
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      },
+      "next_error_delta": {
+        "n": 30,
+        "mean": 6.465175312980605e-05,
+        "ci95": [
+          1.3166300968221617e-05,
+          0.0001333695046850279
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      },
+      "next_compensation_gain_delta": {
+        "n": 30,
+        "mean": 1.7410567623155528e-05,
+        "ci95": [
+          1.2313604273496335e-05,
+          2.2940543736547033e-05
+        ],
+        "bootstrap_seed": 671,
+        "bootstrap_replicates": 10000
+      }
+    }
+  },
+  "reference": {
+    "commit": "488fd1af0cdfad4cfcc6e78fb8d925c1ed979019",
+    "source": "GitHub contents API at pinned commit",
+    "files": [
+      {
+        "file": "value_compensation_summary.json",
+        "repository_path": "results/part_b/value_compensation_summary.json",
+        "sha256": "60ae32598b0195106191e60f4be4fdf221c9fe6e7072da7cc3cc92dcc173063d",
+        "bytes": 53248
+      },
+      {
+        "file": "config.json",
+        "repository_path": "results/q4b_dev_sample_beacon_validated_b512_all30/config.json",
+        "sha256": "2928d484fcd13a282a333bbd4adaf2c6ef513ac7b46007b9711e408db2f0c316",
+        "bytes": 2223
+      },
+      {
+        "file": "tasks.json",
+        "repository_path": "results/q4b_dev_sample_beacon_validated_b512_all30/tasks.json",
+        "sha256": "29f87b3fa6d3a97304b90cb158b0d6cdfe56b691997bbe74db617d78af61a6c2",
+        "bytes": 29023
+      },
+      {
+        "file": "code_sha256.json",
+        "repository_path": "results/q4b_dev_sample_beacon_validated_b512_all30/code_sha256.json",
+        "sha256": "0e9f0822653c5cbcc617e66ea9ecc0dcc08349e0aeaf75560089fa5a2e4d1a3c",
+        "bytes": 321
+      }
+    ],
+    "limitation": "B published per-question diagnostic aggregates used; omitted raw diagnostic arrays not independently verified."
+  },
+  "source_sha256": {
+    "kvpress/presses/beacon_obcache_press.py": "281249bab85fd9cf17e2e7ad4faa171fa098e541b761ffb6f3cfecc57b0c5646",
+    "evaluation/math500_grading.py": "b6f706dca34d75e5595829499a7b6d47c9876211ffaa5a59e4f42dedf70c531d",
+    "scripts/run_beacon_math500.py": "889dbe3cdc95e1defdaaabca77eb06c9d0fb9a6aa14771df31e462bcda63b6bb"
+  },
+  "hardware": {
+    "C": "NVIDIA GeForce RTX 5090",
+    "B": "NVIDIA RTX 2000 Ada Generation"
+  },
+  "limitations": [
+    "Thirty development questions, one seed; exploratory descriptive comparison.",
+    "B diagnostics come from its published per-question summary; omitted raw traces were not independently verified.",
+    "Generation trajectories differ by method; events and query states are not paired across natural runs.",
+    "Hardware differs between C and B; runtime is not a controlled method-speed comparison, and sampled trajectories can differ across hardware.",
+    "Validation MSE is used to select updates; next-real-query MSE is the independent diagnostic.",
+    "Review cases remain pending for the grading owner; no manual labels were created by C."
+  ]
+}

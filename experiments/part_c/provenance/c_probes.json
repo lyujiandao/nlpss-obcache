@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checks": [
+    "online pools bounded; no future source positions",
+    "recent windows exactly match the stream",
+    "32 probes for both sources; history/current and recent/original RoPE positions",
+    "source-token parity remains disjoint despite repeated sources",
+    "deterministic equal-error candidate is rejected by strict gate",
+    "finite worsening candidate is rejected with exact fallback; gate-off accepts",
+    "fixed-state K, positions, prompt V and cache size preserved",
+    "both strict acceptance and exact baseline fallback exercised",
+    "at most eight retained generated V entries change per KV head",
+    "perturbing validation queries cannot change the fit",
+    "non-finite candidates fall back with either validation setting",
+    "empty fitting or validation group skips without changing values"
+  ],
+  "accepted_heads": 32,
+  "rejected_heads": 4,
+  "device": "cpu",
+  "torch": "2.11.0+cu128",
+  "scope": "synthetic functional checks; not Qwen3-4B experimental results",
+  "source_sha256": "281249bab85fd9cf17e2e7ad4faa171fa098e541b761ffb6f3cfecc57b0c5646"
+}

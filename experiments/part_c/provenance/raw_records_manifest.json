@@ -1,0 +1,20 @@
+{
+  "included_in_git": false,
+  "availability": "Preserved in the original archive on 5090.lab; no public download configured.",
+  "files": [
+    {
+      "historical_path": "results/part_c/main/records.jsonl",
+      "restore_to": "experiments/part_c/results/initial_r000-029/records.jsonl",
+      "bytes": 207864000,
+      "records": 60,
+      "sha256": "462bfef2f0b07f1e40231aeadc5a2e569de1f78d1893109030c5989765d8da21"
+    },
+    {
+      "historical_path": "results/part_c/extension100/records.jsonl",
+      "restore_to": "experiments/part_c/results/extension_r030-099/records.jsonl",
+      "bytes": 414250859,
+      "records": 140,
+      "sha256": "2222a9084e7a2c8d7d807a421f7ac8ed7dc421836cb52b0435c67317cdb41aac"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "commit": "488fd1af0cdfad4cfcc6e78fb8d925c1ed979019",
+  "source": "GitHub contents API at pinned commit",
+  "files": [
+    {
+      "file": "value_compensation_summary.json",
+      "repository_path": "results/part_b/value_compensation_summary.json",
+      "sha256": "60ae32598b0195106191e60f4be4fdf221c9fe6e7072da7cc3cc92dcc173063d",
+      "bytes": 53248
+    },
+    {
+      "file": "config.json",
+      "repository_path": "results/q4b_dev_sample_beacon_validated_b512_all30/config.json",
+      "sha256": "2928d484fcd13a282a333bbd4adaf2c6ef513ac7b46007b9711e408db2f0c316",
+      "bytes": 2223
+    },
+    {
+      "file": "tasks.json",
+      "repository_path": "results/q4b_dev_sample_beacon_validated_b512_all30/tasks.json",
+      "sha256": "29f87b3fa6d3a97304b90cb158b0d6cdfe56b691997bbe74db617d78af61a6c2",
+      "bytes": 29023
+    },
+    {
+      "file": "code_sha256.json",
+      "repository_path": "results/q4b_dev_sample_beacon_validated_b512_all30/code_sha256.json",
+      "sha256": "0e9f0822653c5cbcc617e66ea9ecc0dcc08349e0aeaf75560089fa5a2e4d1a3c",
+      "bytes": 321
+    }
+  ],
+  "limitation": "B published per-question diagnostic aggregates used; omitted raw diagnostic arrays not independently verified."
+}
